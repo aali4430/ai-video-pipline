@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.02,Default,,0,0,0,,{\kf54}What {\kf18}if {\kf22}you {\kf32}never {\kf36}slept {\kf40}again?
+Dialogue: 0,0:00:02.75,0:00:04.89,Default,,0,0,0,,{\kf62}After {\kf22}one {\kf26}day, {\kf6}your {\kf34}focus {\kf42}drops.
+Dialogue: 0,0:00:05.65,0:00:07.89,Default,,0,0,0,,{\kf60}After {\kf28}two, {\kf6}you {\kf16}get {\kf36}micro {\kf60}-sleeps,
+Dialogue: 0,0:00:08.17,0:00:10.11,Default,,0,0,0,,{\kf32}tiny {\kf62}blackouts {\kf20}you {\kf28}cannot {\kf52}control.
+Dialogue: 0,0:00:10.93,0:00:13.69,Default,,0,0,0,,{\kf52}By {\kf22}day {\kf38}three, {\kf78}hallucinations {\kf28}can {\kf30}begin.
+Dialogue: 0,0:00:14.50,0:00:18.24,Default,,0,0,0,,{\kf50}In {\kf104}1964, {\kf38}student {\kf50}Randy {\kf52}Gardner {\kf30}stayed
+Dialogue: 0,0:00:18.24,0:00:20.72,Default,,0,0,0,,{\kf40}awake {\kf22}for {\kf30}11 {\kf40}days. {\kf12}He {\kf32}struggled
+Dialogue: 0,0:00:20.72,0:00:22.16,Default,,0,0,0,,{\kf26}to {\kf26}think {\kf22}and {\kf26}speak {\kf44}clearly.
+Dialogue: 0,0:00:22.95,0:00:25.63,Default,,0,0,0,,{\kf68}Animal {\kf44}study {\kf52}show {\kf38}total {\kf32}sleep {\kf34}loss
+Dialogue: 0,0:00:25.63,0:00:27.01,Default,,0,0,0,,{\kf26}can {\kf12}be {\kf32}fatal {\kf32}within {\kf36}weeks.
+Dialogue: 0,0:00:27.80,0:00:30.36,Default,,0,0,0,,{\kf46}A {\kf22}rare {\kf40}disease {\kf40}called {\kf42}fatal {\kf66}familial
+Dialogue: 0,0:00:30.36,0:00:32.74,Default,,0,0,0,,{\kf66}insomnia {\kf44}proves {\kf22}your {\kf36}brain {\kf34}cannot {\kf36}skip
+Dialogue: 0,0:00:32.74,0:00:34.42,Default,,0,0,0,,{\kf38}sleep, {\kf16}not {\kf22}for {\kf30}long.

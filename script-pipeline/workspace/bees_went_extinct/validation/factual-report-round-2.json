@@ -1,0 +1,26 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "factual",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "FACT-001",
+      "scene_id": 3,
+      "severity": "major",
+      "claim": "Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, though other pollinators and natural processes would lessen the impact.",
+      "explanation": "[model knowledge only] While bees are indeed critical pollinators, the script oversimplifies the impact of their extinction. Studies indicate that while bee-dependent crops (e.g., almonds, apples, blueberries) would experience significant yield declines (often 30–70% reductions), the exact magnitude varies by crop and region. Other pollinators (e.g., butterflies, bats, birds) and wind/self-pollination can compensate for some losses, but not all. The script’s blanket claim of "
+    }
+  ],
+  "summary": {
+    "total_issues": 1,
+    "critical": 0,
+    "major": 1,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "ministral-3:3b",
+    "prompt_version": "fba96de8",
+    "round": 2,
+    "evidence_mode": "supplied"
+  }
+}

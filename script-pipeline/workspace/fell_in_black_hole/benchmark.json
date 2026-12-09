@@ -1,0 +1,57 @@
+{
+  "pipeline_id": "pipeline-ministral-3-8b-q4",
+  "rounds_used": 1,
+  "stages": {
+    "factual_validation": false,
+    "scientific_validation": false,
+    "instruction_validation": true,
+    "revision": true
+  },
+  "history": [
+    {
+      "round": 0,
+      "counts": {
+        "critical": 16,
+        "major": 3,
+        "minor": 0
+      },
+      "qa_passed": false
+    },
+    {
+      "round": 1,
+      "counts": {
+        "critical": 0,
+        "major": 2,
+        "minor": 2
+      },
+      "qa_passed": true
+    }
+  ],
+  "models": {
+    "generator": "ministral-3:8b-instruct-2512-q4_K_M",
+    "instruction_validator": "ministral-3:8b-instruct-2512-q4_K_M",
+    "revision": "gemma4:e4b-it-q4_K_M"
+  },
+  "prompt_versions": {
+    "generator": "ea50e45f",
+    "instruction_validator": "f08b2b3c",
+    "revision": "669c1256"
+  },
+  "wall_seconds": 3948.2,
+  "per_model": {
+    "ministral-3:8b-instruct-2512-q4_K_M": {
+      "calls": 3,
+      "failed_attempts": 0,
+      "seconds": 3202.1,
+      "prompt_tokens": 9534,
+      "output_tokens": 3173
+    },
+    "gemma4:e4b-it-q4_K_M": {
+      "calls": 1,
+      "failed_attempts": 0,
+      "seconds": 743.6,
+      "prompt_tokens": 5391,
+      "output_tokens": 3148
+    }
+  }
+}

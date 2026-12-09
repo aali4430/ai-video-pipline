@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.78,Default,,0,0,0,,What if you drifted toward an
+Dialogue: 0,0:00:01.78,0:00:05.20,Default,,0,0,0,,inescapable cosmic void? Imagine crossing the
+Dialogue: 0,0:00:05.20,0:00:07.38,Default,,0,0,0,,boundary of a black hole. The
+Dialogue: 0,0:00:07.38,0:00:10.26,Default,,0,0,0,,pull of gravity becomes overwhelmingly strong.
+Dialogue: 0,0:00:11.05,0:00:13.33,Default,,0,0,0,,Nothing can escape its grasp once
+Dialogue: 0,0:00:13.33,0:00:14.65,Default,,0,0,0,,you cross the point of no
+Dialogue: 0,0:00:14.65,0:00:17.11,Default,,0,0,0,,return, known as the event horizon.
+Dialogue: 0,0:00:17.73,0:00:19.37,Default,,0,0,0,,Gravity dominates completely.
+Dialogue: 0,0:00:20.25,0:00:22.13,Default,,0,0,0,,As you near the event horizon,
+Dialogue: 0,0:00:22.69,0:00:25.21,Default,,0,0,0,,tidal forces stretch you apart. This
+Dialogue: 0,0:00:25.21,0:00:27.85,Default,,0,0,0,,extreme effect is scientifically known as
+Dialogue: 0,0:00:27.85,0:00:28.71,Default,,0,0,0,,spaghettification.
+Dialogue: 0,0:00:29.52,0:00:32.02,Default,,0,0,0,,The difference in gravitational pull between
+Dialogue: 0,0:00:32.02,0:00:33.78,Default,,0,0,0,,your head and your feet becomes
+Dialogue: 0,0:00:33.78,0:00:36.02,Default,,0,0,0,,immense. You would be stretched into
+Dialogue: 0,0:00:36.02,0:00:38.77,Default,,0,0,0,,a thin, elongated strand of matter.
+Dialogue: 0,0:00:39.47,0:00:41.95,Default,,0,0,0,,For an outside observer time would
+Dialogue: 0,0:00:41.95,0:00:44.63,Default,,0,0,0,,appear to slow down dramatically. They
+Dialogue: 0,0:00:44.63,0:00:46.03,Default,,0,0,0,,would see you freeze near the
+Dialogue: 0,0:00:46.03,0:00:48.27,Default,,0,0,0,,horizon never quite crossing it
+Dialogue: 0,0:00:48.87,0:00:50.89,Default,,0,0,0,,But for you, time would proceed
+Dialogue: 0,0:00:50.89,0:00:53.53,Default,,0,0,0,,normally as you fall inward. The
+Dialogue: 0,0:00:53.53,0:00:55.51,Default,,0,0,0,,stretching happens very quickly in your
+Dialogue: 0,0:00:55.51,0:00:56.71,Default,,0,0,0,,own frame of reference.
+Dialogue: 0,0:00:57.52,0:01:00.02,Default,,0,0,0,,Beyond the horizon, the known laws
+Dialogue: 0,0:01:00.02,0:01:02.64,Default,,0,0,0,,of physics break down completely. You
+Dialogue: 0,0:01:02.64,0:01:04.34,Default,,0,0,0,,enter a region that is purely
+Dialogue: 0,0:01:04.34,0:01:04.88,Default,,0,0,0,,theoretical.
+Dialogue: 0,0:01:05.82,0:01:08.58,Default,,0,0,0,,Ultimately, you would reach the singularity.
+Dialogue: 0,0:01:09.14,0:01:11.20,Default,,0,0,0,,This is the infinitely dense point
+Dialogue: 0,0:01:11.20,0:01:13.10,Default,,0,0,0,,located at the very core of
+Dialogue: 0,0:01:13.10,0:01:13.74,Default,,0,0,0,,the black hole.
+Dialogue: 0,0:01:14.45,0:01:16.37,Default,,0,0,0,,The matter that forms you would
+Dialogue: 0,0:01:16.37,0:01:18.65,Default,,0,0,0,,be crushed out of existence, your
+Dialogue: 0,0:01:18.65,0:01:20.51,Default,,0,0,0,,physical structure would cease to hold
+Dialogue: 0,0:01:20.51,0:01:22.61,Default,,0,0,0,,together under this immense pressure.
+Dialogue: 0,0:01:23.30,0:01:26.58,Default,,0,0,0,,Scientists believe that inside the singularity,
+Dialogue: 0,0:01:26.92,0:01:28.92,Default,,0,0,0,,our current understanding of time and
+Dialogue: 0,0:01:28.92,0:01:31.50,Default,,0,0,0,,space fails. It remains a realm
+Dialogue: 0,0:01:31.50,0:01:33.96,Default,,0,0,0,,of pure, unproven physics theory.
+Dialogue: 0,0:01:34.70,0:01:38.04,Default,,0,0,0,,Hawking radiation suggests black holes slowly
+Dialogue: 0,0:01:38.04,0:01:41.30,Default,,0,0,0,,evaporate over vast time scales. However,
+Dialogue: 0,0:01:41.66,0:01:43.84,Default,,0,0,0,,this process takes an incredibly long
+Dialogue: 0,0:01:43.84,0:01:44.32,Default,,0,0,0,,time.
+Dialogue: 0,0:01:45.05,0:01:46.95,Default,,0,0,0,,So if you fell in the
+Dialogue: 0,0:01:46.95,0:01:49.23,Default,,0,0,0,,journey would end in ultimate compression
+Dialogue: 0,0:01:49.23,0:01:52.33,Default,,0,0,0,,the universe would effectively consume all
+Dialogue: 0,0:01:52.33,0:01:53.31,Default,,0,0,0,,matter you contained
+Dialogue: 0,0:01:54.22,0:01:56.12,Default,,0,0,0,,The journey into the black hole
+Dialogue: 0,0:01:56.12,0:01:58.28,Default,,0,0,0,,is a profound test of physical
+Dialogue: 0,0:01:58.28,0:02:00.98,Default,,0,0,0,,limits. It pushes the boundaries of
+Dialogue: 0,0:02:00.98,0:02:03.16,Default,,0,0,0,,what we currently understand about reality.
+Dialogue: 0,0:02:03.92,0:02:05.86,Default,,0,0,0,,The final fate of matter near
+Dialogue: 0,0:02:05.86,0:02:08.48,Default,,0,0,0,,these cosmic giants remains one of
+Dialogue: 0,0:02:08.48,0:02:11.92,Default,,0,0,0,,science's deepest mysteries. What other incredible
+Dialogue: 0,0:02:11.92,0:02:13.66,Default,,0,0,0,,secrets are hidden out there in
+Dialogue: 0,0:02:13.66,0:02:14.16,Default,,0,0,0,,the cosmos?

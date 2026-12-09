@@ -1,0 +1,118 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.78,Default,,0,0,0,,{\kf52}WHAT {\kf14}IF {\kf12}YOU
+Dialogue: 0,0:00:00.78,0:00:01.78,Default,,0,0,0,,{\kf46}DRIFTED {\kf30}TOWARD {\kf24}AN
+Dialogue: 0,0:00:01.78,0:00:03.44,Default,,0,0,0,,{\kf74}INESCAPABLE {\kf46}COSMIC {\kf46}VOID?
+Dialogue: 0,0:00:04.04,0:00:05.20,Default,,0,0,0,,{\kf30}IMAGINE {\kf60}CROSSING {\kf26}THE
+Dialogue: 0,0:00:05.20,0:00:06.02,Default,,0,0,0,,{\kf42}BOUNDARY {\kf30}OF {\kf10}A
+Dialogue: 0,0:00:06.02,0:00:07.38,Default,,0,0,0,,{\kf20}BLACK {\kf42}HOLE. {\kf10}THE
+Dialogue: 0,0:00:07.38,0:00:08.26,Default,,0,0,0,,{\kf26}PULL {\kf16}OF {\kf46}GRAVITY
+Dialogue: 0,0:00:08.26,0:00:10.26,Default,,0,0,0,,{\kf50}BECOMES {\kf80}OVERWHELMINGLY {\kf70}STRONG.
+Dialogue: 0,0:00:11.05,0:00:12.33,Default,,0,0,0,,{\kf70}NOTHING {\kf26}CAN {\kf32}ESCAPE
+Dialogue: 0,0:00:12.33,0:00:13.33,Default,,0,0,0,,{\kf20}ITS {\kf52}GRASP {\kf28}ONCE
+Dialogue: 0,0:00:13.33,0:00:13.95,Default,,0,0,0,,{\kf20}YOU {\kf22}CROSS {\kf20}THE
+Dialogue: 0,0:00:13.95,0:00:14.65,Default,,0,0,0,,{\kf32}POINT {\kf16}OF {\kf22}NO
+Dialogue: 0,0:00:14.65,0:00:16.09,Default,,0,0,0,,{\kf56}RETURN, {\kf30}KNOWN {\kf22}AS
+Dialogue: 0,0:00:16.09,0:00:17.11,Default,,0,0,0,,{\kf16}THE {\kf28}EVENT {\kf58}HORIZON.
+Dialogue: 0,0:00:17.73,0:00:19.37,Default,,0,0,0,,{\kf40}GRAVITY {\kf80}DOMINATES {\kf44}COMPLETELY.
+Dialogue: 0,0:00:20.25,0:00:21.13,Default,,0,0,0,,{\kf54}AS {\kf14}YOU {\kf20}NEAR
+Dialogue: 0,0:00:21.13,0:00:22.13,Default,,0,0,0,,{\kf18}THE {\kf26}EVENT {\kf56}HORIZON,
+Dialogue: 0,0:00:22.69,0:00:23.75,Default,,0,0,0,,{\kf28}TIDAL {\kf40}FORCES {\kf38}STRETCH
+Dialogue: 0,0:00:23.75,0:00:25.21,Default,,0,0,0,,{\kf24}YOU {\kf34}APART. {\kf20}THIS
+Dialogue: 0,0:00:25.21,0:00:26.39,Default,,0,0,0,,{\kf46}EXTREME {\kf44}EFFECT {\kf28}IS
+Dialogue: 0,0:00:26.39,0:00:27.85,Default,,0,0,0,,{\kf64}SCIENTIFICALLY {\kf52}KNOWN {\kf30}AS
+Dialogue: 0,0:00:27.85,0:00:28.71,Default,,0,0,0,,{\kf86}SPAGHETTIFICATION.
+Dialogue: 0,0:00:29.52,0:00:30.60,Default,,0,0,0,,{\kf46}THE {\kf34}DIFFERENCE {\kf28}IN
+Dialogue: 0,0:00:30.60,0:00:32.02,Default,,0,0,0,,{\kf52}GRAVITATIONAL {\kf58}PULL {\kf32}BETWEEN
+Dialogue: 0,0:00:32.02,0:00:32.84,Default,,0,0,0,,{\kf28}YOUR {\kf34}HEAD {\kf20}AND
+Dialogue: 0,0:00:32.84,0:00:33.78,Default,,0,0,0,,{\kf18}YOUR {\kf32}FEET {\kf44}BECOMES
+Dialogue: 0,0:00:33.78,0:00:35.23,Default,,0,0,0,,{\kf48}IMMENSE. {\kf24}YOU {\kf10}WOULD
+Dialogue: 0,0:00:35.23,0:00:36.02,Default,,0,0,0,,{\kf10}BE {\kf34}STRETCHED {\kf36}INTO
+Dialogue: 0,0:00:36.02,0:00:37.80,Default,,0,0,0,,{\kf18}A {\kf38}THIN, {\kf80}ELONGATED
+Dialogue: 0,0:00:37.80,0:00:38.77,Default,,0,0,0,,{\kf38}STRAND {\kf24}OF {\kf34}MATTER.
+Dialogue: 0,0:00:39.47,0:00:40.43,Default,,0,0,0,,{\kf48}FOR {\kf14}AN {\kf34}OUTSIDE
+Dialogue: 0,0:00:40.43,0:00:41.95,Default,,0,0,0,,{\kf66}OBSERVER {\kf60}TIME {\kf26}WOULD
+Dialogue: 0,0:00:41.95,0:00:42.61,Default,,0,0,0,,{\kf24}APPEAR {\kf14}TO {\kf28}SLOW
+Dialogue: 0,0:00:42.61,0:00:44.63,Default,,0,0,0,,{\kf40}DOWN {\kf76}DRAMATICALLY. {\kf48}THEY
+Dialogue: 0,0:00:44.63,0:00:45.19,Default,,0,0,0,,{\kf16}WOULD {\kf26}SEE {\kf14}YOU
+Dialogue: 0,0:00:45.19,0:00:46.03,Default,,0,0,0,,{\kf34}FREEZE {\kf34}NEAR {\kf16}THE
+Dialogue: 0,0:00:46.03,0:00:47.51,Default,,0,0,0,,{\kf50}HORIZON {\kf66}NEVER {\kf32}QUITE
+Dialogue: 0,0:00:47.51,0:00:48.27,Default,,0,0,0,,{\kf48}CROSSING {\kf28}IT
+Dialogue: 0,0:00:48.87,0:00:49.69,Default,,0,0,0,,{\kf46}BUT {\kf14}FOR {\kf22}YOU,
+Dialogue: 0,0:00:50.03,0:00:50.89,Default,,0,0,0,,{\kf24}TIME {\kf24}WOULD {\kf38}PROCEED
+Dialogue: 0,0:00:50.89,0:00:51.95,Default,,0,0,0,,{\kf52}NORMALLY {\kf40}AS {\kf14}YOU
+Dialogue: 0,0:00:51.95,0:00:53.53,Default,,0,0,0,,{\kf30}FALL {\kf40}INWARD. {\kf10}THE
+Dialogue: 0,0:00:53.53,0:00:54.65,Default,,0,0,0,,{\kf34}STRETCHING {\kf46}HAPPENS {\kf32}VERY
+Dialogue: 0,0:00:54.65,0:00:55.51,Default,,0,0,0,,{\kf48}QUICKLY {\kf26}IN {\kf12}YOUR
+Dialogue: 0,0:00:55.51,0:00:56.33,Default,,0,0,0,,{\kf28}OWN {\kf36}FRAME {\kf18}OF
+Dialogue: 0,0:00:56.33,0:00:56.71,Default,,0,0,0,,{\kf38}REFERENCE.
+Dialogue: 0,0:00:57.52,0:00:58.84,Default,,0,0,0,,{\kf64}BEYOND {\kf22}THE {\kf46}HORIZON,
+Dialogue: 0,0:00:59.32,0:01:00.02,Default,,0,0,0,,{\kf8}THE {\kf26}KNOWN {\kf36}LAWS
+Dialogue: 0,0:01:00.02,0:01:00.86,Default,,0,0,0,,{\kf16}OF {\kf30}PHYSICS {\kf38}BREAK
+Dialogue: 0,0:01:00.86,0:01:02.64,Default,,0,0,0,,{\kf30}DOWN {\kf48}COMPLETELY. {\kf16}YOU
+Dialogue: 0,0:01:02.64,0:01:03.46,Default,,0,0,0,,{\kf24}ENTER {\kf20}A {\kf38}REGION
+Dialogue: 0,0:01:03.46,0:01:04.34,Default,,0,0,0,,{\kf24}THAT {\kf16}IS {\kf48}PURELY
+Dialogue: 0,0:01:04.34,0:01:04.88,Default,,0,0,0,,{\kf54}THEORETICAL.
+Dialogue: 0,0:01:05.82,0:01:07.34,Default,,0,0,0,,{\kf80}ULTIMATELY, {\kf12}YOU {\kf16}WOULD
+Dialogue: 0,0:01:07.34,0:01:08.58,Default,,0,0,0,,{\kf24}REACH {\kf18}THE {\kf82}SINGULARITY.
+Dialogue: 0,0:01:09.14,0:01:09.78,Default,,0,0,0,,{\kf28}THIS {\kf22}IS {\kf14}THE
+Dialogue: 0,0:01:09.78,0:01:11.20,Default,,0,0,0,,{\kf50}INFINITELY {\kf46}DENSE {\kf46}POINT
+Dialogue: 0,0:01:11.20,0:01:12.26,Default,,0,0,0,,{\kf58}LOCATED {\kf34}AT {\kf14}THE
+Dialogue: 0,0:01:12.26,0:01:13.10,Default,,0,0,0,,{\kf28}VERY {\kf36}CORE {\kf20}OF
+Dialogue: 0,0:01:13.10,0:01:13.74,Default,,0,0,0,,{\kf8}THE {\kf24}BLACK {\kf32}HOLE.
+Dialogue: 0,0:01:14.45,0:01:15.53,Default,,0,0,0,,{\kf48}THE {\kf34}MATTER {\kf26}THAT
+Dialogue: 0,0:01:15.53,0:01:16.37,Default,,0,0,0,,{\kf46}FORMS {\kf24}YOU {\kf14}WOULD
+Dialogue: 0,0:01:16.37,0:01:17.19,Default,,0,0,0,,{\kf14}BE {\kf36}CRUSHED {\kf32}OUT
+Dialogue: 0,0:01:17.19,0:01:18.65,Default,,0,0,0,,{\kf12}OF {\kf48}EXISTENCE, {\kf30}YOUR
+Dialogue: 0,0:01:18.65,0:01:19.83,Default,,0,0,0,,{\kf36}PHYSICAL {\kf56}STRUCTURE {\kf26}WOULD
+Dialogue: 0,0:01:19.83,0:01:20.51,Default,,0,0,0,,{\kf24}CEASE {\kf20}TO {\kf24}HOLD
+Dialogue: 0,0:01:20.51,0:01:21.63,Default,,0,0,0,,{\kf44}TOGETHER {\kf44}UNDER {\kf24}THIS
+Dialogue: 0,0:01:21.63,0:01:22.61,Default,,0,0,0,,{\kf42}IMMENSE {\kf56}PRESSURE.
+Dialogue: 0,0:01:23.30,0:01:25.02,Default,,0,0,0,,{\kf74}SCIENTISTS {\kf60}BELIEVE {\kf38}THAT
+Dialogue: 0,0:01:25.02,0:01:26.58,Default,,0,0,0,,{\kf42}INSIDE {\kf32}THE {\kf82}SINGULARITY,
+Dialogue: 0,0:01:26.92,0:01:28.04,Default,,0,0,0,,{\kf22}OUR {\kf36}CURRENT {\kf54}UNDERSTANDING
+Dialogue: 0,0:01:28.04,0:01:28.92,Default,,0,0,0,,{\kf28}OF {\kf36}TIME {\kf24}AND
+Dialogue: 0,0:01:28.92,0:01:30.56,Default,,0,0,0,,{\kf30}SPACE {\kf50}FAILS. {\kf12}IT
+Dialogue: 0,0:01:30.56,0:01:31.50,Default,,0,0,0,,{\kf32}REMAINS {\kf28}A {\kf34}REALM
+Dialogue: 0,0:01:31.50,0:01:33.20,Default,,0,0,0,,{\kf20}OF {\kf42}PURE, {\kf68}UNPROVEN
+Dialogue: 0,0:01:33.20,0:01:33.96,Default,,0,0,0,,{\kf30}PHYSICS {\kf46}THEORY.
+Dialogue: 0,0:01:34.70,0:01:36.52,Default,,0,0,0,,{\kf76}HAWKING {\kf40}RADIATION {\kf66}SUGGESTS
+Dialogue: 0,0:01:36.52,0:01:38.04,Default,,0,0,0,,{\kf44}BLACK {\kf46}HOLES {\kf62}SLOWLY
+Dialogue: 0,0:01:38.04,0:01:39.46,Default,,0,0,0,,{\kf78}EVAPORATE {\kf22}OVER {\kf42}VAST
+Dialogue: 0,0:01:39.46,0:01:41.30,Default,,0,0,0,,{\kf30}TIME {\kf44}SCALES. {\kf36}HOWEVER,
+Dialogue: 0,0:01:41.66,0:01:42.64,Default,,0,0,0,,{\kf10}THIS {\kf42}PROCESS {\kf46}TAKES
+Dialogue: 0,0:01:42.64,0:01:43.84,Default,,0,0,0,,{\kf20}AN {\kf48}INCREDIBLY {\kf52}LONG
+Dialogue: 0,0:01:43.84,0:01:44.32,Default,,0,0,0,,{\kf48}TIME.
+Dialogue: 0,0:01:45.05,0:01:45.91,Default,,0,0,0,,{\kf56}SO {\kf18}IF {\kf12}YOU
+Dialogue: 0,0:01:45.91,0:01:46.95,Default,,0,0,0,,{\kf22}FELL {\kf30}IN {\kf52}THE
+Dialogue: 0,0:01:46.95,0:01:47.87,Default,,0,0,0,,{\kf32}JOURNEY {\kf22}WOULD {\kf38}END
+Dialogue: 0,0:01:47.87,0:01:49.23,Default,,0,0,0,,{\kf24}IN {\kf44}ULTIMATE {\kf68}COMPRESSION
+Dialogue: 0,0:01:49.23,0:01:50.79,Default,,0,0,0,,{\kf86}THE {\kf40}UNIVERSE {\kf30}WOULD
+Dialogue: 0,0:01:50.79,0:01:52.33,Default,,0,0,0,,{\kf48}EFFECTIVELY {\kf58}CONSUME {\kf48}ALL
+Dialogue: 0,0:01:52.33,0:01:53.31,Default,,0,0,0,,{\kf38}MATTER {\kf20}YOU {\kf40}CONTAINED
+Dialogue: 0,0:01:54.22,0:01:55.36,Default,,0,0,0,,{\kf48}THE {\kf34}JOURNEY {\kf32}INTO
+Dialogue: 0,0:01:55.36,0:01:56.12,Default,,0,0,0,,{\kf16}THE {\kf24}BLACK {\kf36}HOLE
+Dialogue: 0,0:01:56.12,0:01:57.14,Default,,0,0,0,,{\kf40}IS {\kf12}A {\kf50}PROFOUND
+Dialogue: 0,0:01:57.14,0:01:58.28,Default,,0,0,0,,{\kf46}TEST {\kf32}OF {\kf36}PHYSICAL
+Dialogue: 0,0:01:58.28,0:01:59.88,Default,,0,0,0,,{\kf54}LIMITS. {\kf30}IT {\kf30}PUSHES
+Dialogue: 0,0:01:59.88,0:02:00.98,Default,,0,0,0,,{\kf28}THE {\kf50}BOUNDARIES {\kf32}OF
+Dialogue: 0,0:02:00.98,0:02:01.68,Default,,0,0,0,,{\kf16}WHAT {\kf16}WE {\kf38}CURRENTLY
+Dialogue: 0,0:02:01.68,0:02:03.16,Default,,0,0,0,,{\kf68}UNDERSTAND {\kf22}ABOUT {\kf58}REALITY.
+Dialogue: 0,0:02:03.92,0:02:05.12,Default,,0,0,0,,{\kf48}THE {\kf42}FINAL {\kf30}FATE
+Dialogue: 0,0:02:05.12,0:02:05.86,Default,,0,0,0,,{\kf14}OF {\kf34}MATTER {\kf26}NEAR
+Dialogue: 0,0:02:05.86,0:02:07.20,Default,,0,0,0,,{\kf28}THESE {\kf52}COSMIC {\kf54}GIANTS
+Dialogue: 0,0:02:07.20,0:02:08.48,Default,,0,0,0,,{\kf72}REMAINS {\kf44}ONE {\kf12}OF
+Dialogue: 0,0:02:08.48,0:02:10.14,Default,,0,0,0,,{\kf68}SCIENCE'S {\kf36}DEEPEST {\kf62}MYSTERIES.
+Dialogue: 0,0:02:10.90,0:02:11.92,Default,,0,0,0,,{\kf18}WHAT {\kf28}OTHER {\kf56}INCREDIBLE
+Dialogue: 0,0:02:11.92,0:02:13.00,Default,,0,0,0,,{\kf52}SECRETS {\kf30}ARE {\kf26}HIDDEN
+Dialogue: 0,0:02:13.00,0:02:13.66,Default,,0,0,0,,{\kf26}OUT {\kf26}THERE {\kf14}IN
+Dialogue: 0,0:02:13.66,0:02:14.16,Default,,0,0,0,,{\kf10}THE {\kf40}COSMOS?

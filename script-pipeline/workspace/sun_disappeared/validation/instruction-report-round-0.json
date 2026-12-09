@@ -1,0 +1,45 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The script lacks duration_seconds values for all scenes.",
+      "explanation": "Expected: each scene has a duration_seconds field that is a positive number. Actual: all scenes in the script have no duration_seconds field, violating the requirement that scene duration_seconds must be a positive number.",
+      "suggested_correction": "Add a duration_seconds value for each scene such that the sum of all durations equals the target_duration_seconds (136 seconds).",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The total narration word count is significantly below the target.",
+      "explanation": "Expected: the narration should be close to the target_word_count (340 words). Actual: the narration contains only 224 words, which is 116 words short of the target. This deviation is substantial and violates the word count requirement.",
+      "suggested_correction": "Expand the narration to reach approximately 340 words while maintaining clarity, scientific accuracy, and TTS-friendliness.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The script does not adhere to the required scene structure and field completeness.",
+      "explanation": "Expected: every scene has all required fields including duration_seconds, narration, thumbnail_text, audio, image_prompt, and video_prompt. Actual: all scenes are missing the duration_seconds field, which is a required field per pipeline rules and scene structure rules.",
+      "suggested_correction": "Ensure every scene includes a duration_seconds value that is a positive number and adds up to 136 seconds.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 3,
+    "critical": 0,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 0
+  }
+}

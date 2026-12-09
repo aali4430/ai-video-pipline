@@ -1,0 +1,27 @@
+pipeline:
+  id: pipeline-mistral-7b-q3
+  name: pipeline-mistral-7b-q3
+  description: Creative generation using Qwen3
+
+models:
+  generator:
+    provider: ollama
+    name: mistral:7b-instruct-q3_K_S
+    think: false
+
+  factual_validator:
+    provider: ollama
+    name: qwen3:4b-instruct-2507-q4_K_M
+
+  scientific_validator:
+    provider: ollama
+    name: qwen3:4b-instruct-2507-q4_K_M
+
+  instruction_validator:
+    provider: ollama
+    name: ministral-3:8b-instruct-2512-q4_K_M
+
+  revision:
+    provider: ollama
+    name: gemma4:e4b-it-q4_K_M
+    think: false

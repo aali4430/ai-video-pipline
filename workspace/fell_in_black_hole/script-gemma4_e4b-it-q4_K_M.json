@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if you fell into a black hole? | What If #5",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#blackhole",
+    "#spacetime",
+    "#astronomy",
+    "#science"
+  ],
+  "tags": "what if, black hole, space, physics, singularity, gravity",
+  "cover": "FALLING INTO DARKNESS?",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#BlackHole",
+    "#SpaceTok",
+    "#ScienceFacts",
+    "#Cosmos"
+  ],
+  "thumbnail": {
+    "text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+    "image_prompt": "Vertical 9:16 photorealistic view of an astronaut approaching the event horizon of a massive black hole, distorted spacetime around the edge, deep cosmic background, dramatic lighting, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 7,
+      "narration": "What if you drifted toward an inescapable cosmic void? Imagine crossing the boundary of a black hole. The pull of gravity becomes overwhelmingly strong.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic view of an astronaut approaching the event horizon of a massive black hole, distorted spacetime around the edge, deep cosmic background, dramatic lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the astronaut",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 8,
+      "narration": "Nothing can escape its grasp once you cross the point of no return, known as the event horizon. Gravity dominates completely.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic depiction of intense gravitational warping near a black hole, light bending dramatically around the dark center, deep space setting, cinematic, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the gravitational distortion",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 9,
+      "narration": "As you near the event horizon, tidal forces stretch you apart. This extreme effect is scientifically known as spaghettification.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 highly abstract, scientific visualization of an object being stretched by differential gravity near a black hole, extreme distortion, deep blue and black colors, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "quick zoom on the stretching effect",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 10,
+      "narration": "The difference in gravitational pull between your head and your feet becomes immense. You would be stretched into a thin, elongated strand of matter.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 scientific illustration showing a human figure being elongated and pulled apart by immense gravity lines, set against a dark stellar field, photorealistic style, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the stretched figure",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 10,
+      "narration": "For an outside observer, time would appear to slow down dramatically. They would see you freeze near the horizon, never quite crossing it.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 artistic visualization showing a distant observer watching a figure near a black hole, time distortion effects are visible, cosmic background, high contrast, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the horizon",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 9,
+      "narration": "But for you, time would proceed normally as you fall inward. The stretching happens very quickly in your own frame of reference.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 close-up on the astronaut's face inside the warped space, showing normal expression, surrounded by rapidly distorting light, photorealistic, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the astronaut's face",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 8,
+      "narration": "Beyond the horizon, the known laws of physics break down completely. You enter a region that is purely theoretical.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 abstract visualization of spacetime tearing or warping violently near the center of a black hole, extreme visual noise, deep violet and black colors, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "quick pan across the chaotic region",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 10,
+      "narration": "Ultimately, you would reach the singularity. This is the infinitely dense point located at the very core of the black hole.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 abstract, terrifying visualization of a point of infinite density\u2014the singularity\u2014surrounded by crushing gravity, pure darkness, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "fast, accelerating zoom toward the singularity",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 9,
+      "narration": "The matter that forms you would be crushed out of existence. Your physical structure would cease to hold together under this immense pressure.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 highly abstract representation of matter dissolving or breaking down into fundamental particles under extreme pressure, glowing energy against black, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the dissolving matter",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 10,
+      "narration": "Scientists believe that inside the singularity, our current understanding of time and space fails. It remains a realm of pure, unproven physics theory.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 sophisticated, conceptual diagram blending physics equations with a dark, swirling cosmic vortex, suggesting unknown laws, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-out from the theoretical singularity",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 8,
+      "narration": "Hawking radiation suggests black holes slowly evaporate over vast timescales. However, this process takes an incredibly long time.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "hopeful"
+      },
+      "image_prompt": "Vertical 9:16 visualization of faint, glowing particles slowly escaping from the event horizon of a black hole, representing Hawking radiation, dark and ethereal, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the escaping radiation",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 8,
+      "narration": "So, if you fell in, the journey would end in ultimate compression. The universe would effectively consume all matter you contained.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 dramatic, wide shot of a massive black hole dominating the view, surrounded by swirling, consumed cosmic dust, high contrast, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-out from the black hole's mass",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 13,
+      "duration_seconds": 7,
+      "narration": "The journey into the black hole is a profound test of physical limits. It pushes the boundaries of what we currently understand about reality.",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 stylized image of a complex, glowing event horizon boundary against a backdrop of infinite stars, symbolizing the edge of knowledge, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in toward the edge",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 14,
+      "duration_seconds": 10,
+      "narration": "The final fate of matter near these cosmic giants remains one of science's deepest mysteries. What other incredible secrets are hidden out there in the cosmos?",
+      "thumbnail_text": "WHAT IF YOU FELL INTO A BLACK HOLE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 vast, awe-inspiring view of a galaxy filled with distant, mysterious cosmic objects, suggesting untold unknowns, deep space, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "rapid pull-back to reveal the scale of the galaxy",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    }
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  }
+}

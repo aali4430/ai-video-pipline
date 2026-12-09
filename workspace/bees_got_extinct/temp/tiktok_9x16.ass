@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,78,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.62,Default,,0,0,0,,WHAT IF
+Dialogue: 0,0:00:00.62,0:00:01.12,Default,,0,0,0,,EVERY BE
+Dialogue: 0,0:00:01.12,0:00:01.56,Default,,0,0,0,,ON EARTH
+Dialogue: 0,0:00:01.56,0:00:02.48,Default,,0,0,0,,VANISHED TOMORROW?
+Dialogue: 0,0:00:03.30,0:00:04.48,Default,,0,0,0,,OVER 75
+Dialogue: 0,0:00:04.48,0:00:05.18,Default,,0,0,0,,% OF
+Dialogue: 0,0:00:05.18,0:00:05.80,Default,,0,0,0,,THE WORLD'S
+Dialogue: 0,0:00:05.80,0:00:07.00,Default,,0,0,0,,FLOWERING PLANTS
+Dialogue: 0,0:00:07.00,0:00:07.96,Default,,0,0,0,,RELY ON
+Dialogue: 0,0:00:07.96,0:00:08.96,Default,,0,0,0,,POLLINATORS LIKE
+Dialogue: 0,0:00:08.96,0:00:09.64,Default,,0,0,0,,BEES TO
+Dialogue: 0,0:00:09.64,0:00:09.98,Default,,0,0,0,,REPRODUCE.
+Dialogue: 0,0:00:11.00,0:00:11.92,Default,,0,0,0,,WITHOUT THEM,
+Dialogue: 0,0:00:12.30,0:00:13.04,Default,,0,0,0,,GROCERY SHELVES
+Dialogue: 0,0:00:13.04,0:00:13.56,Default,,0,0,0,,WOULD QUICKLY
+Dialogue: 0,0:00:13.56,0:00:14.32,Default,,0,0,0,,LOSE APPLES,
+Dialogue: 0,0:00:14.70,0:00:15.76,Default,,0,0,0,,ALMONDS, BERRIES,
+Dialogue: 0,0:00:16.02,0:00:16.42,Default,,0,0,0,,AND COFFEE.
+Dialogue: 0,0:00:17.18,0:00:18.23,Default,,0,0,0,,STAPLE GRAINS,
+Dialogue: 0,0:00:18.52,0:00:18.91,Default,,0,0,0,,LIKE WHEAT
+Dialogue: 0,0:00:18.91,0:00:19.46,Default,,0,0,0,,AND RICE,
+Dialogue: 0,0:00:19.91,0:00:20.48,Default,,0,0,0,,USE WIND
+Dialogue: 0,0:00:20.48,0:00:21.91,Default,,0,0,0,,POLLINATION, SO
+Dialogue: 0,0:00:21.91,0:00:22.55,Default,,0,0,0,,HUMANS WOULD
+Dialogue: 0,0:00:22.55,0:00:23.18,Default,,0,0,0,,NOT STARVE
+Dialogue: 0,0:00:23.18,0:00:23.66,Default,,0,0,0,,IMMEDIATELY.
+Dialogue: 0,0:00:24.58,0:00:25.88,Default,,0,0,0,,HOWEVER, GLOBAL
+Dialogue: 0,0:00:25.88,0:00:26.62,Default,,0,0,0,,DIETS WOULD
+Dialogue: 0,0:00:26.62,0:00:27.30,Default,,0,0,0,,COLLAPSE INTO
+Dialogue: 0,0:00:27.30,0:00:28.22,Default,,0,0,0,,BLAND CARBS,
+Dialogue: 0,0:00:28.68,0:00:29.56,Default,,0,0,0,,TRIGGERING SEVERE
+Dialogue: 0,0:00:29.56,0:00:31.00,Default,,0,0,0,,VITAMIN DEFICIENCIES
+Dialogue: 0,0:00:31.00,0:00:32.16,Default,,0,0,0,,AND SKYROCKETING
+Dialogue: 0,0:00:32.16,0:00:32.92,Default,,0,0,0,,FOOD PRICES.
+Dialogue: 0,0:00:33.75,0:00:35.05,Default,,0,0,0,,WILD ECOSYSTEMS
+Dialogue: 0,0:00:35.05,0:00:36.05,Default,,0,0,0,,WOULD UNRAVEL
+Dialogue: 0,0:00:36.05,0:00:37.39,Default,,0,0,0,,NEXT, STARVING
+Dialogue: 0,0:00:37.39,0:00:38.69,Default,,0,0,0,,BIRDS, SMALL
+Dialogue: 0,0:00:38.69,0:00:39.63,Default,,0,0,0,,MAMMALS, AND
+Dialogue: 0,0:00:39.63,0:00:40.07,Default,,0,0,0,,THE PREDATORS
+Dialogue: 0,0:00:40.07,0:00:40.63,Default,,0,0,0,,THAT HUNT
+Dialogue: 0,0:00:40.63,0:00:40.87,Default,,0,0,0,,THEM.
+Dialogue: 0,0:00:41.55,0:00:42.57,Default,,0,0,0,,TINY WINGS
+Dialogue: 0,0:00:42.57,0:00:43.05,Default,,0,0,0,,HOLD UP
+Dialogue: 0,0:00:43.05,0:00:43.53,Default,,0,0,0,,OUR ENTIRE
+Dialogue: 0,0:00:43.53,0:00:44.25,Default,,0,0,0,,FOOD WEB,
+Dialogue: 0,0:00:44.73,0:00:45.35,Default,,0,0,0,,LOSE THE
+Dialogue: 0,0:00:45.35,0:00:46.19,Default,,0,0,0,,BEES, AND
+Dialogue: 0,0:00:46.19,0:00:46.51,Default,,0,0,0,,THE WHOLE
+Dialogue: 0,0:00:46.51,0:00:47.29,Default,,0,0,0,,WORLD FEELS
+Dialogue: 0,0:00:47.29,0:00:47.83,Default,,0,0,0,,THE STING.

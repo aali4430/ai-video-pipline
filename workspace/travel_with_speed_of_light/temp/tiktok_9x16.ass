@@ -1,0 +1,177 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,78,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.64,Default,,0,0,0,,WHAT IF
+Dialogue: 0,0:00:00.64,0:00:00.94,Default,,0,0,0,,YOU COULD
+Dialogue: 0,0:00:00.94,0:00:01.62,Default,,0,0,0,,TRAVEL AT
+Dialogue: 0,0:00:01.62,0:00:02.98,Default,,0,0,0,,99 .9
+Dialogue: 0,0:00:02.98,0:00:03.52,Default,,0,0,0,,PERCENT OF
+Dialogue: 0,0:00:03.52,0:00:04.10,Default,,0,0,0,,LIGHT SPEED
+Dialogue: 0,0:00:04.10,0:00:05.40,Default,,0,0,0,,YOUR JOURNEY
+Dialogue: 0,0:00:05.40,0:00:06.00,Default,,0,0,0,,BECOMES A
+Dialogue: 0,0:00:06.00,0:00:06.80,Default,,0,0,0,,VOYAGE THROUGH
+Dialogue: 0,0:00:06.80,0:00:07.94,Default,,0,0,0,,IMPOSSIBLE PHYSICS?
+Dialogue: 0,0:00:08.75,0:00:09.71,Default,,0,0,0,,THIS SPEED
+Dialogue: 0,0:00:09.71,0:00:10.47,Default,,0,0,0,,IS INCREDIBLY
+Dialogue: 0,0:00:10.47,0:00:11.83,Default,,0,0,0,,FAST. IT
+Dialogue: 0,0:00:11.83,0:00:12.25,Default,,0,0,0,,IS NEARLY
+Dialogue: 0,0:00:12.25,0:00:13.01,Default,,0,0,0,,THE ULTIMATE
+Dialogue: 0,0:00:13.01,0:00:14.01,Default,,0,0,0,,COSMIC LIMIT.
+Dialogue: 0,0:00:14.63,0:00:15.53,Default,,0,0,0,,EINSTEIN'S SPECIAL
+Dialogue: 0,0:00:15.53,0:00:16.99,Default,,0,0,0,,RELATIVITY GOVERNS
+Dialogue: 0,0:00:16.99,0:00:17.75,Default,,0,0,0,,THIS ENTIRE
+Dialogue: 0,0:00:17.75,0:00:18.33,Default,,0,0,0,,SCENARIO.
+Dialogue: 0,0:00:19.18,0:00:19.91,Default,,0,0,0,,THE FIRST
+Dialogue: 0,0:00:19.91,0:00:20.64,Default,,0,0,0,,STRANGE EFFECT
+Dialogue: 0,0:00:20.64,0:00:21.28,Default,,0,0,0,,IS TIME
+Dialogue: 0,0:00:21.28,0:00:22.71,Default,,0,0,0,,DILATION. TIME
+Dialogue: 0,0:00:22.71,0:00:23.39,Default,,0,0,0,,ITSELF SLOWS
+Dialogue: 0,0:00:23.39,0:00:24.09,Default,,0,0,0,,DOWN FOR
+Dialogue: 0,0:00:24.09,0:00:25.26,Default,,0,0,0,,YOU. EXTERNAL
+Dialogue: 0,0:00:25.26,0:00:26.18,Default,,0,0,0,,OBSERVERS SEE
+Dialogue: 0,0:00:26.18,0:00:26.66,Default,,0,0,0,,YOUR CLOCK
+Dialogue: 0,0:00:26.66,0:00:27.40,Default,,0,0,0,,MOVING MUCH
+Dialogue: 0,0:00:27.40,0:00:28.04,Default,,0,0,0,,SLOWER THAN
+Dialogue: 0,0:00:28.04,0:00:28.54,Default,,0,0,0,,THEIR OWN.
+Dialogue: 0,0:00:29.27,0:00:29.89,Default,,0,0,0,,IF YOU
+Dialogue: 0,0:00:29.89,0:00:30.57,Default,,0,0,0,,TRAVELED FOR
+Dialogue: 0,0:00:30.57,0:00:31.11,Default,,0,0,0,,WHAT FEELS
+Dialogue: 0,0:00:31.11,0:00:31.75,Default,,0,0,0,,LIKE ONLY
+Dialogue: 0,0:00:31.75,0:00:32.07,Default,,0,0,0,,A FEW
+Dialogue: 0,0:00:32.07,0:00:33.35,Default,,0,0,0,,YEARS, DECADES
+Dialogue: 0,0:00:33.35,0:00:34.05,Default,,0,0,0,,COULD PASS
+Dialogue: 0,0:00:34.05,0:00:34.71,Default,,0,0,0,,BACK HOME.
+Dialogue: 0,0:00:35.41,0:00:35.94,Default,,0,0,0,,THIS DIFFERENCE
+Dialogue: 0,0:00:35.94,0:00:36.52,Default,,0,0,0,,BETWEEN YOUR
+Dialogue: 0,0:00:36.52,0:00:37.11,Default,,0,0,0,,TIME AND
+Dialogue: 0,0:00:37.11,0:00:37.84,Default,,0,0,0,,THEIRS IS
+Dialogue: 0,0:00:37.84,0:00:38.77,Default,,0,0,0,,PROFOUND AND
+Dialogue: 0,0:00:38.77,0:00:39.94,Default,,0,0,0,,ABSOLUTELY REAL.
+Dialogue: 0,0:00:40.67,0:00:41.79,Default,,0,0,0,,ANOTHER BIZARRE
+Dialogue: 0,0:00:41.79,0:00:42.85,Default,,0,0,0,,CONSEQUENCE IS
+Dialogue: 0,0:00:42.85,0:00:43.85,Default,,0,0,0,,LENGTH CONTRACTION.
+Dialogue: 0,0:00:44.65,0:00:45.41,Default,,0,0,0,,DISTANCES IN
+Dialogue: 0,0:00:45.41,0:00:45.99,Default,,0,0,0,,YOUR DIRECTION
+Dialogue: 0,0:00:45.99,0:00:46.67,Default,,0,0,0,,OF TRAVEL
+Dialogue: 0,0:00:46.67,0:00:47.23,Default,,0,0,0,,APPEAR TO
+Dialogue: 0,0:00:47.23,0:00:48.39,Default,,0,0,0,,SHRINK. THE
+Dialogue: 0,0:00:48.39,0:00:49.31,Default,,0,0,0,,ENTIRE UNIVERSE
+Dialogue: 0,0:00:49.31,0:00:49.93,Default,,0,0,0,,SEEMS TO
+Dialogue: 0,0:00:49.93,0:00:50.59,Default,,0,0,0,,COMPRESS FOR
+Dialogue: 0,0:00:50.59,0:00:50.81,Default,,0,0,0,,YOU.
+Dialogue: 0,0:00:51.45,0:00:52.71,Default,,0,0,0,,GALAXIES AHEAD
+Dialogue: 0,0:00:52.71,0:00:53.49,Default,,0,0,0,,APPEAR CLOSER
+Dialogue: 0,0:00:53.49,0:00:53.87,Default,,0,0,0,,THAN THEY
+Dialogue: 0,0:00:53.87,0:00:54.33,Default,,0,0,0,,SHOULD BE.
+Dialogue: 0,0:00:54.95,0:00:55.61,Default,,0,0,0,,THE VASTNESS
+Dialogue: 0,0:00:55.61,0:00:56.09,Default,,0,0,0,,OF SPACE
+Dialogue: 0,0:00:56.09,0:00:56.99,Default,,0,0,0,,IS WARPED
+Dialogue: 0,0:00:56.99,0:00:57.41,Default,,0,0,0,,BY YOUR
+Dialogue: 0,0:00:57.41,0:00:58.65,Default,,0,0,0,,INCREDIBLE VELOCITY.
+Dialogue: 0,0:00:59.35,0:00:59.99,Default,,0,0,0,,THIS WARPING
+Dialogue: 0,0:00:59.99,0:01:00.67,Default,,0,0,0,,CREATES A
+Dialogue: 0,0:01:00.67,0:01:01.59,Default,,0,0,0,,POWERFUL VISUAL
+Dialogue: 0,0:01:01.59,0:01:02.43,Default,,0,0,0,,ILLUSION OF
+Dialogue: 0,0:01:02.43,0:01:02.79,Default,,0,0,0,,SPEED.
+Dialogue: 0,0:01:03.55,0:01:04.95,Default,,0,0,0,,ENERGY REQUIREMENTS
+Dialogue: 0,0:01:04.95,0:01:06.25,Default,,0,0,0,,BECOME ASTRONOMICAL.
+Dialogue: 0,0:01:06.89,0:01:07.35,Default,,0,0,0,,TO PUSH
+Dialogue: 0,0:01:07.35,0:01:08.01,Default,,0,0,0,,MASS THIS
+Dialogue: 0,0:01:08.01,0:01:08.87,Default,,0,0,0,,FAST DEMANDS
+Dialogue: 0,0:01:08.87,0:01:09.39,Default,,0,0,0,,AN AMOUNT
+Dialogue: 0,0:01:09.39,0:01:10.05,Default,,0,0,0,,OF ENERGY
+Dialogue: 0,0:01:10.05,0:01:10.83,Default,,0,0,0,,THAT APPROACHES
+Dialogue: 0,0:01:10.83,0:01:12.47,Default,,0,0,0,,INFINITY. THIS
+Dialogue: 0,0:01:12.47,0:01:12.89,Default,,0,0,0,,IS THE
+Dialogue: 0,0:01:12.89,0:01:13.75,Default,,0,0,0,,ULTIMATE HURDLE
+Dialogue: 0,0:01:13.75,0:01:14.71,Default,,0,0,0,,FOR INTERSTELLAR
+Dialogue: 0,0:01:14.71,0:01:15.19,Default,,0,0,0,,TRAVEL.
+Dialogue: 0,0:01:15.90,0:01:17.34,Default,,0,0,0,,RELATIVISTIC MASS
+Dialogue: 0,0:01:17.34,0:01:18.30,Default,,0,0,0,,INCREASE IS
+Dialogue: 0,0:01:18.30,0:01:19.10,Default,,0,0,0,,ANOTHER FACTOR.
+Dialogue: 0,0:01:19.74,0:01:20.26,Default,,0,0,0,,YOUR SHIP'S
+Dialogue: 0,0:01:20.26,0:01:21.02,Default,,0,0,0,,MASS APPEARS
+Dialogue: 0,0:01:21.02,0:01:21.56,Default,,0,0,0,,TO GROW
+Dialogue: 0,0:01:21.56,0:01:22.50,Default,,0,0,0,,TOWARD INFINITY.
+Dialogue: 0,0:01:23.20,0:01:24.14,Default,,0,0,0,,ACCELERATING IT
+Dialogue: 0,0:01:24.14,0:01:25.08,Default,,0,0,0,,REQUIRES EVER
+Dialogue: 0,0:01:25.08,0:01:25.68,Default,,0,0,0,,MORE AND
+Dialogue: 0,0:01:25.68,0:01:26.30,Default,,0,0,0,,MORE POWER.
+Dialogue: 0,0:01:27.02,0:01:28.24,Default,,0,0,0,,ALSO, LIGHT
+Dialogue: 0,0:01:28.24,0:01:29.08,Default,,0,0,0,,ITSELF BEHAVES
+Dialogue: 0,0:01:29.08,0:01:30.96,Default,,0,0,0,,STRANGELY. PHOTONS
+Dialogue: 0,0:01:30.96,0:01:31.84,Default,,0,0,0,,EMITTED FORWARD
+Dialogue: 0,0:01:31.84,0:01:32.68,Default,,0,0,0,,APPEAR BLUE
+Dialogue: 0,0:01:32.68,0:01:33.84,Default,,0,0,0,,-SHIFTED. LIGHT
+Dialogue: 0,0:01:33.84,0:01:34.66,Default,,0,0,0,,WAVES BECOME
+Dialogue: 0,0:01:34.66,0:01:35.56,Default,,0,0,0,,COMPRESSED TOWARD
+Dialogue: 0,0:01:35.56,0:01:36.00,Default,,0,0,0,,THE BLUE
+Dialogue: 0,0:01:36.00,0:01:36.46,Default,,0,0,0,,END OF
+Dialogue: 0,0:01:36.46,0:01:36.90,Default,,0,0,0,,THE SPECTRUM.
+Dialogue: 0,0:01:37.70,0:01:38.84,Default,,0,0,0,,GAMMA RAYS
+Dialogue: 0,0:01:38.84,0:01:39.60,Default,,0,0,0,,BECOME MORE
+Dialogue: 0,0:01:39.60,0:01:40.90,Default,,0,0,0,,INTENSE. THE
+Dialogue: 0,0:01:40.90,0:01:41.92,Default,,0,0,0,,ENVIRONMENT BECOMES
+Dialogue: 0,0:01:41.92,0:01:43.06,Default,,0,0,0,,LETHALLY ENERGETIC.
+Dialogue: 0,0:01:43.76,0:01:45.14,Default,,0,0,0,,RADIATION SHIELDING
+Dialogue: 0,0:01:45.14,0:01:45.74,Default,,0,0,0,,BECOMES AN
+Dialogue: 0,0:01:45.74,0:01:46.92,Default,,0,0,0,,ABSOLUTE NECESSITY
+Dialogue: 0,0:01:46.92,0:01:47.64,Default,,0,0,0,,FOR ANY
+Dialogue: 0,0:01:47.64,0:01:48.70,Default,,0,0,0,,SURVIVAL ATTEMPT.
+Dialogue: 0,0:01:49.45,0:01:50.73,Default,,0,0,0,,HOWEVER, REACHING
+Dialogue: 0,0:01:50.73,0:01:51.35,Default,,0,0,0,,THAT SPEED
+Dialogue: 0,0:01:51.35,0:01:52.23,Default,,0,0,0,,IS IMPOSSIBLE
+Dialogue: 0,0:01:52.23,0:01:52.91,Default,,0,0,0,,FOR ANYTHING
+Dialogue: 0,0:01:52.91,0:01:53.89,Default,,0,0,0,,POSSESSING MASS.
+Dialogue: 0,0:01:54.71,0:01:55.53,Default,,0,0,0,,MASS REQUIRES
+Dialogue: 0,0:01:55.53,0:01:56.29,Default,,0,0,0,,AN INFINITE
+Dialogue: 0,0:01:56.29,0:01:56.87,Default,,0,0,0,,AMOUNT OF
+Dialogue: 0,0:01:56.87,0:01:57.69,Default,,0,0,0,,ENERGY TO
+Dialogue: 0,0:01:57.69,0:01:58.09,Default,,0,0,0,,REACH THE
+Dialogue: 0,0:01:58.09,0:01:58.53,Default,,0,0,0,,SPEED OF
+Dialogue: 0,0:01:58.53,0:01:59.21,Default,,0,0,0,,LIGHT ITSELF.
+Dialogue: 0,0:01:59.97,0:02:00.85,Default,,0,0,0,,SO, WHILE
+Dialogue: 0,0:02:00.85,0:02:01.27,Default,,0,0,0,,WE CANNOT
+Dialogue: 0,0:02:01.27,0:02:02.03,Default,,0,0,0,,MATCH LIGHT
+Dialogue: 0,0:02:02.03,0:02:03.09,Default,,0,0,0,,SPEED, WE
+Dialogue: 0,0:02:03.09,0:02:03.61,Default,,0,0,0,,CAN APPROACH
+Dialogue: 0,0:02:03.61,0:02:04.71,Default,,0,0,0,,IT. MINOR
+Dialogue: 0,0:02:04.71,0:02:05.43,Default,,0,0,0,,SHIFTS IN
+Dialogue: 0,0:02:05.43,0:02:05.95,Default,,0,0,0,,TIME AND
+Dialogue: 0,0:02:05.95,0:02:06.75,Default,,0,0,0,,SPACE BECOME
+Dialogue: 0,0:02:06.75,0:02:07.83,Default,,0,0,0,,NOTICEABLE EVEN
+Dialogue: 0,0:02:07.83,0:02:08.53,Default,,0,0,0,,AT FRACTIONS
+Dialogue: 0,0:02:08.53,0:02:09.03,Default,,0,0,0,,OF THAT
+Dialogue: 0,0:02:09.03,0:02:10.29,Default,,0,0,0,,INCREDIBLE VELOCITY.
+Dialogue: 0,0:02:11.07,0:02:12.16,Default,,0,0,0,,THESE EXTREME
+Dialogue: 0,0:02:12.16,0:02:13.13,Default,,0,0,0,,PHYSICS CONCEPTS
+Dialogue: 0,0:02:13.13,0:02:13.85,Default,,0,0,0,,SHAPE OUR
+Dialogue: 0,0:02:13.85,0:02:14.73,Default,,0,0,0,,UNDERSTANDING OF
+Dialogue: 0,0:02:14.73,0:02:15.25,Default,,0,0,0,,THE COSMOS.
+Dialogue: 0,0:02:15.88,0:02:16.59,Default,,0,0,0,,THEY DEFINE
+Dialogue: 0,0:02:16.59,0:02:17.39,Default,,0,0,0,,THE ABSOLUTE
+Dialogue: 0,0:02:17.39,0:02:18.39,Default,,0,0,0,,BOUNDARIES OF
+Dialogue: 0,0:02:18.39,0:02:18.75,Default,,0,0,0,,WHAT IS
+Dialogue: 0,0:02:18.75,0:02:19.89,Default,,0,0,0,,PHYSICALLY POSSIBLE
+Dialogue: 0,0:02:19.89,0:02:20.27,Default,,0,0,0,,IN THE
+Dialogue: 0,0:02:20.27,0:02:20.59,Default,,0,0,0,,UNIVERSE.
+Dialogue: 0,0:02:21.45,0:02:22.29,Default,,0,0,0,,COULD FUTURE
+Dialogue: 0,0:02:22.29,0:02:23.61,Default,,0,0,0,,TECHNOLOGY CIRCUMVENT
+Dialogue: 0,0:02:23.61,0:02:24.21,Default,,0,0,0,,THESE RULES?
+Dialogue: 0,0:02:24.87,0:02:26.05,Default,,0,0,0,,PERHAPS, BUT
+Dialogue: 0,0:02:26.05,0:02:26.45,Default,,0,0,0,,FOR NOW
+Dialogue: 0,0:02:26.45,0:02:27.13,Default,,0,0,0,,THE SPEED
+Dialogue: 0,0:02:27.13,0:02:27.53,Default,,0,0,0,,OF LIGHT
+Dialogue: 0,0:02:27.53,0:02:28.27,Default,,0,0,0,,REMAINS THE
+Dialogue: 0,0:02:28.27,0:02:29.27,Default,,0,0,0,,ULTIMATE COSMIC
+Dialogue: 0,0:02:29.27,0:02:30.13,Default,,0,0,0,,SPEED LIMIT
+Dialogue: 0,0:02:30.13,0:02:30.61,Default,,0,0,0,,FOR ALL
+Dialogue: 0,0:02:30.61,0:02:30.95,Default,,0,0,0,,MATTER.

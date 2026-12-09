@@ -1,0 +1,170 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,78,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.66,Default,,0,0,0,,WHAT IF
+Dialogue: 0,0:00:00.66,0:00:01.24,Default,,0,0,0,,YOU DRIFTED
+Dialogue: 0,0:00:01.24,0:00:01.78,Default,,0,0,0,,TOWARD AN
+Dialogue: 0,0:00:01.78,0:00:02.98,Default,,0,0,0,,INESCAPABLE COSMIC
+Dialogue: 0,0:00:02.98,0:00:04.34,Default,,0,0,0,,VOID? IMAGINE
+Dialogue: 0,0:00:04.34,0:00:05.20,Default,,0,0,0,,CROSSING THE
+Dialogue: 0,0:00:05.20,0:00:05.92,Default,,0,0,0,,BOUNDARY OF
+Dialogue: 0,0:00:05.92,0:00:06.22,Default,,0,0,0,,A BLACK
+Dialogue: 0,0:00:06.22,0:00:07.38,Default,,0,0,0,,HOLE. THE
+Dialogue: 0,0:00:07.38,0:00:07.80,Default,,0,0,0,,PULL OF
+Dialogue: 0,0:00:07.80,0:00:08.76,Default,,0,0,0,,GRAVITY BECOMES
+Dialogue: 0,0:00:08.76,0:00:10.26,Default,,0,0,0,,OVERWHELMINGLY STRONG.
+Dialogue: 0,0:00:11.05,0:00:12.01,Default,,0,0,0,,NOTHING CAN
+Dialogue: 0,0:00:12.01,0:00:12.53,Default,,0,0,0,,ESCAPE ITS
+Dialogue: 0,0:00:12.53,0:00:13.33,Default,,0,0,0,,GRASP ONCE
+Dialogue: 0,0:00:13.33,0:00:13.75,Default,,0,0,0,,YOU CROSS
+Dialogue: 0,0:00:13.75,0:00:14.27,Default,,0,0,0,,THE POINT
+Dialogue: 0,0:00:14.27,0:00:14.65,Default,,0,0,0,,OF NO
+Dialogue: 0,0:00:14.65,0:00:15.87,Default,,0,0,0,,RETURN, KNOWN
+Dialogue: 0,0:00:15.87,0:00:16.25,Default,,0,0,0,,AS THE
+Dialogue: 0,0:00:16.25,0:00:17.11,Default,,0,0,0,,EVENT HORIZON.
+Dialogue: 0,0:00:17.73,0:00:18.93,Default,,0,0,0,,GRAVITY DOMINATES
+Dialogue: 0,0:00:18.93,0:00:19.37,Default,,0,0,0,,COMPLETELY.
+Dialogue: 0,0:00:20.25,0:00:20.93,Default,,0,0,0,,AS YOU
+Dialogue: 0,0:00:20.93,0:00:21.31,Default,,0,0,0,,NEAR THE
+Dialogue: 0,0:00:21.31,0:00:22.13,Default,,0,0,0,,EVENT HORIZON,
+Dialogue: 0,0:00:22.69,0:00:23.37,Default,,0,0,0,,TIDAL FORCES
+Dialogue: 0,0:00:23.37,0:00:23.99,Default,,0,0,0,,STRETCH YOU
+Dialogue: 0,0:00:23.99,0:00:25.21,Default,,0,0,0,,APART. THIS
+Dialogue: 0,0:00:25.21,0:00:26.11,Default,,0,0,0,,EXTREME EFFECT
+Dialogue: 0,0:00:26.11,0:00:27.03,Default,,0,0,0,,IS SCIENTIFICALLY
+Dialogue: 0,0:00:27.03,0:00:27.85,Default,,0,0,0,,KNOWN AS
+Dialogue: 0,0:00:27.85,0:00:28.71,Default,,0,0,0,,SPAGHETTIFICATION.
+Dialogue: 0,0:00:29.52,0:00:30.32,Default,,0,0,0,,THE DIFFERENCE
+Dialogue: 0,0:00:30.32,0:00:31.12,Default,,0,0,0,,IN GRAVITATIONAL
+Dialogue: 0,0:00:31.12,0:00:32.02,Default,,0,0,0,,PULL BETWEEN
+Dialogue: 0,0:00:32.02,0:00:32.64,Default,,0,0,0,,YOUR HEAD
+Dialogue: 0,0:00:32.64,0:00:33.02,Default,,0,0,0,,AND YOUR
+Dialogue: 0,0:00:33.02,0:00:33.78,Default,,0,0,0,,FEET BECOMES
+Dialogue: 0,0:00:33.78,0:00:35.12,Default,,0,0,0,,IMMENSE. YOU
+Dialogue: 0,0:00:35.12,0:00:35.32,Default,,0,0,0,,WOULD BE
+Dialogue: 0,0:00:35.32,0:00:36.02,Default,,0,0,0,,STRETCHED INTO
+Dialogue: 0,0:00:36.02,0:00:36.59,Default,,0,0,0,,A THIN,
+Dialogue: 0,0:00:37.00,0:00:38.19,Default,,0,0,0,,ELONGATED STRAND
+Dialogue: 0,0:00:38.19,0:00:38.77,Default,,0,0,0,,OF MATTER.
+Dialogue: 0,0:00:39.47,0:00:40.09,Default,,0,0,0,,FOR AN
+Dialogue: 0,0:00:40.09,0:00:41.09,Default,,0,0,0,,OUTSIDE OBSERVER
+Dialogue: 0,0:00:41.09,0:00:41.95,Default,,0,0,0,,TIME WOULD
+Dialogue: 0,0:00:41.95,0:00:42.33,Default,,0,0,0,,APPEAR TO
+Dialogue: 0,0:00:42.33,0:00:43.01,Default,,0,0,0,,SLOW DOWN
+Dialogue: 0,0:00:43.01,0:00:44.63,Default,,0,0,0,,DRAMATICALLY. THEY
+Dialogue: 0,0:00:44.63,0:00:45.05,Default,,0,0,0,,WOULD SEE
+Dialogue: 0,0:00:45.05,0:00:45.53,Default,,0,0,0,,YOU FREEZE
+Dialogue: 0,0:00:45.53,0:00:46.03,Default,,0,0,0,,NEAR THE
+Dialogue: 0,0:00:46.03,0:00:47.19,Default,,0,0,0,,HORIZON NEVER
+Dialogue: 0,0:00:47.19,0:00:47.99,Default,,0,0,0,,QUITE CROSSING
+Dialogue: 0,0:00:47.99,0:00:48.27,Default,,0,0,0,,IT
+Dialogue: 0,0:00:48.87,0:00:49.47,Default,,0,0,0,,BUT FOR
+Dialogue: 0,0:00:49.47,0:00:50.27,Default,,0,0,0,,YOU, TIME
+Dialogue: 0,0:00:50.27,0:00:50.89,Default,,0,0,0,,WOULD PROCEED
+Dialogue: 0,0:00:50.89,0:00:51.81,Default,,0,0,0,,NORMALLY AS
+Dialogue: 0,0:00:51.81,0:00:52.25,Default,,0,0,0,,YOU FALL
+Dialogue: 0,0:00:52.25,0:00:53.53,Default,,0,0,0,,INWARD. THE
+Dialogue: 0,0:00:53.53,0:00:54.33,Default,,0,0,0,,STRETCHING HAPPENS
+Dialogue: 0,0:00:54.33,0:00:55.13,Default,,0,0,0,,VERY QUICKLY
+Dialogue: 0,0:00:55.13,0:00:55.51,Default,,0,0,0,,IN YOUR
+Dialogue: 0,0:00:55.51,0:00:56.15,Default,,0,0,0,,OWN FRAME
+Dialogue: 0,0:00:56.15,0:00:56.71,Default,,0,0,0,,OF REFERENCE.
+Dialogue: 0,0:00:57.52,0:00:58.38,Default,,0,0,0,,BEYOND THE
+Dialogue: 0,0:00:58.38,0:00:59.40,Default,,0,0,0,,HORIZON, THE
+Dialogue: 0,0:00:59.40,0:01:00.02,Default,,0,0,0,,KNOWN LAWS
+Dialogue: 0,0:01:00.02,0:01:00.48,Default,,0,0,0,,OF PHYSICS
+Dialogue: 0,0:01:00.48,0:01:01.16,Default,,0,0,0,,BREAK DOWN
+Dialogue: 0,0:01:01.16,0:01:02.64,Default,,0,0,0,,COMPLETELY. YOU
+Dialogue: 0,0:01:02.64,0:01:03.08,Default,,0,0,0,,ENTER A
+Dialogue: 0,0:01:03.08,0:01:03.70,Default,,0,0,0,,REGION THAT
+Dialogue: 0,0:01:03.70,0:01:04.34,Default,,0,0,0,,IS PURELY
+Dialogue: 0,0:01:04.34,0:01:04.88,Default,,0,0,0,,THEORETICAL.
+Dialogue: 0,0:01:05.82,0:01:07.18,Default,,0,0,0,,ULTIMATELY, YOU
+Dialogue: 0,0:01:07.18,0:01:07.58,Default,,0,0,0,,WOULD REACH
+Dialogue: 0,0:01:07.58,0:01:08.58,Default,,0,0,0,,THE SINGULARITY.
+Dialogue: 0,0:01:09.14,0:01:09.64,Default,,0,0,0,,THIS IS
+Dialogue: 0,0:01:09.64,0:01:10.28,Default,,0,0,0,,THE INFINITELY
+Dialogue: 0,0:01:10.28,0:01:11.20,Default,,0,0,0,,DENSE POINT
+Dialogue: 0,0:01:11.20,0:01:12.12,Default,,0,0,0,,LOCATED AT
+Dialogue: 0,0:01:12.12,0:01:12.54,Default,,0,0,0,,THE VERY
+Dialogue: 0,0:01:12.54,0:01:13.10,Default,,0,0,0,,CORE OF
+Dialogue: 0,0:01:13.10,0:01:13.42,Default,,0,0,0,,THE BLACK
+Dialogue: 0,0:01:13.42,0:01:13.74,Default,,0,0,0,,HOLE.
+Dialogue: 0,0:01:14.45,0:01:15.27,Default,,0,0,0,,THE MATTER
+Dialogue: 0,0:01:15.27,0:01:15.99,Default,,0,0,0,,THAT FORMS
+Dialogue: 0,0:01:15.99,0:01:16.37,Default,,0,0,0,,YOU WOULD
+Dialogue: 0,0:01:16.37,0:01:16.87,Default,,0,0,0,,BE CRUSHED
+Dialogue: 0,0:01:16.87,0:01:17.31,Default,,0,0,0,,OUT OF
+Dialogue: 0,0:01:17.31,0:01:18.65,Default,,0,0,0,,EXISTENCE, YOUR
+Dialogue: 0,0:01:18.65,0:01:19.57,Default,,0,0,0,,PHYSICAL STRUCTURE
+Dialogue: 0,0:01:19.57,0:01:20.07,Default,,0,0,0,,WOULD CEASE
+Dialogue: 0,0:01:20.07,0:01:20.51,Default,,0,0,0,,TO HOLD
+Dialogue: 0,0:01:20.51,0:01:21.39,Default,,0,0,0,,TOGETHER UNDER
+Dialogue: 0,0:01:21.39,0:01:22.05,Default,,0,0,0,,THIS IMMENSE
+Dialogue: 0,0:01:22.05,0:01:22.61,Default,,0,0,0,,PRESSURE.
+Dialogue: 0,0:01:23.30,0:01:24.64,Default,,0,0,0,,SCIENTISTS BELIEVE
+Dialogue: 0,0:01:24.64,0:01:25.44,Default,,0,0,0,,THAT INSIDE
+Dialogue: 0,0:01:25.44,0:01:26.58,Default,,0,0,0,,THE SINGULARITY,
+Dialogue: 0,0:01:26.92,0:01:27.50,Default,,0,0,0,,OUR CURRENT
+Dialogue: 0,0:01:27.50,0:01:28.32,Default,,0,0,0,,UNDERSTANDING OF
+Dialogue: 0,0:01:28.32,0:01:28.92,Default,,0,0,0,,TIME AND
+Dialogue: 0,0:01:28.92,0:01:29.72,Default,,0,0,0,,SPACE FAILS.
+Dialogue: 0,0:01:30.44,0:01:30.88,Default,,0,0,0,,IT REMAINS
+Dialogue: 0,0:01:30.88,0:01:31.50,Default,,0,0,0,,A REALM
+Dialogue: 0,0:01:31.50,0:01:32.12,Default,,0,0,0,,OF PURE,
+Dialogue: 0,0:01:32.52,0:01:33.50,Default,,0,0,0,,UNPROVEN PHYSICS
+Dialogue: 0,0:01:33.50,0:01:33.96,Default,,0,0,0,,THEORY.
+Dialogue: 0,0:01:34.70,0:01:35.86,Default,,0,0,0,,HAWKING RADIATION
+Dialogue: 0,0:01:35.86,0:01:36.96,Default,,0,0,0,,SUGGESTS BLACK
+Dialogue: 0,0:01:36.96,0:01:38.04,Default,,0,0,0,,HOLES SLOWLY
+Dialogue: 0,0:01:38.04,0:01:39.04,Default,,0,0,0,,EVAPORATE OVER
+Dialogue: 0,0:01:39.04,0:01:39.76,Default,,0,0,0,,VAST TIME
+Dialogue: 0,0:01:39.76,0:01:41.30,Default,,0,0,0,,SCALES. HOWEVER,
+Dialogue: 0,0:01:41.66,0:01:42.18,Default,,0,0,0,,THIS PROCESS
+Dialogue: 0,0:01:42.18,0:01:42.84,Default,,0,0,0,,TAKES AN
+Dialogue: 0,0:01:42.84,0:01:43.84,Default,,0,0,0,,INCREDIBLY LONG
+Dialogue: 0,0:01:43.84,0:01:44.32,Default,,0,0,0,,TIME.
+Dialogue: 0,0:01:45.05,0:01:45.79,Default,,0,0,0,,SO IF
+Dialogue: 0,0:01:45.79,0:01:46.13,Default,,0,0,0,,YOU FELL
+Dialogue: 0,0:01:46.13,0:01:46.95,Default,,0,0,0,,IN THE
+Dialogue: 0,0:01:46.95,0:01:47.49,Default,,0,0,0,,JOURNEY WOULD
+Dialogue: 0,0:01:47.49,0:01:48.11,Default,,0,0,0,,END IN
+Dialogue: 0,0:01:48.11,0:01:49.23,Default,,0,0,0,,ULTIMATE COMPRESSION
+Dialogue: 0,0:01:49.23,0:01:50.49,Default,,0,0,0,,THE UNIVERSE
+Dialogue: 0,0:01:50.49,0:01:51.27,Default,,0,0,0,,WOULD EFFECTIVELY
+Dialogue: 0,0:01:51.27,0:01:52.33,Default,,0,0,0,,CONSUME ALL
+Dialogue: 0,0:01:52.33,0:01:52.91,Default,,0,0,0,,MATTER YOU
+Dialogue: 0,0:01:52.91,0:01:53.31,Default,,0,0,0,,CONTAINED
+Dialogue: 0,0:01:54.22,0:01:55.04,Default,,0,0,0,,THE JOURNEY
+Dialogue: 0,0:01:55.04,0:01:55.52,Default,,0,0,0,,INTO THE
+Dialogue: 0,0:01:55.52,0:01:56.12,Default,,0,0,0,,BLACK HOLE
+Dialogue: 0,0:01:56.12,0:01:56.64,Default,,0,0,0,,IS A
+Dialogue: 0,0:01:56.64,0:01:57.60,Default,,0,0,0,,PROFOUND TEST
+Dialogue: 0,0:01:57.60,0:01:58.28,Default,,0,0,0,,OF PHYSICAL
+Dialogue: 0,0:01:58.28,0:01:59.58,Default,,0,0,0,,LIMITS. IT
+Dialogue: 0,0:01:59.58,0:02:00.16,Default,,0,0,0,,PUSHES THE
+Dialogue: 0,0:02:00.16,0:02:00.98,Default,,0,0,0,,BOUNDARIES OF
+Dialogue: 0,0:02:00.98,0:02:01.30,Default,,0,0,0,,WHAT WE
+Dialogue: 0,0:02:01.30,0:02:02.36,Default,,0,0,0,,CURRENTLY UNDERSTAND
+Dialogue: 0,0:02:02.36,0:02:03.16,Default,,0,0,0,,ABOUT REALITY.
+Dialogue: 0,0:02:03.92,0:02:04.82,Default,,0,0,0,,THE FINAL
+Dialogue: 0,0:02:04.82,0:02:05.26,Default,,0,0,0,,FATE OF
+Dialogue: 0,0:02:05.26,0:02:05.86,Default,,0,0,0,,MATTER NEAR
+Dialogue: 0,0:02:05.86,0:02:06.66,Default,,0,0,0,,THESE COSMIC
+Dialogue: 0,0:02:06.66,0:02:07.92,Default,,0,0,0,,GIANTS REMAINS
+Dialogue: 0,0:02:07.92,0:02:08.48,Default,,0,0,0,,ONE OF
+Dialogue: 0,0:02:08.48,0:02:09.52,Default,,0,0,0,,SCIENCE'S DEEPEST
+Dialogue: 0,0:02:09.52,0:02:11.08,Default,,0,0,0,,MYSTERIES. WHAT
+Dialogue: 0,0:02:11.08,0:02:11.92,Default,,0,0,0,,OTHER INCREDIBLE
+Dialogue: 0,0:02:11.92,0:02:12.74,Default,,0,0,0,,SECRETS ARE
+Dialogue: 0,0:02:12.74,0:02:13.26,Default,,0,0,0,,HIDDEN OUT
+Dialogue: 0,0:02:13.26,0:02:13.66,Default,,0,0,0,,THERE IN
+Dialogue: 0,0:02:13.66,0:02:14.16,Default,,0,0,0,,THE COSMOS?

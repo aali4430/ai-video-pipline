@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if the Sun disappeared? | What If #6",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#sun",
+    "#apocalypse",
+    "#space",
+    "#science"
+  ],
+  "tags": "what if, sun disappears, extinction, space, solar system, apocalypse",
+  "cover": "SUN VANISHES FOREVER?",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#SpaceTok",
+    "#Science",
+    "#SolarSystem",
+    "#Disaster"
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 150
+  },
+  "thumbnail": {
+    "text": "WHAT IF THE SUN DISAPPEARED?",
+    "image_prompt": "Vertical 9:16 photorealistic dramatic shot of a desolate Earth landscape under a pitch-black, starless sky, immense sense of dread, cinematic lighting, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 6,
+      "narration": "Imagine the Sun simply vanishing from the sky. No warning, no flash.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic deep space view showing a sudden, absolute blackness where the sun used to be, distant stars visible in a void, dramatic contrast, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow zoom out from the void",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 7,
+      "narration": "The immediate effect is absolute darkness everywhere.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic view of a city street at night, suddenly plunged into total, unnatural darkness, emergency lights barely visible, high contrast, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the dark city street",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 8,
+      "narration": "Earth would lose its primary heat source instantly.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic view of Earth's surface, showing visible temperature gradients rapidly dropping, deep blue and cold tones, atmospheric perspective, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in toward the planet",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 9,
+      "narration": "Within hours, surface temperatures would plummet rapidly.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic depiction of a frozen landscape, ice formations spreading quickly across the ground, harsh blue lighting, extreme cold atmosphere, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the freezing terrain",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 10,
+      "narration": "The atmosphere would begin to freeze and settle out.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic visualization of atmospheric gases condensing and falling like snow, Earth seen from space, muted grey and white tones, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the atmosphere",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 11,
+      "narration": "Ocean currents would slow down, losing their energy.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic underwater shot of deep ocean currents visibly slowing and becoming sluggish, dark blue water, muted light rays, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan following the sluggish current",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 12,
+      "narration": "Plant life would die off quickly without photosynthesis.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic close-up of a vibrant green plant suddenly turning brown and brittle, frost forming on the leaves, desaturated colors, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the dying plant",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 13,
+      "narration": "The food chain collapses almost immediately after.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic scene of a barren landscape with skeletal remains of animals, heavy frost covering the ground, bleak lighting, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull back from the desolate scene",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 14,
+      "narration": "Without solar energy, all biological processes cease.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 abstract representation of cellular life ceasing, glowing forms fading into darkness, scientific visualization style, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the fading energy",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 15,
+      "narration": "After several weeks, the surface becomes completely frozen.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 view of Earth completely encased in a thick, uniform layer of ice, viewed from a high orbit, monochromatic blue and white, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the icy sphere",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 16,
+      "narration": "The Moon would still orbit, but Earth would be a frozen tomb.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 shot of the Moon orbiting a dark, lifeless Earth, distant pinpricks of starlight visible in the background, cold blue tones, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull back to show the orbit",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 17,
+      "narration": "The Earth would become a dark, silent, frozen sphere.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 highly dramatic, wide shot of a black Earth against the backdrop of deep space, the only light source is faint distant stars, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the dark planet",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 13,
+      "duration_seconds": 18,
+      "narration": "Radiation from the Sun would also cease to bombard us.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 visualization of solar wind particles abruptly stopping at the edge of the atmosphere, sharp contrast between vibrant energy and sudden void, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the atmospheric boundary",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 14,
+      "duration_seconds": 19,
+      "narration": "Life on Earth would be utterly extinguished without light.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 extreme close-up on a single piece of frozen, inorganic rock in absolute blackness, emphasizing finality, highly textured, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the rock surface",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 15,
+      "duration_seconds": 20,
+      "narration": "So, when the Sun disappears, the end is swift and absolute.",
+      "thumbnail_text": "SUN VANISHES FOREVER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 vast, silent image of the cosmos, only distant nebulae glowing faintly against the blackness, overwhelming scale, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull back to show the immensity of space",
+        "transition": "cut"
+      }
+    }
+  ]
+}

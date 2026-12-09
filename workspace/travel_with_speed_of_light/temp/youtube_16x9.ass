@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.62,Default,,0,0,0,,What if you could travel at
+Dialogue: 0,0:00:01.62,0:00:04.10,Default,,0,0,0,,99 .9 percent of light speed
+Dialogue: 0,0:00:04.10,0:00:06.80,Default,,0,0,0,,your journey becomes a voyage through
+Dialogue: 0,0:00:06.80,0:00:07.94,Default,,0,0,0,,impossible physics?
+Dialogue: 0,0:00:08.75,0:00:11.83,Default,,0,0,0,,This speed is incredibly fast. It
+Dialogue: 0,0:00:11.83,0:00:14.01,Default,,0,0,0,,is nearly the ultimate cosmic limit.
+Dialogue: 0,0:00:14.63,0:00:17.75,Default,,0,0,0,,Einstein's special relativity governs this entire
+Dialogue: 0,0:00:17.75,0:00:18.33,Default,,0,0,0,,scenario.
+Dialogue: 0,0:00:19.18,0:00:21.28,Default,,0,0,0,,The first strange effect is time
+Dialogue: 0,0:00:21.28,0:00:24.09,Default,,0,0,0,,dilation. Time itself slows down for
+Dialogue: 0,0:00:24.09,0:00:26.66,Default,,0,0,0,,you. External observers see your clock
+Dialogue: 0,0:00:26.66,0:00:28.54,Default,,0,0,0,,moving much slower than their own.
+Dialogue: 0,0:00:29.27,0:00:31.11,Default,,0,0,0,,If you traveled for what feels
+Dialogue: 0,0:00:31.11,0:00:33.35,Default,,0,0,0,,like only a few years, decades
+Dialogue: 0,0:00:33.35,0:00:35.94,Default,,0,0,0,,could pass back home. This difference
+Dialogue: 0,0:00:35.94,0:00:37.84,Default,,0,0,0,,between your time and theirs is
+Dialogue: 0,0:00:37.84,0:00:39.94,Default,,0,0,0,,profound and absolutely real.
+Dialogue: 0,0:00:40.67,0:00:43.85,Default,,0,0,0,,Another bizarre consequence is length contraction.
+Dialogue: 0,0:00:44.65,0:00:46.67,Default,,0,0,0,,Distances in your direction of travel
+Dialogue: 0,0:00:46.67,0:00:49.31,Default,,0,0,0,,appear to shrink. The entire universe
+Dialogue: 0,0:00:49.31,0:00:50.81,Default,,0,0,0,,seems to compress for you.
+Dialogue: 0,0:00:51.45,0:00:53.87,Default,,0,0,0,,Galaxies ahead appear closer than they
+Dialogue: 0,0:00:53.87,0:00:56.09,Default,,0,0,0,,should be. The vastness of space
+Dialogue: 0,0:00:56.09,0:00:58.65,Default,,0,0,0,,is warped by your incredible velocity.
+Dialogue: 0,0:00:59.35,0:01:01.59,Default,,0,0,0,,This warping creates a powerful visual
+Dialogue: 0,0:01:01.59,0:01:02.79,Default,,0,0,0,,illusion of speed.
+Dialogue: 0,0:01:03.55,0:01:07.35,Default,,0,0,0,,Energy requirements become astronomical. To push
+Dialogue: 0,0:01:07.35,0:01:09.39,Default,,0,0,0,,mass this fast demands an amount
+Dialogue: 0,0:01:09.39,0:01:12.47,Default,,0,0,0,,of energy that approaches infinity. This
+Dialogue: 0,0:01:12.47,0:01:14.71,Default,,0,0,0,,is the ultimate hurdle for interstellar
+Dialogue: 0,0:01:14.71,0:01:15.19,Default,,0,0,0,,travel.
+Dialogue: 0,0:01:15.90,0:01:19.10,Default,,0,0,0,,Relativistic mass increase is another factor.
+Dialogue: 0,0:01:19.74,0:01:21.56,Default,,0,0,0,,Your ship's mass appears to grow
+Dialogue: 0,0:01:21.56,0:01:25.08,Default,,0,0,0,,toward infinity. Accelerating it requires ever
+Dialogue: 0,0:01:25.08,0:01:26.30,Default,,0,0,0,,more and more power.
+Dialogue: 0,0:01:27.02,0:01:30.96,Default,,0,0,0,,Also, light itself behaves strangely. Photons
+Dialogue: 0,0:01:30.96,0:01:33.84,Default,,0,0,0,,emitted forward appear blue -shifted. Light
+Dialogue: 0,0:01:33.84,0:01:36.00,Default,,0,0,0,,waves become compressed toward the blue
+Dialogue: 0,0:01:36.00,0:01:36.90,Default,,0,0,0,,end of the spectrum.
+Dialogue: 0,0:01:37.70,0:01:40.90,Default,,0,0,0,,Gamma rays become more intense. The
+Dialogue: 0,0:01:40.90,0:01:45.14,Default,,0,0,0,,environment becomes lethally energetic. Radiation shielding
+Dialogue: 0,0:01:45.14,0:01:47.64,Default,,0,0,0,,becomes an absolute necessity for any
+Dialogue: 0,0:01:47.64,0:01:48.70,Default,,0,0,0,,survival attempt.
+Dialogue: 0,0:01:49.45,0:01:52.23,Default,,0,0,0,,However, reaching that speed is impossible
+Dialogue: 0,0:01:52.23,0:01:55.53,Default,,0,0,0,,for anything possessing mass. Mass requires
+Dialogue: 0,0:01:55.53,0:01:57.69,Default,,0,0,0,,an infinite amount of energy to
+Dialogue: 0,0:01:57.69,0:01:59.21,Default,,0,0,0,,reach the speed of light itself.
+Dialogue: 0,0:01:59.97,0:02:02.03,Default,,0,0,0,,So, while we cannot match light
+Dialogue: 0,0:02:02.03,0:02:04.71,Default,,0,0,0,,speed, we can approach it. Minor
+Dialogue: 0,0:02:04.71,0:02:06.75,Default,,0,0,0,,shifts in time and space become
+Dialogue: 0,0:02:06.75,0:02:09.03,Default,,0,0,0,,noticeable even at fractions of that
+Dialogue: 0,0:02:09.03,0:02:10.29,Default,,0,0,0,,incredible velocity.
+Dialogue: 0,0:02:11.07,0:02:13.85,Default,,0,0,0,,These extreme physics concepts shape our
+Dialogue: 0,0:02:13.85,0:02:16.59,Default,,0,0,0,,understanding of the cosmos. They define
+Dialogue: 0,0:02:16.59,0:02:18.75,Default,,0,0,0,,the absolute boundaries of what is
+Dialogue: 0,0:02:18.75,0:02:20.59,Default,,0,0,0,,physically possible in the universe.
+Dialogue: 0,0:02:21.45,0:02:24.21,Default,,0,0,0,,Could future technology circumvent these rules?
+Dialogue: 0,0:02:24.87,0:02:27.13,Default,,0,0,0,,Perhaps, but for now the speed
+Dialogue: 0,0:02:27.13,0:02:29.27,Default,,0,0,0,,of light remains the ultimate cosmic
+Dialogue: 0,0:02:29.27,0:02:30.95,Default,,0,0,0,,speed limit for all matter.

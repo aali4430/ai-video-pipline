@@ -1,0 +1,125 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.78,Default,,0,0,0,,{\kf52}WHAT {\kf12}IF {\kf14}YOU
+Dialogue: 0,0:00:00.78,0:00:01.62,Default,,0,0,0,,{\kf16}COULD {\kf44}TRAVEL {\kf24}AT
+Dialogue: 0,0:00:01.62,0:00:03.34,Default,,0,0,0,,{\kf62}99 {\kf74}.9 {\kf36}PERCENT
+Dialogue: 0,0:00:03.34,0:00:04.10,Default,,0,0,0,,{\kf18}OF {\kf20}LIGHT {\kf38}SPEED
+Dialogue: 0,0:00:04.10,0:00:05.82,Default,,0,0,0,,{\kf90}YOUR {\kf40}JOURNEY {\kf42}BECOMES
+Dialogue: 0,0:00:05.82,0:00:06.80,Default,,0,0,0,,{\kf18}A {\kf38}VOYAGE {\kf42}THROUGH
+Dialogue: 0,0:00:06.80,0:00:07.94,Default,,0,0,0,,{\kf64}IMPOSSIBLE {\kf50}PHYSICS?
+Dialogue: 0,0:00:08.75,0:00:09.91,Default,,0,0,0,,{\kf56}THIS {\kf40}SPEED {\kf20}IS
+Dialogue: 0,0:00:09.91,0:00:11.83,Default,,0,0,0,,{\kf56}INCREDIBLY {\kf60}FAST. {\kf8}IT
+Dialogue: 0,0:00:11.83,0:00:12.53,Default,,0,0,0,,{\kf14}IS {\kf28}NEARLY {\kf28}THE
+Dialogue: 0,0:00:12.53,0:00:14.01,Default,,0,0,0,,{\kf48}ULTIMATE {\kf52}COSMIC {\kf48}LIMIT.
+Dialogue: 0,0:00:14.63,0:00:16.27,Default,,0,0,0,,{\kf58}EINSTEIN'S {\kf32}SPECIAL {\kf74}RELATIVITY
+Dialogue: 0,0:00:16.27,0:00:17.75,Default,,0,0,0,,{\kf72}GOVERNS {\kf18}THIS {\kf58}ENTIRE
+Dialogue: 0,0:00:17.75,0:00:18.33,Default,,0,0,0,,{\kf58}SCENARIO.
+Dialogue: 0,0:00:19.18,0:00:20.26,Default,,0,0,0,,{\kf46}THE {\kf28}FIRST {\kf34}STRANGE
+Dialogue: 0,0:00:20.26,0:00:21.28,Default,,0,0,0,,{\kf38}EFFECT {\kf30}IS {\kf34}TIME
+Dialogue: 0,0:00:21.28,0:00:23.04,Default,,0,0,0,,{\kf64}DILATION. {\kf34}TIME {\kf32}ITSELF
+Dialogue: 0,0:00:23.04,0:00:24.09,Default,,0,0,0,,{\kf36}SLOWS {\kf48}DOWN {\kf22}FOR
+Dialogue: 0,0:00:24.09,0:00:25.68,Default,,0,0,0,,{\kf20}YOU. {\kf46}EXTERNAL {\kf42}OBSERVERS
+Dialogue: 0,0:00:25.68,0:00:26.66,Default,,0,0,0,,{\kf50}SEE {\kf16}YOUR {\kf32}CLOCK
+Dialogue: 0,0:00:26.66,0:00:27.80,Default,,0,0,0,,{\kf44}MOVING {\kf30}MUCH {\kf40}SLOWER
+Dialogue: 0,0:00:27.80,0:00:28.54,Default,,0,0,0,,{\kf24}THAN {\kf20}THEIR {\kf30}OWN.
+Dialogue: 0,0:00:29.27,0:00:30.31,Default,,0,0,0,,{\kf52}IF {\kf10}YOU {\kf42}TRAVELED
+Dialogue: 0,0:00:30.31,0:00:31.11,Default,,0,0,0,,{\kf26}FOR {\kf18}WHAT {\kf36}FEELS
+Dialogue: 0,0:00:31.11,0:00:31.91,Default,,0,0,0,,{\kf30}LIKE {\kf34}ONLY {\kf16}A
+Dialogue: 0,0:00:31.91,0:00:33.35,Default,,0,0,0,,{\kf16}FEW {\kf42}YEARS, {\kf30}DECADES
+Dialogue: 0,0:00:33.35,0:00:34.34,Default,,0,0,0,,{\kf38}COULD {\kf32}PASS {\kf28}BACK
+Dialogue: 0,0:00:34.34,0:00:35.94,Default,,0,0,0,,{\kf38}HOME. {\kf18}THIS {\kf34}DIFFERENCE
+Dialogue: 0,0:00:35.94,0:00:36.89,Default,,0,0,0,,{\kf36}BETWEEN {\kf22}YOUR {\kf38}TIME
+Dialogue: 0,0:00:36.89,0:00:37.84,Default,,0,0,0,,{\kf22}AND {\kf36}THEIRS {\kf36}IS
+Dialogue: 0,0:00:37.84,0:00:39.44,Default,,0,0,0,,{\kf54}PROFOUND {\kf40}AND {\kf66}ABSOLUTELY
+Dialogue: 0,0:00:39.44,0:00:39.94,Default,,0,0,0,,{\kf50}REAL.
+Dialogue: 0,0:00:40.67,0:00:42.41,Default,,0,0,0,,{\kf70}ANOTHER {\kf42}BIZARRE {\kf62}CONSEQUENCE
+Dialogue: 0,0:00:42.41,0:00:43.85,Default,,0,0,0,,{\kf44}IS {\kf34}LENGTH {\kf66}CONTRACTION.
+Dialogue: 0,0:00:44.65,0:00:45.55,Default,,0,0,0,,{\kf46}DISTANCES {\kf30}IN {\kf14}YOUR
+Dialogue: 0,0:00:45.55,0:00:46.67,Default,,0,0,0,,{\kf44}DIRECTION {\kf20}OF {\kf48}TRAVEL
+Dialogue: 0,0:00:46.67,0:00:47.53,Default,,0,0,0,,{\kf40}APPEAR {\kf16}TO {\kf30}SHRINK.
+Dialogue: 0,0:00:48.25,0:00:49.31,Default,,0,0,0,,{\kf14}THE {\kf48}ENTIRE {\kf44}UNIVERSE
+Dialogue: 0,0:00:49.31,0:00:50.27,Default,,0,0,0,,{\kf42}SEEMS {\kf20}TO {\kf34}COMPRESS
+Dialogue: 0,0:00:50.27,0:00:50.81,Default,,0,0,0,,{\kf32}FOR {\kf22}YOU.
+Dialogue: 0,0:00:51.45,0:00:52.99,Default,,0,0,0,,{\kf98}GALAXIES {\kf28}AHEAD {\kf28}APPEAR
+Dialogue: 0,0:00:52.99,0:00:53.87,Default,,0,0,0,,{\kf50}CLOSER {\kf24}THAN {\kf14}THEY
+Dialogue: 0,0:00:53.87,0:00:55.05,Default,,0,0,0,,{\kf22}SHOULD {\kf24}BE. {\kf10}THE
+Dialogue: 0,0:00:55.05,0:00:56.09,Default,,0,0,0,,{\kf56}VASTNESS {\kf14}OF {\kf34}SPACE
+Dialogue: 0,0:00:56.09,0:00:57.19,Default,,0,0,0,,{\kf50}IS {\kf40}WARPED {\kf20}BY
+Dialogue: 0,0:00:57.19,0:00:58.65,Default,,0,0,0,,{\kf22}YOUR {\kf54}INCREDIBLE {\kf70}VELOCITY.
+Dialogue: 0,0:00:59.35,0:01:00.43,Default,,0,0,0,,{\kf18}THIS {\kf46}WARPING {\kf44}CREATES
+Dialogue: 0,0:01:00.43,0:01:01.59,Default,,0,0,0,,{\kf24}A {\kf44}POWERFUL {\kf48}VISUAL
+Dialogue: 0,0:01:01.59,0:01:02.79,Default,,0,0,0,,{\kf58}ILLUSION {\kf26}OF {\kf36}SPEED.
+Dialogue: 0,0:01:03.55,0:01:05.39,Default,,0,0,0,,{\kf70}ENERGY {\kf70}REQUIREMENTS {\kf44}BECOME
+Dialogue: 0,0:01:05.39,0:01:07.35,Default,,0,0,0,,{\kf86}ASTRONOMICAL. {\kf16}TO {\kf30}PUSH
+Dialogue: 0,0:01:07.35,0:01:08.43,Default,,0,0,0,,{\kf34}MASS {\kf32}THIS {\kf42}FAST
+Dialogue: 0,0:01:08.43,0:01:09.39,Default,,0,0,0,,{\kf44}DEMANDS {\kf22}AN {\kf30}AMOUNT
+Dialogue: 0,0:01:09.39,0:01:10.37,Default,,0,0,0,,{\kf20}OF {\kf46}ENERGY {\kf32}THAT
+Dialogue: 0,0:01:10.37,0:01:12.47,Default,,0,0,0,,{\kf46}APPROACHES {\kf58}INFINITY. {\kf26}THIS
+Dialogue: 0,0:01:12.47,0:01:13.33,Default,,0,0,0,,{\kf28}IS {\kf14}THE {\kf44}ULTIMATE
+Dialogue: 0,0:01:13.33,0:01:14.71,Default,,0,0,0,,{\kf42}HURDLE {\kf28}FOR {\kf68}INTERSTELLAR
+Dialogue: 0,0:01:14.71,0:01:15.19,Default,,0,0,0,,{\kf48}TRAVEL.
+Dialogue: 0,0:01:15.90,0:01:17.90,Default,,0,0,0,,{\kf112}RELATIVISTIC {\kf32}MASS {\kf56}INCREASE
+Dialogue: 0,0:01:17.90,0:01:19.10,Default,,0,0,0,,{\kf40}IS {\kf26}ANOTHER {\kf54}FACTOR.
+Dialogue: 0,0:01:19.74,0:01:20.56,Default,,0,0,0,,{\kf12}YOUR {\kf40}SHIP'S {\kf30}MASS
+Dialogue: 0,0:01:20.56,0:01:21.56,Default,,0,0,0,,{\kf46}APPEARS {\kf22}TO {\kf32}GROW
+Dialogue: 0,0:01:21.56,0:01:23.98,Default,,0,0,0,,{\kf42}TOWARD {\kf52}INFINITY. {\kf78}ACCELERATING
+Dialogue: 0,0:01:23.98,0:01:25.08,Default,,0,0,0,,{\kf16}IT {\kf44}REQUIRES {\kf50}EVER
+Dialogue: 0,0:01:25.08,0:01:25.86,Default,,0,0,0,,{\kf40}MORE {\kf20}AND {\kf18}MORE
+Dialogue: 0,0:01:25.86,0:01:26.30,Default,,0,0,0,,{\kf44}POWER.
+Dialogue: 0,0:01:27.02,0:01:28.56,Default,,0,0,0,,{\kf78}ALSO, {\kf10}LIGHT {\kf32}ITSELF
+Dialogue: 0,0:01:28.56,0:01:30.96,Default,,0,0,0,,{\kf52}BEHAVES {\kf50}STRANGELY. {\kf60}PHOTONS
+Dialogue: 0,0:01:30.96,0:01:32.20,Default,,0,0,0,,{\kf34}EMITTED {\kf54}FORWARD {\kf36}APPEAR
+Dialogue: 0,0:01:32.20,0:01:33.84,Default,,0,0,0,,{\kf48}BLUE {\kf46}-SHIFTED. {\kf32}LIGHT
+Dialogue: 0,0:01:33.84,0:01:35.24,Default,,0,0,0,,{\kf40}WAVES {\kf42}BECOME {\kf58}COMPRESSED
+Dialogue: 0,0:01:35.24,0:01:36.00,Default,,0,0,0,,{\kf32}TOWARD {\kf20}THE {\kf24}BLUE
+Dialogue: 0,0:01:36.00,0:01:36.54,Default,,0,0,0,,{\kf34}END {\kf12}OF {\kf8}THE
+Dialogue: 0,0:01:36.54,0:01:36.90,Default,,0,0,0,,{\kf36}SPECTRUM.
+Dialogue: 0,0:01:37.70,0:01:39.28,Default,,0,0,0,,{\kf82}GAMMA {\kf32}RAYS {\kf44}BECOME
+Dialogue: 0,0:01:39.28,0:01:40.90,Default,,0,0,0,,{\kf32}MORE {\kf44}INTENSE. {\kf6}THE
+Dialogue: 0,0:01:40.90,0:01:42.56,Default,,0,0,0,,{\kf48}ENVIRONMENT {\kf54}BECOMES {\kf64}LETHALLY
+Dialogue: 0,0:01:42.56,0:01:45.14,Default,,0,0,0,,{\kf50}ENERGETIC. {\kf78}RADIATION {\kf60}SHIELDING
+Dialogue: 0,0:01:45.14,0:01:46.22,Default,,0,0,0,,{\kf36}BECOMES {\kf24}AN {\kf48}ABSOLUTE
+Dialogue: 0,0:01:46.22,0:01:47.64,Default,,0,0,0,,{\kf70}NECESSITY {\kf38}FOR {\kf34}ANY
+Dialogue: 0,0:01:47.64,0:01:48.70,Default,,0,0,0,,{\kf50}SURVIVAL {\kf56}ATTEMPT.
+Dialogue: 0,0:01:49.45,0:01:51.05,Default,,0,0,0,,{\kf80}HOWEVER, {\kf20}REACHING {\kf32}THAT
+Dialogue: 0,0:01:51.05,0:01:52.23,Default,,0,0,0,,{\kf30}SPEED {\kf30}IS {\kf58}IMPOSSIBLE
+Dialogue: 0,0:01:52.23,0:01:53.61,Default,,0,0,0,,{\kf34}FOR {\kf34}ANYTHING {\kf70}POSSESSING
+Dialogue: 0,0:01:53.61,0:01:55.53,Default,,0,0,0,,{\kf28}MASS. {\kf18}MASS {\kf64}REQUIRES
+Dialogue: 0,0:01:55.53,0:01:56.69,Default,,0,0,0,,{\kf32}AN {\kf44}INFINITE {\kf40}AMOUNT
+Dialogue: 0,0:01:56.69,0:01:57.69,Default,,0,0,0,,{\kf18}OF {\kf42}ENERGY {\kf40}TO
+Dialogue: 0,0:01:57.69,0:01:58.37,Default,,0,0,0,,{\kf22}REACH {\kf18}THE {\kf28}SPEED
+Dialogue: 0,0:01:58.37,0:01:59.21,Default,,0,0,0,,{\kf16}OF {\kf26}LIGHT {\kf42}ITSELF.
+Dialogue: 0,0:01:59.97,0:02:01.03,Default,,0,0,0,,{\kf58}SO, {\kf12}WHILE {\kf18}WE
+Dialogue: 0,0:02:01.03,0:02:02.03,Default,,0,0,0,,{\kf24}CANNOT {\kf48}MATCH {\kf28}LIGHT
+Dialogue: 0,0:02:02.03,0:02:03.25,Default,,0,0,0,,{\kf38}SPEED, {\kf10}WE {\kf16}CAN
+Dialogue: 0,0:02:03.25,0:02:04.71,Default,,0,0,0,,{\kf36}APPROACH {\kf22}IT. {\kf36}MINOR
+Dialogue: 0,0:02:04.71,0:02:05.73,Default,,0,0,0,,{\kf40}SHIFTS {\kf32}IN {\kf30}TIME
+Dialogue: 0,0:02:05.73,0:02:06.75,Default,,0,0,0,,{\kf22}AND {\kf36}SPACE {\kf44}BECOME
+Dialogue: 0,0:02:06.75,0:02:08.03,Default,,0,0,0,,{\kf62}NOTICEABLE {\kf46}EVEN {\kf20}AT
+Dialogue: 0,0:02:08.03,0:02:09.03,Default,,0,0,0,,{\kf50}FRACTIONS {\kf32}OF {\kf18}THAT
+Dialogue: 0,0:02:09.03,0:02:10.29,Default,,0,0,0,,{\kf58}INCREDIBLE {\kf68}VELOCITY.
+Dialogue: 0,0:02:11.07,0:02:12.47,Default,,0,0,0,,{\kf56}THESE {\kf52}EXTREME {\kf32}PHYSICS
+Dialogue: 0,0:02:12.47,0:02:13.85,Default,,0,0,0,,{\kf66}CONCEPTS {\kf52}SHAPE {\kf20}OUR
+Dialogue: 0,0:02:13.85,0:02:14.83,Default,,0,0,0,,{\kf64}UNDERSTANDING {\kf24}OF {\kf10}THE
+Dialogue: 0,0:02:14.83,0:02:16.59,Default,,0,0,0,,{\kf42}COSMOS. {\kf32}THEY {\kf40}DEFINE
+Dialogue: 0,0:02:16.59,0:02:17.97,Default,,0,0,0,,{\kf30}THE {\kf50}ABSOLUTE {\kf58}BOUNDARIES
+Dialogue: 0,0:02:17.97,0:02:18.75,Default,,0,0,0,,{\kf42}OF {\kf22}WHAT {\kf14}IS
+Dialogue: 0,0:02:18.75,0:02:20.16,Default,,0,0,0,,{\kf54}PHYSICALLY {\kf60}POSSIBLE {\kf26}IN
+Dialogue: 0,0:02:20.16,0:02:20.59,Default,,0,0,0,,{\kf12}THE {\kf32}UNIVERSE.
+Dialogue: 0,0:02:21.45,0:02:23.01,Default,,0,0,0,,{\kf50}COULD {\kf34}FUTURE {\kf72}TECHNOLOGY
+Dialogue: 0,0:02:23.01,0:02:24.21,Default,,0,0,0,,{\kf60}CIRCUMVENT {\kf20}THESE {\kf40}RULES?
+Dialogue: 0,0:02:24.87,0:02:26.19,Default,,0,0,0,,{\kf32}PERHAPS, {\kf18}BUT {\kf14}FOR
+Dialogue: 0,0:02:26.19,0:02:27.13,Default,,0,0,0,,{\kf26}NOW {\kf40}THE {\kf28}SPEED
+Dialogue: 0,0:02:27.13,0:02:27.89,Default,,0,0,0,,{\kf14}OF {\kf26}LIGHT {\kf36}REMAINS
+Dialogue: 0,0:02:27.89,0:02:29.27,Default,,0,0,0,,{\kf38}THE {\kf44}ULTIMATE {\kf56}COSMIC
+Dialogue: 0,0:02:29.27,0:02:30.37,Default,,0,0,0,,{\kf42}SPEED {\kf44}LIMIT {\kf24}FOR
+Dialogue: 0,0:02:30.37,0:02:30.95,Default,,0,0,0,,{\kf24}ALL {\kf34}MATTER.

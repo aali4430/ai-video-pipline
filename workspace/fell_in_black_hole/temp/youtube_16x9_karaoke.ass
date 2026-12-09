@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.78,Default,,0,0,0,,{\kf52}What {\kf14}if {\kf12}you {\kf46}drifted {\kf30}toward {\kf24}an
+Dialogue: 0,0:00:01.78,0:00:05.20,Default,,0,0,0,,{\kf74}inescapable {\kf46}cosmic {\kf46}void? {\kf30}Imagine {\kf60}crossing {\kf26}the
+Dialogue: 0,0:00:05.20,0:00:07.38,Default,,0,0,0,,{\kf42}boundary {\kf30}of {\kf10}a {\kf20}black {\kf42}hole. {\kf10}The
+Dialogue: 0,0:00:07.38,0:00:10.26,Default,,0,0,0,,{\kf26}pull {\kf16}of {\kf46}gravity {\kf50}becomes {\kf80}overwhelmingly {\kf70}strong.
+Dialogue: 0,0:00:11.05,0:00:13.33,Default,,0,0,0,,{\kf70}Nothing {\kf26}can {\kf32}escape {\kf20}its {\kf52}grasp {\kf28}once
+Dialogue: 0,0:00:13.33,0:00:14.65,Default,,0,0,0,,{\kf20}you {\kf22}cross {\kf20}the {\kf32}point {\kf16}of {\kf22}no
+Dialogue: 0,0:00:14.65,0:00:17.11,Default,,0,0,0,,{\kf56}return, {\kf30}known {\kf22}as {\kf16}the {\kf28}event {\kf58}horizon.
+Dialogue: 0,0:00:17.73,0:00:19.37,Default,,0,0,0,,{\kf40}Gravity {\kf80}dominates {\kf44}completely.
+Dialogue: 0,0:00:20.25,0:00:22.13,Default,,0,0,0,,{\kf54}As {\kf14}you {\kf20}near {\kf18}the {\kf26}event {\kf56}horizon,
+Dialogue: 0,0:00:22.69,0:00:25.21,Default,,0,0,0,,{\kf28}tidal {\kf40}forces {\kf38}stretch {\kf24}you {\kf34}apart. {\kf20}This
+Dialogue: 0,0:00:25.21,0:00:27.85,Default,,0,0,0,,{\kf46}extreme {\kf44}effect {\kf28}is {\kf64}scientifically {\kf52}known {\kf30}as
+Dialogue: 0,0:00:27.85,0:00:28.71,Default,,0,0,0,,{\kf86}spaghettification.
+Dialogue: 0,0:00:29.52,0:00:32.02,Default,,0,0,0,,{\kf46}The {\kf34}difference {\kf28}in {\kf52}gravitational {\kf58}pull {\kf32}between
+Dialogue: 0,0:00:32.02,0:00:33.78,Default,,0,0,0,,{\kf28}your {\kf34}head {\kf20}and {\kf18}your {\kf32}feet {\kf44}becomes
+Dialogue: 0,0:00:33.78,0:00:36.02,Default,,0,0,0,,{\kf48}immense. {\kf24}You {\kf10}would {\kf10}be {\kf34}stretched {\kf36}into
+Dialogue: 0,0:00:36.02,0:00:38.77,Default,,0,0,0,,{\kf18}a {\kf38}thin, {\kf80}elongated {\kf38}strand {\kf24}of {\kf34}matter.
+Dialogue: 0,0:00:39.47,0:00:41.95,Default,,0,0,0,,{\kf48}For {\kf14}an {\kf34}outside {\kf66}observer {\kf60}time {\kf26}would
+Dialogue: 0,0:00:41.95,0:00:44.63,Default,,0,0,0,,{\kf24}appear {\kf14}to {\kf28}slow {\kf40}down {\kf76}dramatically. {\kf48}They
+Dialogue: 0,0:00:44.63,0:00:46.03,Default,,0,0,0,,{\kf16}would {\kf26}see {\kf14}you {\kf34}freeze {\kf34}near {\kf16}the
+Dialogue: 0,0:00:46.03,0:00:48.27,Default,,0,0,0,,{\kf50}horizon {\kf66}never {\kf32}quite {\kf48}crossing {\kf28}it
+Dialogue: 0,0:00:48.87,0:00:50.89,Default,,0,0,0,,{\kf46}But {\kf14}for {\kf22}you, {\kf24}time {\kf24}would {\kf38}proceed
+Dialogue: 0,0:00:50.89,0:00:53.53,Default,,0,0,0,,{\kf52}normally {\kf40}as {\kf14}you {\kf30}fall {\kf40}inward. {\kf10}The
+Dialogue: 0,0:00:53.53,0:00:55.51,Default,,0,0,0,,{\kf34}stretching {\kf46}happens {\kf32}very {\kf48}quickly {\kf26}in {\kf12}your
+Dialogue: 0,0:00:55.51,0:00:56.71,Default,,0,0,0,,{\kf28}own {\kf36}frame {\kf18}of {\kf38}reference.
+Dialogue: 0,0:00:57.52,0:01:00.02,Default,,0,0,0,,{\kf64}Beyond {\kf22}the {\kf46}horizon, {\kf8}the {\kf26}known {\kf36}laws
+Dialogue: 0,0:01:00.02,0:01:02.64,Default,,0,0,0,,{\kf16}of {\kf30}physics {\kf38}break {\kf30}down {\kf48}completely. {\kf16}You
+Dialogue: 0,0:01:02.64,0:01:04.34,Default,,0,0,0,,{\kf24}enter {\kf20}a {\kf38}region {\kf24}that {\kf16}is {\kf48}purely
+Dialogue: 0,0:01:04.34,0:01:04.88,Default,,0,0,0,,{\kf54}theoretical.
+Dialogue: 0,0:01:05.82,0:01:08.58,Default,,0,0,0,,{\kf80}Ultimately, {\kf12}you {\kf16}would {\kf24}reach {\kf18}the {\kf82}singularity.
+Dialogue: 0,0:01:09.14,0:01:11.20,Default,,0,0,0,,{\kf28}This {\kf22}is {\kf14}the {\kf50}infinitely {\kf46}dense {\kf46}point
+Dialogue: 0,0:01:11.20,0:01:13.10,Default,,0,0,0,,{\kf58}located {\kf34}at {\kf14}the {\kf28}very {\kf36}core {\kf20}of
+Dialogue: 0,0:01:13.10,0:01:13.74,Default,,0,0,0,,{\kf8}the {\kf24}black {\kf32}hole.
+Dialogue: 0,0:01:14.45,0:01:16.37,Default,,0,0,0,,{\kf48}The {\kf34}matter {\kf26}that {\kf46}forms {\kf24}you {\kf14}would
+Dialogue: 0,0:01:16.37,0:01:18.65,Default,,0,0,0,,{\kf14}be {\kf36}crushed {\kf32}out {\kf12}of {\kf48}existence, {\kf30}your
+Dialogue: 0,0:01:18.65,0:01:20.51,Default,,0,0,0,,{\kf36}physical {\kf56}structure {\kf26}would {\kf24}cease {\kf20}to {\kf24}hold
+Dialogue: 0,0:01:20.51,0:01:22.61,Default,,0,0,0,,{\kf44}together {\kf44}under {\kf24}this {\kf42}immense {\kf56}pressure.
+Dialogue: 0,0:01:23.30,0:01:26.58,Default,,0,0,0,,{\kf74}Scientists {\kf60}believe {\kf38}that {\kf42}inside {\kf32}the {\kf82}singularity,
+Dialogue: 0,0:01:26.92,0:01:28.92,Default,,0,0,0,,{\kf22}our {\kf36}current {\kf54}understanding {\kf28}of {\kf36}time {\kf24}and
+Dialogue: 0,0:01:28.92,0:01:31.50,Default,,0,0,0,,{\kf30}space {\kf50}fails. {\kf12}It {\kf32}remains {\kf28}a {\kf34}realm
+Dialogue: 0,0:01:31.50,0:01:33.96,Default,,0,0,0,,{\kf20}of {\kf42}pure, {\kf68}unproven {\kf30}physics {\kf46}theory.
+Dialogue: 0,0:01:34.70,0:01:38.04,Default,,0,0,0,,{\kf76}Hawking {\kf40}radiation {\kf66}suggests {\kf44}black {\kf46}holes {\kf62}slowly
+Dialogue: 0,0:01:38.04,0:01:41.30,Default,,0,0,0,,{\kf78}evaporate {\kf22}over {\kf42}vast {\kf30}time {\kf44}scales. {\kf36}However,
+Dialogue: 0,0:01:41.66,0:01:43.84,Default,,0,0,0,,{\kf10}this {\kf42}process {\kf46}takes {\kf20}an {\kf48}incredibly {\kf52}long
+Dialogue: 0,0:01:43.84,0:01:44.32,Default,,0,0,0,,{\kf48}time.
+Dialogue: 0,0:01:45.05,0:01:46.95,Default,,0,0,0,,{\kf56}So {\kf18}if {\kf12}you {\kf22}fell {\kf30}in {\kf52}the
+Dialogue: 0,0:01:46.95,0:01:49.23,Default,,0,0,0,,{\kf32}journey {\kf22}would {\kf38}end {\kf24}in {\kf44}ultimate {\kf68}compression
+Dialogue: 0,0:01:49.23,0:01:52.33,Default,,0,0,0,,{\kf86}the {\kf40}universe {\kf30}would {\kf48}effectively {\kf58}consume {\kf48}all
+Dialogue: 0,0:01:52.33,0:01:53.31,Default,,0,0,0,,{\kf38}matter {\kf20}you {\kf40}contained
+Dialogue: 0,0:01:54.22,0:01:56.12,Default,,0,0,0,,{\kf48}The {\kf34}journey {\kf32}into {\kf16}the {\kf24}black {\kf36}hole
+Dialogue: 0,0:01:56.12,0:01:58.28,Default,,0,0,0,,{\kf40}is {\kf12}a {\kf50}profound {\kf46}test {\kf32}of {\kf36}physical
+Dialogue: 0,0:01:58.28,0:02:00.98,Default,,0,0,0,,{\kf54}limits. {\kf30}It {\kf30}pushes {\kf28}the {\kf50}boundaries {\kf32}of
+Dialogue: 0,0:02:00.98,0:02:03.16,Default,,0,0,0,,{\kf16}what {\kf16}we {\kf38}currently {\kf68}understand {\kf22}about {\kf58}reality.
+Dialogue: 0,0:02:03.92,0:02:05.86,Default,,0,0,0,,{\kf48}The {\kf42}final {\kf30}fate {\kf14}of {\kf34}matter {\kf26}near
+Dialogue: 0,0:02:05.86,0:02:08.48,Default,,0,0,0,,{\kf28}these {\kf52}cosmic {\kf54}giants {\kf72}remains {\kf44}one {\kf12}of
+Dialogue: 0,0:02:08.48,0:02:11.92,Default,,0,0,0,,{\kf68}science's {\kf36}deepest {\kf62}mysteries. {\kf18}What {\kf28}other {\kf56}incredible
+Dialogue: 0,0:02:11.92,0:02:13.66,Default,,0,0,0,,{\kf52}secrets {\kf30}are {\kf26}hidden {\kf26}out {\kf26}there {\kf14}in
+Dialogue: 0,0:02:13.66,0:02:14.16,Default,,0,0,0,,{\kf10}the {\kf40}cosmos?

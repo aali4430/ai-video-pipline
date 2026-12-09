@@ -1,0 +1,36 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "duration_seconds field missing in all scenes",
+      "explanation": "Expected: each scene has a positive duration_seconds value. Actual: all 14 scenes are missing the duration_seconds field, making total duration undefined and invalid.",
+      "suggested_correction": "Add a positive duration_seconds value to each scene, ensuring the sum equals 136 seconds.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "total word count significantly off target",
+      "explanation": "Expected: narration word count is approximately 340. Actual: narration contains 286 words, which is 54 words short of the target.",
+      "suggested_correction": "Expand the narration to reach a total of 340 words, maintaining short, natural sentences and scientific accuracy.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 2,
+    "critical": 0,
+    "major": 2,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 0
+  }
+}

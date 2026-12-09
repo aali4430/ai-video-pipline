@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.48,Default,,0,0,0,,{\kf46}The {\kf26}moon {\kf26}just {\kf38}vanished {\kf42}tonight. {\kf28}Here
+Dialogue: 0,0:00:02.48,0:00:03.54,Default,,0,0,0,,{\kf18}is {\kf18}what {\kf34}happens {\kf36}next.
+Dialogue: 0,0:00:04.25,0:00:06.49,Default,,0,0,0,,{\kf68}Ocean {\kf46}tides {\kf22}shrink {\kf22}to {\kf32}roughly {\kf34}one
+Dialogue: 0,0:00:06.49,0:00:07.43,Default,,0,0,0,,{\kf28}-third {\kf18}of {\kf12}their {\kf36}size.
+Dialogue: 0,0:00:08.20,0:00:11.06,Default,,0,0,0,,{\kf80}Coastal {\kf46}wildlife {\kf44}that {\kf32}depends {\kf26}on {\kf58}tides
+Dialogue: 0,0:00:11.06,0:00:12.16,Default,,0,0,0,,{\kf44}starts {\kf26}to {\kf40}struggle.
+Dialogue: 0,0:00:12.88,0:00:14.50,Default,,0,0,0,,{\kf68}Nights {\kf24}turn {\kf28}much {\kf42}darker.
+Dialogue: 0,0:00:15.22,0:00:17.82,Default,,0,0,0,,{\kf58}Over {\kf36}millions {\kf26}of {\kf34}years, {\kf42}Earth's {\kf18}tilt
+Dialogue: 0,0:00:17.82,0:00:19.70,Default,,0,0,0,,{\kf24}could {\kf28}begin {\kf20}to {\kf52}wobble {\kf46}and {\kf18}that
+Dialogue: 0,0:00:19.70,0:00:20.96,Default,,0,0,0,,{\kf16}would {\kf54}scramble {\kf18}the {\kf38}seasons.
+Dialogue: 0,0:00:21.80,0:00:23.76,Default,,0,0,0,,{\kf50}Our {\kf32}days {\kf22}would {\kf28}also {\kf28}stop {\kf36}getting
+Dialogue: 0,0:00:23.76,0:00:25.80,Default,,0,0,0,,{\kf42}longer {\kf70}because {\kf22}the {\kf30}moon {\kf22}is {\kf18}what
+Dialogue: 0,0:00:25.80,0:00:27.04,Default,,0,0,0,,{\kf32}slows {\kf68}Earth's {\kf24}spin.
+Dialogue: 0,0:00:27.77,0:00:29.45,Default,,0,0,0,,{\kf48}The {\kf28}sky {\kf26}would {\kf26}never {\kf26}look {\kf14}the
+Dialogue: 0,0:00:29.45,0:00:31.38,Default,,0,0,0,,{\kf26}same {\kf34}again, {\kf22}and {\kf16}that {\kf16}is {\kf34}only
+Dialogue: 0,0:00:31.38,0:00:31.85,Default,,0,0,0,,{\kf20}the {\kf28}start.

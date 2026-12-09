@@ -1,0 +1,55 @@
+{
+  "title": "What If You Never Slept Again? | What If #5",
+  "hashtags": ["#whatif", "#sleep", "#brain", "#science", "#facts"],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "What if you could never sleep again?",
+      "thumbnail_text": "NEVER SLEEP AGAIN?",
+      "image_prompt": "Vertical 9:16 cinematic photorealistic science documentary image. Extreme close-up of an exhausted young adult man sitting upright in a dark bedroom at night, staring directly into the camera with wide bloodshot eyes, deep dark circles, messy hair and a desperate expression. A dim digital alarm clock glows out of focus in the background. Cold blue moonlight through window blinds, dramatic shadows, realistic skin texture, cinematic lighting, shallow depth of field, ultra-detailed, 8K. No text, no captions, no watermark, no logos.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "narration": "After one sleepless night, focus and mood begin to suffer.",
+      "thumbnail_text": "24 HOURS AWAKE",
+      "image_prompt": "Vertical 9:16 photorealistic cinematic documentary shot. Same exhausted man sitting at a cluttered office desk, struggling to concentrate on a computer screen, one hand pressing against his forehead, untouched coffee cup beside him. Multiple blurred computer monitors and scattered papers, pale early morning sunlight entering through blinds, tired facial expression, realistic environment, cinematic color grading, shallow depth of field, 8K. No readable text, no captions, no watermark, no logos.",
+      "motion": "pan_right"
+    },
+    {
+      "scene_id": 3,
+      "narration": "Stay awake longer, and your brain may trigger microsleeps: seconds of sleep you cannot control.",
+      "thumbnail_text": "MICROSLEEP ATTACK",
+      "image_prompt": "Vertical 9:16 cinematic photorealistic close-up of the same exhausted man sitting in a chair, head suddenly dropping forward, eyelids involuntarily closing, body losing focus for a brief moment. Background subtly distorted with motion blur and dark cinematic streaks, dramatic side lighting, realistic facial details, visual representation of an involuntary microsleep episode, high-end science documentary cinematography, 8K. No text, no captions, no watermark, no logos.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 4,
+      "narration": "After two or three days, some people experience hallucinations and confused thinking.",
+      "thumbnail_text": "REALITY STARTS BREAKING",
+      "image_prompt": "Vertical 9:16 psychological science documentary scene. The same sleep-deprived man standing alone in a dark apartment hallway, staring in terror at a human-shaped shadow at the far end. Distorted perspective, subtle visual doubling, eerie atmospheric fog, unsettling reflections in a glass surface, cinematic low-key lighting, photorealistic psychological thriller aesthetic, realistic human anatomy, 8K. No gore, no text, no captions, no watermark, no logos.",
+      "motion": "zoom_out"
+    },
+    {
+      "scene_id": 5,
+      "narration": "In nineteen sixty-four, Randy Gardner stayed awake for eleven days.",
+      "thumbnail_text": "11 DAYS WITHOUT SLEEP",
+      "image_prompt": "Vertical 9:16 authentic 1960s documentary photography aesthetic. Historical reenactment of a seventeen-year-old American high school student sitting at a wooden desk during an extreme sleep deprivation experiment. Exhausted face, tired eyes, vintage button-down shirt, retro laboratory equipment, analog clocks and handwritten research papers in the background. Two researchers observing from behind, warm tungsten lighting, authentic 1960s film grain, historically inspired documentary composition, photorealistic, 8K. No readable text, no captions, no watermark, no logos.",
+      "motion": "pan_left"
+    },
+    {
+      "scene_id": 6,
+      "narration": "He suffered memory, mood, and concentration problems.",
+      "thumbnail_text": "BRAIN UNDER ATTACK",
+      "image_prompt": "Vertical 9:16 cinematic medical science visualization. Detailed translucent human head in side profile with an anatomically realistic glowing brain, neural connections flickering irregularly, areas of the brain illuminated with intense electric blue and fading red light, dark scientific laboratory background, sophisticated medical visualization, dramatic volumetric lighting, photorealistic 3D rendering, 8K. No text, no labels, no captions, no watermark, no logos.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 7,
+      "narration": "A rare disease, fatal familial insomnia, progressively destroys the ability to sleep. Sleep is not optional. What happens when your brain can't switch off?",
+      "thumbnail_text": "SLEEP IS NOT OPTIONAL",
+      "image_prompt": "Vertical 9:16 dramatic photorealistic medical science documentary visualization. A translucent human silhouette lying awake in a dark bedroom, surrounded by a large glowing anatomically detailed human brain. Neural pathways gradually fading into darkness, a subtle red neurological pulse illuminating the thalamus region, deep midnight blue and black environment, haunting cinematic atmosphere, sophisticated medical visualization, dramatic volumetric lighting, ultra-detailed 8K. No text, no labels, no captions, no watermark, no logos.",
+      "motion": "zoom_in"
+    }
+  ]
+}

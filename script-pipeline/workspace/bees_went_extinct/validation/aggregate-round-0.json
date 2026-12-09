@@ -1,0 +1,398 @@
+{
+  "round": 0,
+  "needs_revision": true,
+  "counts": {
+    "critical": 12,
+    "major": 12,
+    "minor": 0
+  },
+  "qa_passed": false,
+  "blocking": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 1,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 1 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 1, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 2,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 2 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 2, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 3 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 3, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-004",
+      "severity": "major",
+      "scene_id": 4,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 4 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 4, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-005",
+      "severity": "major",
+      "scene_id": 5,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 5 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 5, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-006",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 6 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 6, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-007",
+      "severity": "major",
+      "scene_id": 7,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 7 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 7, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-008",
+      "severity": "major",
+      "scene_id": 8,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 8 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 8, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-009",
+      "severity": "major",
+      "scene_id": 9,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 9 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 9, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-010",
+      "severity": "major",
+      "scene_id": 10,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 10 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 10, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-011",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 11 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 11, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-012",
+      "severity": "major",
+      "scene_id": 12,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 12 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 12, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": 1,
+      "description": "Scene 1: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": 2,
+      "description": "Scene 2: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-3",
+      "severity": "critical",
+      "scene_id": 3,
+      "description": "Scene 3: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-4",
+      "severity": "critical",
+      "scene_id": 4,
+      "description": "Scene 4: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-5",
+      "severity": "critical",
+      "scene_id": 5,
+      "description": "Scene 5: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-6",
+      "severity": "critical",
+      "scene_id": 6,
+      "description": "Scene 6: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-7",
+      "severity": "critical",
+      "scene_id": 7,
+      "description": "Scene 7: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-8",
+      "severity": "critical",
+      "scene_id": 8,
+      "description": "Scene 8: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-9",
+      "severity": "critical",
+      "scene_id": 9,
+      "description": "Scene 9: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-10",
+      "severity": "critical",
+      "scene_id": 10,
+      "description": "Scene 10: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-11",
+      "severity": "critical",
+      "scene_id": 11,
+      "description": "Scene 11: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-12",
+      "severity": "critical",
+      "scene_id": 12,
+      "description": "Scene 12: duration_seconds must be a positive number",
+      "suggested_fix": null
+    }
+  ],
+  "issues": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 1,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 1 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 1, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 2,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 2 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 2, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 3 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 3, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-004",
+      "severity": "major",
+      "scene_id": 4,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 4 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 4, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-005",
+      "severity": "major",
+      "scene_id": 5,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 5 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 5, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-006",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 6 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 6, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-007",
+      "severity": "major",
+      "scene_id": 7,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 7 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 7, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-008",
+      "severity": "major",
+      "scene_id": 8,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 8 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 8, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-009",
+      "severity": "major",
+      "scene_id": 9,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 9 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 9, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-010",
+      "severity": "major",
+      "scene_id": 10,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 10 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 10, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-011",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 11 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 11, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-012",
+      "severity": "major",
+      "scene_id": 12,
+      "description": "\"duration_seconds\": Expected: each scene has a positive duration_seconds value. Actual: scene 12 is missing duration_seconds, violating the required field for scene duration.",
+      "suggested_fix": "Add a positive duration_seconds value (e.g., 5) to scene 12, ensuring the total sum across all scenes equals 90 seconds."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": 1,
+      "description": "Scene 1: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": 2,
+      "description": "Scene 2: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-3",
+      "severity": "critical",
+      "scene_id": 3,
+      "description": "Scene 3: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-4",
+      "severity": "critical",
+      "scene_id": 4,
+      "description": "Scene 4: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-5",
+      "severity": "critical",
+      "scene_id": 5,
+      "description": "Scene 5: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-6",
+      "severity": "critical",
+      "scene_id": 6,
+      "description": "Scene 6: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-7",
+      "severity": "critical",
+      "scene_id": 7,
+      "description": "Scene 7: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-8",
+      "severity": "critical",
+      "scene_id": 8,
+      "description": "Scene 8: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-9",
+      "severity": "critical",
+      "scene_id": 9,
+      "description": "Scene 9: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-10",
+      "severity": "critical",
+      "scene_id": 10,
+      "description": "Scene 10: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-11",
+      "severity": "critical",
+      "scene_id": 11,
+      "description": "Scene 11: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-12",
+      "severity": "critical",
+      "scene_id": 12,
+      "description": "Scene 12: duration_seconds must be a positive number",
+      "suggested_fix": null
+    }
+  ]
+}

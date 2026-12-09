@@ -1,0 +1,74 @@
+{
+  "pipeline": "pipeline-1-small",
+  "pipeline_config": "pipeline-1-small",
+  "status": "blocked",
+  "blockers": [
+    "Unresolved instruction-compliance issue(s)."
+  ],
+  "stages": {
+    "factual_validation": false,
+    "scientific_validation": false,
+    "instruction_validation": true,
+    "revision": true
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "factual_sources_missing": false,
+  "rounds_used": 1,
+  "input_sha256": "8139bef9d7c6f1cbbacf7da6918ae7ff8de6e65cc06cc84f7f323057596dedb9",
+  "models": {
+    "generator": "gemma4:e4b-it-q4_K_M",
+    "instruction_validator": "qwen3:4b-instruct-2507-q4_K_M",
+    "revision": "gemma4:e4b-it-q4_K_M"
+  },
+  "prompt_versions": {
+    "generator": "ea50e45f",
+    "instruction_validator": "f08b2b3c",
+    "revision": "669c1256"
+  },
+  "qa_passed": true,
+  "qa_stats": {
+    "scene_count": 12,
+    "total_words": 230,
+    "estimated_seconds": 92.0
+  },
+  "remaining_issues": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The narration does not end with a teaser as required by special instructions.\": Expected: the script must end with a teaser as per special instructions. Actual: the final narration concludes with a reflective statement about the crisis, but does not include a forward-looking teaser or hook to prompt viewer engagement. The ending lacks the required teaser element.",
+      "suggested_fix": "Revise the final narration to end with a teaser, such as 'What if we could reverse this crisis before it's too late? Stay tuned for the next What If.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The total word count and estimated duration deviate significantly from the target.\": Expected: the script should be close to 225 words and 90 seconds. Actual: the total word count is 230 (2.5 over target), and the estimated duration is 92 seconds (2 seconds over target). While within a small margin, the deviation exceeds the acceptable range for a 90-second video with a strict word count target of 225.",
+      "suggested_fix": "Adjust the narration to reduce word count by approximately 5 words and shorten scene durations slightly to meet the target word count and duration more precisely."
+    }
+  ],
+  "history": [
+    {
+      "round": 0,
+      "counts": {
+        "critical": 12,
+        "major": 12,
+        "minor": 0
+      },
+      "qa_passed": false
+    },
+    {
+      "round": 1,
+      "counts": {
+        "critical": 0,
+        "major": 2,
+        "minor": 0
+      },
+      "qa_passed": true
+    }
+  ],
+  "finished_at": "2026-12-06T17:29:55"
+}

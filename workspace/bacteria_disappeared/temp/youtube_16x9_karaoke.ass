@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.78,Default,,0,0,0,,{\kf52}What {\kf20}if {\kf22}in {\kf10}a {\kf30}single {\kf44}silent
+Dialogue: 0,0:00:01.78,0:00:04.44,Default,,0,0,0,,{\kf40}second {\kf72}every {\kf78}bacterium {\kf12}on {\kf24}earth {\kf40}vanished?
+Dialogue: 0,0:00:05.22,0:00:07.50,Default,,0,0,0,,{\kf50}At {\kf36}first, {\kf26}nothing {\kf28}would {\kf28}seem {\kf38}wrong.
+Dialogue: 0,0:00:08.21,0:00:10.93,Default,,0,0,0,,{\kf48}Diseases {\kf22}like {\kf64}cholera {\kf16}and {\kf86}tuberculosis {\kf36}would
+Dialogue: 0,0:00:10.93,0:00:11.88,Default,,0,0,0,,{\kf40}vanish {\kf56}overnight.
+Dialogue: 0,0:00:12.65,0:00:15.15,Default,,0,0,0,,{\kf46}But {\kf28}beneath {\kf28}this {\kf56}stillness, {\kf8}the {\kf42}machinery
+Dialogue: 0,0:00:15.15,0:00:16.83,Default,,0,0,0,,{\kf28}of {\kf30}life {\kf22}would {\kf32}begin {\kf18}to {\kf38}fail.
+Dialogue: 0,0:00:17.61,0:00:19.57,Default,,0,0,0,,{\kf66}Bacteria {\kf20}are {\kf16}among {\kf18}the {\kf40}oldest {\kf36}living
+Dialogue: 0,0:00:19.57,0:00:22.23,Default,,0,0,0,,{\kf42}things {\kf28}on {\kf36}Earth, {\kf16}with {\kf44}fossils {\kf56}stretching
+Dialogue: 0,0:00:22.23,0:00:23.75,Default,,0,0,0,,{\kf32}back {\kf36}around {\kf34}three {\kf16}and {\kf8}a {\kf26}half
+Dialogue: 0,0:00:23.75,0:00:24.63,Default,,0,0,0,,{\kf32}billion {\kf56}years.
+Dialogue: 0,0:00:25.38,0:00:27.36,Default,,0,0,0,,{\kf54}They {\kf12}are {\kf42}everywhere {\kf32}and {\kf12}they {\kf46}quietly
+Dialogue: 0,0:00:27.36,0:00:29.68,Default,,0,0,0,,{\kf36}run {\kf16}the {\kf40}planet. {\kf26}They {\kf14}are {\kf50}essential
+Dialogue: 0,0:00:29.68,0:00:32.34,Default,,0,0,0,,{\kf74}working {\kf62}unseen {\kf32}in {\kf38}every {\kf38}corner {\kf22}of
+Dialogue: 0,0:00:32.34,0:00:32.81,Default,,0,0,0,,{\kf12}our {\kf36}world
+Dialogue: 0,0:00:33.48,0:00:36.26,Default,,0,0,0,,{\kf54}Start {\kf26}with {\kf10}the {\kf34}soil. {\kf64}Bacteria {\kf16}are
+Dialogue: 0,0:00:36.26,0:00:39.55,Default,,0,0,0,,{\kf34}major {\kf100}decomposers, {\kf50}recycling {\kf40}dead {\kf48}plants {\kf20}and
+Dialogue: 0,0:00:39.55,0:00:41.18,Default,,0,0,0,,{\kf44}animals {\kf30}into {\kf36}vital {\kf52}nutrients.
+Dialogue: 0,0:00:41.95,0:00:44.29,Default,,0,0,0,,{\kf60}Without {\kf32}them, {\kf16}leaf {\kf34}litter {\kf20}and {\kf36}waste
+Dialogue: 0,0:00:44.29,0:00:46.97,Default,,0,0,0,,{\kf20}would {\kf50}accumulate. {\kf46}Fungi {\kf16}would {\kf36}carry {\kf22}on
+Dialogue: 0,0:00:46.97,0:00:48.71,Default,,0,0,0,,{\kf16}this {\kf28}work, {\kf10}but {\kf34}much {\kf20}more {\kf52}slowly,
+Dialogue: 0,0:00:49.13,0:00:50.97,Default,,0,0,0,,{\kf40}causing {\kf18}the {\kf34}flow {\kf16}of {\kf50}nutrients {\kf26}to
+Dialogue: 0,0:00:50.97,0:00:51.33,Default,,0,0,0,,{\kf36}stall.
+Dialogue: 0,0:00:52.10,0:00:55.00,Default,,0,0,0,,{\kf64}Then {\kf22}the {\kf28}food {\kf44}supply. {\kf20}Nearly {\kf40}80
+Dialogue: 0,0:00:55.00,0:00:56.68,Default,,0,0,0,,{\kf36}% {\kf16}of {\kf14}our {\kf32}air {\kf24}is {\kf46}nitrogen
+Dialogue: 0,0:00:56.68,0:00:59.36,Default,,0,0,0,,{\kf50}gas, {\kf22}yet {\kf30}most {\kf46}plants {\kf32}cannot {\kf40}use
+Dialogue: 0,0:00:59.36,0:00:59.88,Default,,0,0,0,,{\kf10}it {\kf42}directly.
+Dialogue: 0,0:01:00.67,0:01:04.13,Default,,0,0,0,,{\kf92}Nitrogen {\kf44}-fixing {\kf44}bacteria, {\kf34}living {\kf20}in {\kf38}soil
+Dialogue: 0,0:01:04.13,0:01:06.45,Default,,0,0,0,,{\kf26}and {\kf14}in {\kf20}root {\kf64}nodules, {\kf40}convert {\kf28}this
+Dialogue: 0,0:01:06.45,0:01:08.58,Default,,0,0,0,,{\kf34}inert {\kf38}gas {\kf36}into {\kf22}a {\kf30}usable {\kf52}form
+Dialogue: 0,0:01:08.58,0:01:09.19,Default,,0,0,0,,{\kf20}for {\kf42}plants.
+Dialogue: 0,0:01:09.95,0:01:13.13,Default,,0,0,0,,{\kf62}Without {\kf34}them, {\kf32}natural {\kf52}nitrogen {\kf50}supplies {\kf40}would
+Dialogue: 0,0:01:13.13,0:01:16.69,Default,,0,0,0,,{\kf46}slowly {\kf38}drain {\kf42}away. {\kf50}Industrial {\kf80}fertilizer {\kf36}could
+Dialogue: 0,0:01:16.69,0:01:18.53,Default,,0,0,0,,{\kf42}soften {\kf22}the {\kf32}blow, {\kf16}but {\kf12}it {\kf8}could
+Dialogue: 0,0:01:18.53,0:01:21.07,Default,,0,0,0,,{\kf24}not {\kf46}replace {\kf32}this {\kf42}vast {\kf62}natural {\kf48}network.
+Dialogue: 0,0:01:21.78,0:01:23.80,Default,,0,0,0,,{\kf48}The {\kf38}oceans {\kf28}would {\kf22}not {\kf20}be {\kf46}spared.
+Dialogue: 0,0:01:24.84,0:01:27.94,Default,,0,0,0,,{\kf76}Cyanobacteria, {\kf14}such {\kf16}as {\kf114}prochlorococcus, {\kf12}are {\kf20}among
+Dialogue: 0,0:01:27.94,0:01:31.36,Default,,0,0,0,,{\kf22}the {\kf20}most {\kf58}abundant {\kf130}photosynthesizers, {\kf48}producing {\kf26}a
+Dialogue: 0,0:01:31.36,0:01:33.56,Default,,0,0,0,,{\kf46}significant {\kf56}share {\kf22}of {\kf38}ocean {\kf58}oxygen.
+Dialogue: 0,0:01:34.35,0:01:37.37,Default,,0,0,0,,{\kf74}Algae {\kf22}-like {\kf68}diatoms {\kf22}would {\kf40}remain, {\kf20}but
+Dialogue: 0,0:01:37.37,0:01:39.51,Default,,0,0,0,,{\kf14}the {\kf30}loss {\kf24}of {\kf16}these {\kf68}foundational {\kf62}microbes
+Dialogue: 0,0:01:39.51,0:01:41.65,Default,,0,0,0,,{\kf50}would {\kf28}send {\kf34}shock {\kf38}waves {\kf48}through {\kf16}the
+Dialogue: 0,0:01:41.65,0:01:43.37,Default,,0,0,0,,{\kf50}entire {\kf44}marine {\kf40}food {\kf38}web.
+Dialogue: 0,0:01:44.10,0:01:46.04,Default,,0,0,0,,{\kf58}Now {\kf22}look {\kf48}closer {\kf26}at {\kf14}your {\kf26}own
+Dialogue: 0,0:01:46.04,0:01:48.86,Default,,0,0,0,,{\kf38}body. {\kf32}Trillions {\kf22}of {\kf22}gut {\kf58}bacteria {\kf34}help
+Dialogue: 0,0:01:48.86,0:01:52.02,Default,,0,0,0,,{\kf40}digest {\kf58}fiber, {\kf32}produce {\kf50}vitamin {\kf42}K, {\kf14}and
+Dialogue: 0,0:01:52.02,0:01:53.42,Default,,0,0,0,,{\kf32}train {\kf26}your {\kf34}immune {\kf48}system.
+Dialogue: 0,0:01:54.13,0:01:57.21,Default,,0,0,0,,{\kf60}Without {\kf34}them, {\kf42}digestion {\kf32}would {\kf54}falter, {\kf6}and
+Dialogue: 0,0:01:57.21,0:01:59.83,Default,,0,0,0,,{\kf16}your {\kf52}overall {\kf38}health {\kf22}would {\kf36}decline. {\kf10}The
+Dialogue: 0,0:01:59.83,0:02:02.03,Default,,0,0,0,,{\kf36}intricate {\kf50}balance {\kf26}of {\kf18}our {\kf38}internal {\kf52}world
+Dialogue: 0,0:02:02.03,0:02:02.73,Default,,0,0,0,,{\kf18}would {\kf14}be {\kf38}broken.
+Dialogue: 0,0:02:03.48,0:02:06.02,Default,,0,0,0,,{\kf80}Cows, {\kf16}sheep, {\kf12}and {\kf24}deer {\kf44}rely {\kf26}on
+Dialogue: 0,0:02:06.02,0:02:07.74,Default,,0,0,0,,{\kf42}microbes {\kf28}in {\kf12}their {\kf58}stomachs {\kf8}to {\kf24}break
+Dialogue: 0,0:02:07.74,0:02:10.40,Default,,0,0,0,,{\kf28}down {\kf32}tough {\kf30}plant {\kf42}fibers. {\kf36}Without {\kf36}them,
+Dialogue: 0,0:02:10.88,0:02:12.58,Default,,0,0,0,,{\kf10}they {\kf16}could {\kf20}not {\kf40}digest {\kf54}grass {\kf30}and
+Dialogue: 0,0:02:12.58,0:02:15.28,Default,,0,0,0,,{\kf14}would {\kf42}slowly {\kf52}starve, {\kf36}surrounded {\kf38}by {\kf38}food.
+Dialogue: 0,0:02:16.03,0:02:18.89,Default,,0,0,0,,{\kf92}Oxygen {\kf20}would {\kf18}not {\kf44}vanish {\kf44}quickly, {\kf28}because
+Dialogue: 0,0:02:18.89,0:02:21.31,Default,,0,0,0,,{\kf20}the {\kf48}atmosphere {\kf48}holds {\kf22}an {\kf40}immense {\kf64}reserve.
+Dialogue: 0,0:02:21.84,0:02:23.69,Default,,0,0,0,,{\kf18}But {\kf22}this {\kf52}reserve {\kf26}is {\kf22}not {\kf44}infinite.
+Dialogue: 0,0:02:24.47,0:02:27.19,Default,,0,0,0,,{\kf62}Over {\kf42}years, {\kf24}food {\kf42}chains {\kf30}would {\kf42}unravel
+Dialogue: 0,0:02:27.19,0:02:29.09,Default,,0,0,0,,{\kf40}from {\kf12}the {\kf26}bottom {\kf28}up. {\kf10}We {\kf16}would
+Dialogue: 0,0:02:29.09,0:02:31.22,Default,,0,0,0,,{\kf26}lose {\kf22}our {\kf38}oldest {\kf44}enemies, {\kf12}but {\kf44}we
+Dialogue: 0,0:02:31.22,0:02:33.25,Default,,0,0,0,,{\kf14}would {\kf34}also {\kf36}lose {\kf26}our {\kf42}oldest {\kf52}allies.
+Dialogue: 0,0:02:34.07,0:02:35.95,Default,,0,0,0,,{\kf8}The {\kf28}living {\kf52}world {\kf100}unravels.

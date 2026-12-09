@@ -1,0 +1,45 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "scientific",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "SCI-001",
+      "scene_id": 5,
+      "severity": "major",
+      "claim": "For many bee-dependent crops, the harvest would see significant reductions in yield. This is because these plants rely heavily on insect visitors to set seed.",
+      "explanation": "[model knowledge only] While bees are important pollinators, the claim that 'plants rely heavily on insect visitors to set seed' is scientifically inaccurate. Pollination is the transfer of pollen from the male part (anther) to the female part (stigma) of a flower, and while bees are effective pollinators, many plants can be pollinated by wind, water, or other insects. The statement implies that bee-dependent crops would have 'significant reductions' in yield without bees, which is an oversimplification. In reality, many crops are not primarily dependent on bees—e.g., wind-pollinated crops like corn or wheat—so the claim is misleading. Moreover, the script presents this as a general rule for 'many bee-dependent crops,' which ignores the diversity of plant pollination mechanisms and the resilience of agricultural systems through alternative pollinators or crop management. The causal link between bee extinction and 'significant reductions' in yield is not universally valid and fails to account for ecological redundancy or human intervention (e.g., artificial pollination).",
+      "suggested_correction": "For many bee-dependent crops, pollination would be reduced, leading to lower yields in some cases, but not all. Many plants rely on wind or other pollinators, and agricultural systems have alternative methods to support pollination. The impact on yield would be variable and context-dependent.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-002",
+      "scene_id": 10,
+      "severity": "major",
+      "claim": "The loss of bees would cause major disruption in certain plant communities and affect species that depend on them. The broader food web, however, would not unravel completely.",
+      "explanation": "[model knowledge only] The statement that 'the broader food web would not unravel completely' is misleading. While some ecosystems may be resilient due to redundancy in pollinators or alternative plant species, the loss of bees would significantly disrupt plant communities, especially those with specialized pollinators. Many plant species—such as certain orchids, rare wildflowers, and native trees—have evolved to rely exclusively on specific bee species for pollination. The extinction of bees would lead to the decline or extinction of these plant species, which in turn would affect the animals that depend on them. This cascade effect could result in a substantial restructuring of the food web, not just a partial disruption. The script's claim of 'not unraveling completely' implies a level of resilience that is not supported by ecological evidence for many natural systems. This creates a materially wrong impression of ecosystem stability.",
+      "suggested_correction": "The loss of bees would cause major disruption in many plant communities, especially those with specialized pollinators. This could lead to cascading effects throughout the food web, resulting in significant shifts in biodiversity and ecosystem function, though some resilience may exist due to alternative pollinators or plant diversity.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-003",
+      "scene_id": 12,
+      "severity": "major",
+      "claim": "Food shortages could lead to regional instability and economic strain. While massive migrations are not an inevitable outcome, societal challenges would certainly emerge.",
+      "explanation": "[model knowledge only] The claim that 'massive migrations are not an inevitable outcome' is speculative and not grounded in ecological or socioeconomic modeling. While food shortages can lead to social stress and localized unrest, the assertion that 'massive migrations' are not inevitable is a significant oversimplification. Historical and contemporary examples (e.g., famines in the 19th century, or current food insecurity in regions like sub-Saharan Africa) show that food shortages can trigger large-scale displacement. The script presents this as a plausible but conditional outcome, yet does not qualify it with assumptions about regional resilience, governance, or alternative food supply chains. Without such context, the statement risks implying that societal challenges are minor or manageable, which is not scientifically supported. The claim is therefore misleading in its implication of a limited or manageable impact.",
+      "suggested_correction": "Food shortages could lead to regional instability and social challenges, including potential displacement of populations in vulnerable areas. The scale and nature of such responses would depend on regional conditions, governance, and access to alternative food supplies.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 3,
+    "critical": 0,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "a9ee0f35",
+    "round": 1
+  }
+}

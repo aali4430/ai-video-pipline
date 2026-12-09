@@ -1,0 +1,68 @@
+# ---- Stage switches (NEW) ----
+# A disabled stage keeps its code, prompt, schema and model entry but is never called.
+# Always on, not switchable: generator, JSON schema validation, deterministic QA.
+stages:
+  factual_validation: false
+  scientific_validation: false
+  instruction_validation: true
+  revision: true # set to false to skip revision entirely
+
+execution:
+  mode: sequential
+  max_revision_attempts: 1 # revise once; only used when stages.revision is true
+  revalidate_after_revision: true
+  revise_on: [critical, major]
+
+validation:
+  # Only matters while stages.factual_validation is true. With factual validation off,
+  # the "approve-unsourced" phrase is not required.
+  # Set to false until you supply evidence in input.json ("evidence" field).
+  # While true and no evidence is given, approval needs the phrase "approve-unsourced".
+  require_factual_sources: true
+  fail_on_critical_scientific_issue: true # only matters while stages.scientific_validation is true
+  require_instruction_compliance: true
+  instruction_blocking_severities: [critical, major] # NEW; add "minor" for stricter checking
+
+output:
+  format: json
+  strict_schema_validation: true
+  require_human_approval: true
+
+benchmark:
+  enabled: true
+  save_model_metadata: true
+  save_execution_time: true
+  save_token_usage: true
+
+# ---- Added: connection, sampling, renderer and QA settings ----
+ollama:
+  base_url: http://localhost:11434
+  timeout_seconds: 2700
+  keep_alive: 1m
+  retries: 1
+  use_schema_format: true
+
+model_options:
+  generation: { temperature: 0.7, top_p: 0.9, num_ctx: 8192, num_predict: 6144 }
+  validation: { temperature: 0.1, num_ctx: 8192, num_predict: 4096 }
+  revision: { temperature: 0.4, num_ctx: 16384, num_predict: 7168 }
+
+# TODO: copy the motion values step1_script.py / the renderer actually supports.
+motions: [zoom_in, zoom_out, pan_left, pan_right] # use YOUR real values
+
+qa:
+  words_per_minute: 150
+  min_scene_words: 6
+  max_scene_words: 40
+  # Video length is enforced by total word count only (no per-scene duration checks).
+  # 2:00 to 2:30 at 150 wpm = 300 to 375 words.
+  min_total_words: 300
+  max_total_words: 375
+
+# Fixed values the code writes into every script (the model is not trusted with these).
+# Both can be overridden per video in input.json.
+script_defaults:
+  schema_version: "1.0.0"
+  target_duration_seconds: 136 # ~2:16, middle of the 2:00 to 2:30 range
+  target_word_count: 340 # what the generator is asked to aim for
+  video: { format: short, aspect_ratio: "9:16" }

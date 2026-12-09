@@ -1,0 +1,54 @@
+{
+  "title": "What if the Moon disappeared?",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "The Moon just vanished tonight. Here is what happens next.",
+      "thumbnail_text": "Moon Disappeared Forever",
+      "image_prompt": "Wide cinematic shot of Earth from low orbit at night, city lights glowing, empty pitch-black space where the Moon used to be, dramatic rim lighting, photorealistic, 8k, National Geographic style",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "narration": "Ocean tides shrink to roughly one third of their size.",
+      "thumbnail_text": "Moon Disappeared Forever",
+      "image_prompt": "Aerial drone shot of a vast rocky coastline with unnaturally calm, flat ocean water receding far from the shore, moody twilight lighting, photorealistic, 8k documentary footage",
+      "motion": "pan_right"
+    },
+    {
+      "scene_id": 3,
+      "narration": "Coastal wildlife that depends on tides starts to struggle.",
+      "thumbnail_text": "Moon Disappeared Forever",
+      "image_prompt": "Close-up cinematic shot of crabs and starfish stranded on dry, cracked tidal mudflats at dusk, shallow depth of field, somber documentary tone, photorealistic, 8k",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 4,
+      "narration": "Nights turn much darker.",
+      "thumbnail_text": "Moon Disappeared Forever",
+      "image_prompt": "A dense pine forest and rugged mountain silhouette under a completely moonless, pitch-black night sky filled with millions of sharp stars and the Milky Way, photorealistic, 8k",
+      "motion": "zoom_out"
+    },
+    {
+      "scene_id": 5,
+      "narration": "Over millions of years, Earth's tilt could begin to wobble, and that would scramble the seasons.",
+      "thumbnail_text": "Moon Disappeared Forever",
+      "image_prompt": "Cinematic split-atmosphere view of Earth from space showing extreme weather, massive swirling hurricanes over frozen continents, unstable axial tilt visualization, photorealistic, 8k",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 6,
+      "narration": "Our days would also stop getting longer, because the Moon is what slows Earth's spin.",
+      "thumbnail_text": "Moon Disappeared Forever",
+      "image_prompt": "High-speed time-lapse from space showing Earth rotating rapidly with blurred cloud streaks and city light trails, dramatic cosmic lighting, photorealistic, 8k",
+      "motion": "pan_left"
+    },
+    {
+      "scene_id": 7,
+      "narration": "The sky would never look the same again. And that is only the start.",
+      "thumbnail_text": "Moon Disappeared Forever",
+      "image_prompt": "A lone silhouette of a person standing on a dark cliff looking up at an empty star-filled night sky, cinematic wide angle, eerie and awe-inspiring atmosphere, 8k",
+      "motion": "zoom_in"
+    }
+  ]
+}

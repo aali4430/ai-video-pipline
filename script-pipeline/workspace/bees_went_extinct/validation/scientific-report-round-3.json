@@ -1,0 +1,36 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "scientific",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "SCI-001",
+      "scene_id": 6,
+      "severity": "major",
+      "claim": "In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.",
+      "explanation": "[model knowledge only] The script incorrectly implies that bee-dependent crops like almonds and blueberries are so reliant on bees that their supply would be 'strained' and cause 'localized price increases' in a way that would be universally disruptive. While bees are important pollinators for many crops, including almonds and blueberries, these crops are not entirely dependent on bees—almonds, for example, are primarily pollinated by honeybees, but in practice, beekeeping and managed pollination are used, and alternative pollinators (e.g., native bees) and agricultural practices (e.g., hand pollination, crop rotation) can mitigate losses. Moreover, global food systems are not inherently resilient to such a loss due to the scale of bee-dependent crops, but the claim that 'supply disruptions' and 'price increases' would occur is plausible only under specific conditions. The script presents this as a general, inevitable outcome without qualification. It also fails to acknowledge that many bee-dependent crops are not dominant in global food supply, and that food systems have significant buffer capacity through trade, diversification, and alternative crops. Thus, the claim overstates the impact and treats a plausible scenario as a guaranteed, widespread outcome.",
+      "suggested_correction": "Qualify the statement to reflect that while bee-dependent crops like almonds and blueberries are highly reliant on managed pollination, their supply could face challenges in specific regions, and food prices might rise locally due to reduced yields. However, global food systems have diversification and trade networks that can buffer such disruptions, and the overall impact would be regionally variable rather than universally catastrophic.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-002",
+      "scene_id": 11,
+      "severity": "major",
+      "claim": "Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.",
+      "explanation": "[model knowledge only] This statement is misleading because it assumes that the absence of bee pollination would cause 'many plant species' to fail to reproduce. In reality, most plants are not dependent on bees for reproduction—only a subset of flowering plants rely on bee pollination. Many plants are wind-pollinated, self-pollinated, or rely on other pollinators (e.g., birds, bats, insects). The claim that 'many plant species' would fail to reproduce is an overgeneralization. The script presents this as a universal consequence of bee extinction, which is scientifically inaccurate. While bee loss could reduce diversity in bee-dependent plant communities, it would not cause widespread reproductive failure across plant species. The statement also implies a significant alteration of ecosystem structure, which is plausible only in specific habitats, not globally. This overstates the scope of ecological impact and misrepresents the role of bees in plant reproduction.",
+      "suggested_correction": "Clarify that only a subset of flowering plants rely on bee pollination, and many plants are wind- or self-pollinated. While bee loss could reduce diversity in specific plant communities, it would not cause widespread reproductive failure or a significant alteration of ecosystem structure across most plant species.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 2,
+    "critical": 0,
+    "major": 2,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "a9ee0f35",
+    "round": 3
+  }
+}

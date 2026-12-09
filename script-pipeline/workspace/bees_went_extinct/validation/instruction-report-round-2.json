@@ -1,0 +1,63 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The pipeline rules specify that supported motions are 'NOT CONFIGURED'.",
+      "explanation": "Expected: Every video_prompt.motion must be one of the supported motions. Actual: The pipeline rules state 'supported_motions' is 'NOT CONFIGURED', meaning motion compatibility cannot be confirmed. The script includes motions like 'zoom_out', 'zoom_in', 'pan_right', 'pan_left', but without configured supported motions, these cannot be validated for compatibility.",
+      "suggested_correction": "Add a configuration for supported motions in the pipeline settings, or remove all video_prompt.motion fields until supported motions are defined.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 3,
+      "severity": "major",
+      "claim": "The narration in scene 3 contradicts scientific evidence about crop yield impacts.",
+      "explanation": "Expected: The script must preserve the requested topic and scientific accuracy. Actual: The narration in scene 3 claims that 'other pollinators and natural processes would lessen the impact' of bee extinction, which is scientifically misleading. Scientific validation confirms this claim is incorrect for many crops with specialized floral structures, as bees are the primary or most efficient pollinators in such cases.",
+      "suggested_correction": "Revise the narration in scene 3 to state: 'Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 6,
+      "severity": "major",
+      "claim": "The narration in scene 6 presents food scarcity as a universal threat without regional qualification.",
+      "explanation": "Expected: The script must accurately represent the scope of impacts. Actual: The narration in scene 6 claims food scarcity would become a 'real threat to populations in heavily dependent regions' without specifying which crops or regions. This creates a misleading impression of a global food crisis, which is not supported by current agricultural models. The claim is speculative and not scientifically accurate for most of the world.",
+      "suggested_correction": "Revise the narration in scene 6 to state: 'In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-004",
+      "scene_id": 11,
+      "severity": "major",
+      "claim": "The narration in scene 11 incorrectly states that non-pollinated plants would persist.",
+      "explanation": "Expected: The script must accurately represent plant biology. Actual: The narration in scene 11 claims that 'non-pollinated plants would persist', which is scientifically incorrect. Many plant species fail to reproduce without pollination and thus do not survive. This misrepresents plant reproduction and ecosystem dynamics, creating a false impression of plant resilience.",
+      "suggested_correction": "Revise the narration in scene 11 to state: 'Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-005",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The total narration word count exceeds the target by a significant margin.",
+      "explanation": "Expected: The narration should be close to the target word count of 225. Actual: The script contains 297 words, which is 72 words over target. This violates the word count requirement and undermines the duration and pacing of the video.",
+      "suggested_correction": "Reduce the total word count to approximately 225 by shortening sentences and removing redundant or elaborative content while preserving key points.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 5,
+    "critical": 0,
+    "major": 5,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 2
+  }
+}

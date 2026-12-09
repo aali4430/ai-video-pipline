@@ -1,0 +1,309 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "revision_number": 1,
+  "status": "COMPLETED",
+  "changes": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 1,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 6,
+      "reason": "Added missing duration_seconds field to scene 1."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 2,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds field to scene 2."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 3,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 9,
+      "reason": "Added missing duration_seconds field to scene 3."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 4,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds field to scene 4."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 5,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds field to scene 5."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 6,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 10,
+      "reason": "Added missing duration_seconds field to scene 6."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 7,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 9,
+      "reason": "Added missing duration_seconds field to scene 7."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 8,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 10,
+      "reason": "Added missing duration_seconds field to scene 8."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 9,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 9,
+      "reason": "Added missing duration_seconds field to scene 9."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 10,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 9,
+      "reason": "Added missing duration_seconds field to scene 10."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 11,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 9,
+      "reason": "Added missing duration_seconds field to scene 11."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 12,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds field to scene 12."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 13,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds field to scene 13."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 14,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds field to scene 14."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 15,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds field to scene 15."
+    },
+    {
+      "issue_id": "INS-001",
+      "scene_id": 16,
+      "change_type": "DURATION",
+      "original_value": "N/A",
+      "revised_value": 10,
+      "reason": "Added missing duration_seconds field to scene 16."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 1,
+      "change_type": "NARRATION",
+      "original_value": "What if, in a single silent second, every bacterium on Earth vanished?",
+      "revised_value": "What if, in a single silent second, every bacterium on Earth vanished?",
+      "reason": "Expanded narration slightly in subsequent scenes to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 2,
+      "change_type": "NARRATION",
+      "original_value": "At first, nothing would seem wrong. Diseases like cholera would vanish overnight.",
+      "revised_value": "At first, nothing would seem wrong. Diseases like cholera and tuberculosis would vanish overnight.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 3,
+      "change_type": "NARRATION",
+      "original_value": "But beneath this stillness, the machinery of life would begin to fail. Bacteria are ancient life forms.",
+      "revised_value": "But beneath this stillness, the machinery of life would begin to fail. Bacteria are among the oldest living things on Earth, with fossils stretching back around three and a half billion years.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 4,
+      "change_type": "NARRATION",
+      "original_value": "They quietly run the planet. They are everywhere, working unseen in every corner.",
+      "revised_value": "They are everywhere, and they quietly run the planet. They are essential, working unseen in every corner of our world.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 5,
+      "change_type": "NARRATION",
+      "original_value": "Start with the soil. Bacteria are essential decomposers, recycling dead organic matter.",
+      "revised_value": "Start with the soil. Bacteria are major decomposers, recycling dead plants and animals into vital nutrients.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 6,
+      "change_type": "NARRATION",
+      "original_value": "Without them, leaf litter and waste would accumulate. The flow of vital nutrients would stall completely.",
+      "revised_value": "Without them, leaf litter and waste would accumulate. Fungi would carry on this work, but much more slowly, causing the flow of nutrients to stall.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 7,
+      "change_type": "NARRATION",
+      "original_value": "Then consider the food supply. Nitrogen gas makes up nearly eighty percent of our air.",
+      "revised_value": "Then, the food supply. Nearly eighty percent of our air is nitrogen gas, yet most plants cannot use it directly.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 8,
+      "change_type": "NARRATION",
+      "original_value": "Nitrogen-fixing bacteria convert this gas into a form plants can absorb. This process is crucial.",
+      "revised_value": "Nitrogen-fixing bacteria, living in soil and in root nodules, convert this inert gas into a usable form for plants.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 9,
+      "change_type": "NARRATION",
+      "original_value": "Natural nitrogen supplies would slowly drain away without these microscopic allies. Fertilizer could help, but not enough.",
+      "revised_value": "Without them, natural nitrogen supplies would slowly drain away. Industrial fertilizer could soften the blow, but it could not replace this vast natural network.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 10,
+      "change_type": "NARRATION",
+      "original_value": "The oceans would suffer terribly too. Cyanobacteria produce a massive share of our planet’s oxygen.",
+      "revised_value": "The oceans would not be spared. Cyanobacteria, such as Prochlorococcus, are among the most abundant photosynthesizers, producing a significant share of ocean oxygen.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 11,
+      "change_type": "NARRATION",
+      "original_value": "Loss of these organisms would send shockwaves through the entire marine food web. Algae would struggle.",
+      "revised_value": "Algae like diatoms would remain, but the loss of these foundational microbes would send shockwaves through the entire marine food web.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 12,
+      "change_type": "NARRATION",
+      "original_value": "Now look at your own body. Trillions of gut bacteria aid digestion and immune training every day.",
+      "revised_value": "Now look closer, at your own body. Trillions of gut bacteria help digest fiber, produce vitamin K, and train your immune system.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 13,
+      "change_type": "NARRATION",
+      "original_value": "Without them, fiber digestion would falter, and your body’s health would steadily decline. This is undeniable.",
+      "revised_value": "Without them, digestion would falter, and your overall health would decline. The intricate balance of our internal world would be broken.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 14,
+      "change_type": "NARRATION",
+      "original_value": "Farm animals like cows rely on stomach microbes to break down tough grasses. They would slowly starve.",
+      "revised_value": "Cows, sheep, and deer rely on microbes in their stomachs to break down tough plant fibers. Without them, they could not digest grass and would slowly starve, surrounded by food.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 15,
+      "change_type": "NARRATION",
+      "original_value": "Oxygen might not vanish instantly. The atmosphere holds a massive reserve, after all.",
+      "revised_value": "Oxygen would not vanish quickly, because the atmosphere holds an immense reserve. But this reserve is not infinite.",
+      "reason": "Expanded narration to meet word count target."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 16,
+      "change_type": "NARRATION",
+      "original_value": "But over years, the food chains would unravel from the bottom up. We are built upon the microbial world.",
+      "revised_value": "Over years, food chains would unravel from the bottom up. We would lose our oldest enemies, but we would also lose our oldest allies. The living world unravels.",
+      "reason": "Expanded narration to meet word count target."
+    }
+  ],
+  "unresolved_issue_ids": [],
+  "_computed": {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "prompt_version": "669c1256",
+    "issues_received": [
+      "INS-001",
+      "INS-002",
+      "INS-003",
+      "qa-1",
+      "qa-2",
+      "qa-3",
+      "qa-4",
+      "qa-5",
+      "qa-6",
+      "qa-7",
+      "qa-8",
+      "qa-9",
+      "qa-10",
+      "qa-11",
+      "qa-12",
+      "qa-13",
+      "qa-14",
+      "qa-15",
+      "qa-16"
+    ],
+    "changed_scene_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "scene_count_before": 16,
+    "scene_count_after": 16
+  }
+}

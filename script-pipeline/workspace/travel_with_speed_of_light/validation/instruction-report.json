@@ -1,0 +1,36 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "target_duration_seconds",
+      "explanation": "Expected: total scene duration seconds should match target_duration_seconds (136). Actual: sum of all scene durations is 130.4 seconds, which does not match the required 136 seconds.",
+      "suggested_correction": "Adjust scene durations to sum to exactly 136 seconds, ensuring the total matches the target_duration_seconds.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "target_word_count",
+      "explanation": "Expected: total narration word count should be close to target_word_count (340). Actual: total word count is 326, which is 14 words short of the target.",
+      "suggested_correction": "Expand the narration to reach a total of 340 words, ensuring sentences remain short and natural for TTS.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 2,
+    "critical": 0,
+    "major": 2,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 1
+  }
+}

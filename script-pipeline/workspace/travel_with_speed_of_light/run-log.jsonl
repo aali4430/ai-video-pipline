@@ -1,0 +1,4 @@
+{"ts": "20261208-162356", "tag": "generator", "model": "gemma4:e4b-it-q4_K_M", "attempt": 1, "seconds": 335.38, "prompt_tokens": 2048, "output_tokens": 2622, "thinking_chars": 0, "ok": true, "problems": []}
+{"ts": "20261208-162537", "tag": "r0-instruction", "model": "qwen3:4b-instruct-2507-q4_K_M", "attempt": 1, "seconds": 101.25, "prompt_tokens": 4799, "output_tokens": 312, "thinking_chars": 0, "ok": true, "problems": []}
+{"ts": "20261208-163639", "tag": "r1-revision", "model": "gemma4:e4b-it-q4_K_M", "attempt": 1, "seconds": 661.94, "prompt_tokens": 5832, "output_tokens": 6060, "thinking_chars": 0, "ok": true, "problems": []}
+{"ts": "20261208-163813", "tag": "r1-instruction", "model": "qwen3:4b-instruct-2507-q4_K_M", "attempt": 1, "seconds": 93.88, "prompt_tokens": 4339, "output_tokens": 327, "thinking_chars": 0, "ok": true, "problems": []}

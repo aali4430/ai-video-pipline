@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.90,Default,,0,0,0,,{\kf50}WHAT {\kf12}IF {\kf28}EVERY
+Dialogue: 0,0:00:00.90,0:00:01.56,Default,,0,0,0,,{\kf22}BE {\kf16}ON {\kf28}EARTH
+Dialogue: 0,0:00:01.56,0:00:02.48,Default,,0,0,0,,{\kf46}VANISHED {\kf46}TOMORROW?
+Dialogue: 0,0:00:03.30,0:00:05.02,Default,,0,0,0,,{\kf62}OVER {\kf56}75 {\kf54}%
+Dialogue: 0,0:00:05.02,0:00:05.80,Default,,0,0,0,,{\kf16}OF {\kf10}THE {\kf52}WORLD'S
+Dialogue: 0,0:00:05.80,0:00:07.52,Default,,0,0,0,,{\kf74}FLOWERING {\kf46}PLANTS {\kf52}RELY
+Dialogue: 0,0:00:07.52,0:00:08.96,Default,,0,0,0,,{\kf44}ON {\kf72}POLLINATORS {\kf28}LIKE
+Dialogue: 0,0:00:08.96,0:00:09.98,Default,,0,0,0,,{\kf40}BEES {\kf28}TO {\kf34}REPRODUCE.
+Dialogue: 0,0:00:11.00,0:00:12.58,Default,,0,0,0,,{\kf58}WITHOUT {\kf34}THEM, {\kf28}GROCERY
+Dialogue: 0,0:00:12.58,0:00:13.56,Default,,0,0,0,,{\kf46}SHELVES {\kf22}WOULD {\kf30}QUICKLY
+Dialogue: 0,0:00:13.56,0:00:15.12,Default,,0,0,0,,{\kf34}LOSE {\kf42}APPLES, {\kf42}ALMONDS,
+Dialogue: 0,0:00:15.46,0:00:16.42,Default,,0,0,0,,{\kf30}BERRIES, {\kf5}AND {\kf36}COFFEE.
+Dialogue: 0,0:00:17.18,0:00:18.62,Default,,0,0,0,,{\kf76}STAPLE {\kf30}GRAINS, {\kf10}LIKE
+Dialogue: 0,0:00:18.62,0:00:19.46,Default,,0,0,0,,{\kf30}WHEAT {\kf22}AND {\kf32}RICE,
+Dialogue: 0,0:00:19.91,0:00:21.16,Default,,0,0,0,,{\kf22}USE {\kf34}WIND {\kf68}POLLINATION,
+Dialogue: 0,0:00:21.68,0:00:22.55,Default,,0,0,0,,{\kf24}SO {\kf38}HUMANS {\kf26}WOULD
+Dialogue: 0,0:00:22.55,0:00:23.66,Default,,0,0,0,,{\kf18}NOT {\kf44}STARVE {\kf48}IMMEDIATELY.
+Dialogue: 0,0:00:24.58,0:00:26.38,Default,,0,0,0,,{\kf82}HOWEVER, {\kf18}GLOBAL {\kf50}DIETS
+Dialogue: 0,0:00:26.38,0:00:27.30,Default,,0,0,0,,{\kf24}WOULD {\kf44}COLLAPSE {\kf24}INTO
+Dialogue: 0,0:00:27.30,0:00:29.04,Default,,0,0,0,,{\kf34}BLAND {\kf58}CARBS, {\kf36}TRIGGERING
+Dialogue: 0,0:00:29.04,0:00:31.00,Default,,0,0,0,,{\kf52}SEVERE {\kf60}VITAMIN {\kf84}DEFICIENCIES
+Dialogue: 0,0:00:31.00,0:00:32.46,Default,,0,0,0,,{\kf38}AND {\kf78}SKYROCKETING {\kf30}FOOD
+Dialogue: 0,0:00:32.46,0:00:32.92,Default,,0,0,0,,{\kf46}PRICES.
+Dialogue: 0,0:00:33.75,0:00:35.57,Default,,0,0,0,,{\kf68}WILD {\kf62}ECOSYSTEMS {\kf52}WOULD
+Dialogue: 0,0:00:35.57,0:00:37.39,Default,,0,0,0,,{\kf48}UNRAVEL {\kf58}NEXT, {\kf42}STARVING
+Dialogue: 0,0:00:37.39,0:00:39.13,Default,,0,0,0,,{\kf54}BIRDS, {\kf32}SMALL {\kf44}MAMMALS,
+Dialogue: 0,0:00:39.51,0:00:40.07,Default,,0,0,0,,{\kf12}AND {\kf10}THE {\kf34}PREDATORS
+Dialogue: 0,0:00:40.07,0:00:40.87,Default,,0,0,0,,{\kf36}THAT {\kf20}HUNT {\kf24}THEM.
+Dialogue: 0,0:00:41.55,0:00:42.87,Default,,0,0,0,,{\kf60}TINY {\kf42}WINGS {\kf30}HOLD
+Dialogue: 0,0:00:42.87,0:00:43.53,Default,,0,0,0,,{\kf18}UP {\kf14}OUR {\kf34}ENTIRE
+Dialogue: 0,0:00:43.53,0:00:45.13,Default,,0,0,0,,{\kf42}FOOD {\kf30}WEB, {\kf40}LOSE
+Dialogue: 0,0:00:45.13,0:00:46.19,Default,,0,0,0,,{\kf22}THE {\kf36}BEES, {\kf6}AND
+Dialogue: 0,0:00:46.19,0:00:46.89,Default,,0,0,0,,{\kf10}THE {\kf22}WHOLE {\kf38}WORLD
+Dialogue: 0,0:00:46.89,0:00:47.83,Default,,0,0,0,,{\kf40}FEELS {\kf26}THE {\kf28}STING.

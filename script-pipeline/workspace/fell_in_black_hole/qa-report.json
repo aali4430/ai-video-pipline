@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "word_count_off_target",
+      "scene_id": null,
+      "message": "Narration is 264 words; target is about 340"
+    },
+    {
+      "code": "scene_durations_sum",
+      "scene_id": null,
+      "message": "Scene duration_seconds sum to 150s; target is 136s"
+    }
+  ],
+  "stats": {
+    "scene_count": 9,
+    "total_words": 264,
+    "estimated_seconds": 105.6
+  }
+}

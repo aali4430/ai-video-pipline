@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if the Sun disappeared? | What If #6",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#sun",
+    "#space",
+    "#science",
+    "#disaster"
+  ],
+  "tags": "what if, sun disappearance, apocalypse, space science, solar system, extinction",
+  "cover": "SUN VANISHES: INSTANT CHAOS",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#SpaceTok",
+    "#ScienceFacts",
+    "#Disaster",
+    "#CosmicHorror"
+  ],
+  "thumbnail": {
+    "text": "WHAT IF THE SUN VANISHED?",
+    "image_prompt": "Vertical 9:16 dramatic, pitch-black image of a desolate Earth viewed from space, absolute darkness, faint starlight visible, extremely high contrast, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 7,
+      "narration": "Imagine the sun simply ceasing to exist in an instant. Everything we know, everything that sustains life on Earth, would end immediately. The cosmic silence would begin.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic image of a vibrant, bright sun in the sky over a peaceful landscape, sudden visual shift to total darkness, cinematic lighting, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the sun",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 10,
+      "narration": "The initial change is not a shockwave. The last light from the sun would take about eight minutes and twenty seconds to reach Earth. After that time, the sky would go completely dark. There would be no physical disturbance in space.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 dramatic image of Earth's surface suddenly plunging into deep twilight, with a faint, distant glow remaining, high contrast, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across a darkened landscape",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 8,
+      "narration": "However, the initial heat takes longer to leave. Thermal inertia keeps the Earth warm briefly. The planet stores vast amounts of energy within its oceans and crust, buffering the immediate temperature drop.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 conceptual image showing faint heat waves dissipating from a planetary surface into cold space, deep blue and black tones, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-out from the planet",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 11,
+      "narration": "Within a week, global temperatures would begin a sharp decline. Without solar radiation, surface temperatures would drop, and ice caps would begin to expand as the planet cools, not melt.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 satellite view of a massive glacier rapidly forming and growing, cold blue lighting, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan over the fracturing ice",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 12,
+      "narration": "Within days, photosynthesis would cease entirely. This loss of energy would lead to a rapid collapse of food chains and the extinction of most surface-based life. The planet would become a frozen, lifeless world within weeks.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 desolate, frozen landscape under a dark, star-filled sky, heavy frost covering everything, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on a frozen wasteland",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 10,
+      "narration": "The oceans would cool rapidly. In high-latitude regions, surface waters would begin to develop thick, persistent layers of ice, sealing the water below from the atmosphere.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 deep ocean view where the surface is rapidly forming a thick, dark layer of ice, bioluminescent creatures visible below, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the dark water",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 8,
+      "narration": "The entire global food chain collapses swiftly. Without sunlight to drive photosynthesis, the primary energy source for nearly all life on Earth vanishes instantly.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 microscopic view of plant cells losing energy, fading green color, against a dark, cellular background, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the fading cells",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 10,
+      "narration": "Within a couple of years, the Earth would become a frozen, dark rock. Most ecosystems would cease to exist, leaving behind a desolate, silent world.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 panoramic view of a completely barren, dark, and icy planet, barely visible against the void of space, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-out from the planet",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 8,
+      "narration": "The Earth would eventually drift into the deep freeze of interstellar space. It would become a dark, quiet tomb, slowly succumbing to the void.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 Earth floating alone in the vast, empty blackness of space, tiny and insignificant, dramatic lighting, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the void",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 7,
+      "narration": "However, the Earth's core generates some internal heat. This provides a subtle geothermal buffering, a minor, long-term residual warmth against the extreme cold.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 abstract visualization of Earth's molten core radiating a faint, internal red glow, deep interior view, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the core glow",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 8,
+      "narration": "This internal heat is not enough to counteract the immense energy loss from space. It only slows the descent into absolute cold over vast geological timescales.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 split screen showing the faint internal red glow against overwhelming surrounding cold blue and black, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the transition",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 8,
+      "narration": "If the sun vanished, the story becomes one of rapid, irreversible thermodynamic collapse. It is a silent, cold ending dictated by the laws of physics.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 extremely dark image of a planet shrouded in thick, eternal frost, only faint starlight piercing the gloom, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-out from the planet",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 13,
+      "duration_seconds": 7,
+      "narration": "So, while the darkness arrives quickly, the true killer is the loss of energy. It is the ultimate cosmic silence, a profound and absolute end.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 close-up on a single, tiny, distant star in an impossibly dark sky, emphasizing isolation, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the star",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 14,
+      "duration_seconds": 10,
+      "narration": "What other massive cosmic events could rewrite the rules of our reality? Stay curious about the vast, unpredictable universe. We will explore them next.",
+      "thumbnail_text": "WHAT IF THE SUN VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 stylized nebula with swirling colors, representing unknown cosmic possibilities, vibrant but distant, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the nebula",
+        "transition": "cut"
+      }
+    }
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  }
+}

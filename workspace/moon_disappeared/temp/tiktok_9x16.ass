@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,78,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,Default,,0,0,0,,THE MOON
+Dialogue: 0,0:00:00.72,0:00:01.36,Default,,0,0,0,,JUST VANISHED
+Dialogue: 0,0:00:01.36,0:00:02.48,Default,,0,0,0,,TONIGHT. HERE
+Dialogue: 0,0:00:02.48,0:00:02.84,Default,,0,0,0,,IS WHAT
+Dialogue: 0,0:00:02.84,0:00:03.54,Default,,0,0,0,,HAPPENS NEXT.
+Dialogue: 0,0:00:04.25,0:00:05.39,Default,,0,0,0,,OCEAN TIDES
+Dialogue: 0,0:00:05.39,0:00:05.83,Default,,0,0,0,,SHRINK TO
+Dialogue: 0,0:00:05.83,0:00:06.49,Default,,0,0,0,,ROUGHLY ONE
+Dialogue: 0,0:00:06.49,0:00:06.95,Default,,0,0,0,,-THIRD OF
+Dialogue: 0,0:00:06.95,0:00:07.43,Default,,0,0,0,,THEIR SIZE.
+Dialogue: 0,0:00:08.20,0:00:09.46,Default,,0,0,0,,COASTAL WILDLIFE
+Dialogue: 0,0:00:09.46,0:00:10.22,Default,,0,0,0,,THAT DEPENDS
+Dialogue: 0,0:00:10.22,0:00:11.06,Default,,0,0,0,,ON TIDES
+Dialogue: 0,0:00:11.06,0:00:11.76,Default,,0,0,0,,STARTS TO
+Dialogue: 0,0:00:11.76,0:00:12.16,Default,,0,0,0,,STRUGGLE.
+Dialogue: 0,0:00:12.88,0:00:13.80,Default,,0,0,0,,NIGHTS TURN
+Dialogue: 0,0:00:13.80,0:00:14.50,Default,,0,0,0,,MUCH DARKER.
+Dialogue: 0,0:00:15.22,0:00:16.16,Default,,0,0,0,,OVER MILLIONS
+Dialogue: 0,0:00:16.16,0:00:16.77,Default,,0,0,0,,OF YEARS,
+Dialogue: 0,0:00:17.23,0:00:17.82,Default,,0,0,0,,EARTH'S TILT
+Dialogue: 0,0:00:17.82,0:00:18.34,Default,,0,0,0,,COULD BEGIN
+Dialogue: 0,0:00:18.34,0:00:19.06,Default,,0,0,0,,TO WOBBLE
+Dialogue: 0,0:00:19.06,0:00:19.70,Default,,0,0,0,,AND THAT
+Dialogue: 0,0:00:19.70,0:00:20.41,Default,,0,0,0,,WOULD SCRAMBLE
+Dialogue: 0,0:00:20.41,0:00:20.96,Default,,0,0,0,,THE SEASONS.
+Dialogue: 0,0:00:21.80,0:00:22.62,Default,,0,0,0,,OUR DAYS
+Dialogue: 0,0:00:22.62,0:00:23.12,Default,,0,0,0,,WOULD ALSO
+Dialogue: 0,0:00:23.12,0:00:23.76,Default,,0,0,0,,STOP GETTING
+Dialogue: 0,0:00:23.76,0:00:24.88,Default,,0,0,0,,LONGER BECAUSE
+Dialogue: 0,0:00:24.88,0:00:25.40,Default,,0,0,0,,THE MOON
+Dialogue: 0,0:00:25.40,0:00:25.80,Default,,0,0,0,,IS WHAT
+Dialogue: 0,0:00:25.80,0:00:26.80,Default,,0,0,0,,SLOWS EARTH'S
+Dialogue: 0,0:00:26.80,0:00:27.04,Default,,0,0,0,,SPIN.
+Dialogue: 0,0:00:27.77,0:00:28.54,Default,,0,0,0,,THE SKY
+Dialogue: 0,0:00:28.54,0:00:29.05,Default,,0,0,0,,WOULD NEVER
+Dialogue: 0,0:00:29.05,0:00:29.45,Default,,0,0,0,,LOOK THE
+Dialogue: 0,0:00:29.45,0:00:30.05,Default,,0,0,0,,SAME AGAIN,
+Dialogue: 0,0:00:30.49,0:00:30.88,Default,,0,0,0,,AND THAT
+Dialogue: 0,0:00:30.88,0:00:31.38,Default,,0,0,0,,IS ONLY
+Dialogue: 0,0:00:31.38,0:00:31.85,Default,,0,0,0,,THE START.

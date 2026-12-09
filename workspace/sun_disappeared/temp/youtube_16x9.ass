@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.34,Default,,0,0,0,,Imagine the sun simply ceasing to
+Dialogue: 0,0:00:02.34,0:00:04.84,Default,,0,0,0,,exist in an instant. Everything we
+Dialogue: 0,0:00:04.84,0:00:07.56,Default,,0,0,0,,know, everything that sustains life on
+Dialogue: 0,0:00:07.56,0:00:10.50,Default,,0,0,0,,Earth, would end immediately. The cosmic
+Dialogue: 0,0:00:10.50,0:00:11.66,Default,,0,0,0,,silence would begin.
+Dialogue: 0,0:00:12.43,0:00:14.41,Default,,0,0,0,,The initial change is not a
+Dialogue: 0,0:00:14.41,0:00:16.71,Default,,0,0,0,,shockwave. The last light from the
+Dialogue: 0,0:00:16.71,0:00:18.33,Default,,0,0,0,,sun would take about 8 minutes
+Dialogue: 0,0:00:18.33,0:00:20.12,Default,,0,0,0,,and 20 seconds to reach Earth.
+Dialogue: 0,0:00:20.70,0:00:22.79,Default,,0,0,0,,After that time, the sky would
+Dialogue: 0,0:00:22.79,0:00:24.96,Default,,0,0,0,,go completely dark. There would be
+Dialogue: 0,0:00:24.96,0:00:26.84,Default,,0,0,0,,no physical disturbance in space.
+Dialogue: 0,0:00:27.70,0:00:30.14,Default,,0,0,0,,However, the initial heat takes longer
+Dialogue: 0,0:00:30.14,0:00:32.74,Default,,0,0,0,,to leave. Thermal inertia keeps the
+Dialogue: 0,0:00:32.74,0:00:35.40,Default,,0,0,0,,Earth warm briefly. The planet stores
+Dialogue: 0,0:00:35.40,0:00:37.50,Default,,0,0,0,,vast amounts of energy within its
+Dialogue: 0,0:00:37.50,0:00:40.32,Default,,0,0,0,,oceans and crust, buffering the immediate
+Dialogue: 0,0:00:40.32,0:00:41.30,Default,,0,0,0,,temperature drop.
+Dialogue: 0,0:00:42.00,0:00:44.60,Default,,0,0,0,,Within a week, global temperatures would
+Dialogue: 0,0:00:44.60,0:00:47.40,Default,,0,0,0,,begin a sharp decline. Without solar
+Dialogue: 0,0:00:47.40,0:00:50.86,Default,,0,0,0,,radiation, surface temperatures would drop, and
+Dialogue: 0,0:00:50.86,0:00:52.82,Default,,0,0,0,,ice caps would begin to expand
+Dialogue: 0,0:00:52.82,0:00:55.04,Default,,0,0,0,,as the planet cools, not melt.
+Dialogue: 0,0:00:55.75,0:00:59.05,Default,,0,0,0,,Within days, photosynthesis would cease entirely.
+Dialogue: 0,0:00:59.89,0:01:01.41,Default,,0,0,0,,This loss of energy would lead
+Dialogue: 0,0:01:01.41,0:01:03.17,Default,,0,0,0,,to a rapid collapse of food
+Dialogue: 0,0:01:03.17,0:01:05.35,Default,,0,0,0,,chains and the extinction of most
+Dialogue: 0,0:01:05.35,0:01:07.99,Default,,0,0,0,,surface -based life. The planet would
+Dialogue: 0,0:01:07.99,0:01:10.69,Default,,0,0,0,,become a frozen, lifeless world within
+Dialogue: 0,0:01:10.69,0:01:11.05,Default,,0,0,0,,weeks.
+Dialogue: 0,0:01:11.83,0:01:14.75,Default,,0,0,0,,The oceans would cool rapidly. In
+Dialogue: 0,0:01:14.75,0:01:17.78,Default,,0,0,0,,high -latitude regions, surface waters would
+Dialogue: 0,0:01:17.78,0:01:20.37,Default,,0,0,0,,begin to develop thick, persistent layers
+Dialogue: 0,0:01:20.37,0:01:22.73,Default,,0,0,0,,of ice, sealing the water below
+Dialogue: 0,0:01:22.73,0:01:23.75,Default,,0,0,0,,from the atmosphere.
+Dialogue: 0,0:01:24.55,0:01:27.23,Default,,0,0,0,,The entire global food chain collapses
+Dialogue: 0,0:01:27.23,0:01:30.71,Default,,0,0,0,,swiftly. Without sunlight to drive photosynthesis,
+Dialogue: 0,0:01:31.31,0:01:33.37,Default,,0,0,0,,the primary energy source for nearly
+Dialogue: 0,0:01:33.37,0:01:36.05,Default,,0,0,0,,all life on Earth vanishes instantly.
+Dialogue: 0,0:01:36.83,0:01:38.51,Default,,0,0,0,,Within a couple of years, the
+Dialogue: 0,0:01:38.51,0:01:40.45,Default,,0,0,0,,Earth would become a frozen, dark
+Dialogue: 0,0:01:40.45,0:01:43.39,Default,,0,0,0,,rock. Most ecosystems would cease to
+Dialogue: 0,0:01:43.39,0:01:46.39,Default,,0,0,0,,exist, leaving behind a desolate, silent
+Dialogue: 0,0:01:46.39,0:01:46.81,Default,,0,0,0,,world.
+Dialogue: 0,0:01:47.53,0:01:49.59,Default,,0,0,0,,The Earth would eventually drift into
+Dialogue: 0,0:01:49.59,0:01:51.65,Default,,0,0,0,,the deep freeze of interstellar space.
+Dialogue: 0,0:01:52.31,0:01:54.21,Default,,0,0,0,,It would become a dark, quiet
+Dialogue: 0,0:01:54.21,0:01:56.69,Default,,0,0,0,,tomb, slowly succumbing to the void.
+Dialogue: 0,0:01:57.43,0:01:59.91,Default,,0,0,0,,However, the Earth's core generates some
+Dialogue: 0,0:01:59.91,0:02:02.61,Default,,0,0,0,,internal heat. This provides a subtle
+Dialogue: 0,0:02:02.61,0:02:06.03,Default,,0,0,0,,geothermal buffering, a minor, long -term
+Dialogue: 0,0:02:06.03,0:02:08.45,Default,,0,0,0,,residual warmth against the extreme cold.
+Dialogue: 0,0:02:09.28,0:02:11.41,Default,,0,0,0,,This internal heat is not enough
+Dialogue: 0,0:02:11.41,0:02:13.78,Default,,0,0,0,,to counteract the immense energy loss
+Dialogue: 0,0:02:13.78,0:02:16.25,Default,,0,0,0,,from space. It only slows the
+Dialogue: 0,0:02:16.25,0:02:19.00,Default,,0,0,0,,descent into absolute cold over vast
+Dialogue: 0,0:02:19.00,0:02:20.46,Default,,0,0,0,,geological time scales.
+Dialogue: 0,0:02:21.28,0:02:23.58,Default,,0,0,0,,If the sun vanished, the story
+Dialogue: 0,0:02:23.58,0:02:26.88,Default,,0,0,0,,becomes one of rapid, irreversible thermodynamic
+Dialogue: 0,0:02:26.88,0:02:29.63,Default,,0,0,0,,collapse. It is a silent, cold
+Dialogue: 0,0:02:29.63,0:02:31.62,Default,,0,0,0,,ending dictated by the laws of
+Dialogue: 0,0:02:31.62,0:02:31.92,Default,,0,0,0,,physics.
+Dialogue: 0,0:02:32.75,0:02:35.03,Default,,0,0,0,,So, while the darkness arrives quickly,
+Dialogue: 0,0:02:35.57,0:02:36.91,Default,,0,0,0,,the true killer is the loss
+Dialogue: 0,0:02:36.91,0:02:39.15,Default,,0,0,0,,of energy. It is the ultimate
+Dialogue: 0,0:02:39.15,0:02:42.25,Default,,0,0,0,,cosmic silence, a profound and absolute
+Dialogue: 0,0:02:42.25,0:02:42.71,Default,,0,0,0,,end.
+Dialogue: 0,0:02:43.40,0:02:45.92,Default,,0,0,0,,What other massive cosmic events could
+Dialogue: 0,0:02:45.92,0:02:47.74,Default,,0,0,0,,rewrite the rules of our reality?
+Dialogue: 0,0:02:48.40,0:02:51.20,Default,,0,0,0,,Stay curious about the vast, unpredictable
+Dialogue: 0,0:02:51.20,0:02:53.96,Default,,0,0,0,,universe. We will explore them next.

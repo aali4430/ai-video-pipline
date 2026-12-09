@@ -1,0 +1,18 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "factual",
+  "status": "PASS",
+  "issues": [],
+  "summary": {
+    "total_issues": 0,
+    "critical": 0,
+    "major": 0,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "ministral-3:3b",
+    "prompt_version": "fba96de8",
+    "round": 1,
+    "evidence_mode": "supplied"
+  }
+}

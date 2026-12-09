@@ -1,0 +1,45 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 4,
+      "severity": "major",
+      "claim": "The narration in scene 4 contains a scientifically inaccurate claim about ice caps expanding due to cooling.",
+      "explanation": "Expected: the script must accurately represent the physical processes of climate change. Actual: scene 4 states that ice caps would begin to expand as the planet cools, not melt, which is misleading and oversimplifies complex climate dynamics. This misrepresents how ice caps respond to temperature changes and ignores feedback mechanisms in the Earth's climate system.",
+      "suggested_correction": "Modify to: 'Without solar radiation, surface temperatures would drop, and over time, ice caps could begin to expand due to cooling, though this process would be gradual and dependent on regional climate conditions, not an immediate or universal event.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 6,
+      "severity": "major",
+      "claim": "The narration in scene 6 incorrectly describes ocean surface freezing and sealing the water below from the atmosphere.",
+      "explanation": "Expected: the script must accurately describe oceanic behavior under solar radiation loss. Actual: scene 6 claims surface waters would form thick, persistent ice layers that 'seal the water below from the atmosphere,' which is false. Oceans remain connected to the atmosphere through evaporation and exchange processes, and surface freezing does not occur rapidly or universally in high-latitude regions under such conditions.",
+      "suggested_correction": "Modify to: 'In high-latitude regions, surface waters would cool and may form ice under specific conditions, but the ocean would remain connected to the atmosphere through evaporation and exchange processes, and would not become sealed.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 8,
+      "severity": "major",
+      "claim": "The narration in scene 8 presents an overly deterministic and inaccurate conclusion about ecosystem collapse and Earth becoming a 'frozen, dark rock'.",
+      "explanation": "Expected: the script must present a scientifically grounded and balanced view of ecosystem responses. Actual: scene 8 claims most ecosystems would cease to exist within weeks and the Earth would become a 'frozen, dark rock' within a couple of years, which is speculative and not supported by ecological science. It ignores the persistence of deep-sea and subterranean life forms that may survive under geothermal energy.",
+      "suggested_correction": "Modify to: 'While surface ecosystems would collapse rapidly due to the loss of photosynthesis, some life forms—such as deep-sea organisms and subterranean microbes—may persist for long periods in the absence of sunlight, depending on geothermal energy and other internal sources.'",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 3,
+    "critical": 0,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 1
+  }
+}

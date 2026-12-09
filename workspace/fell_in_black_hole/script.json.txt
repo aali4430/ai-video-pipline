@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if you fell into a black hole? | What If #5",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#blackhole",
+    "#space",
+    "#science",
+    "#facts"
+  ],
+  "tags": "what if, black hole, space, gravity, science, facts",
+  "cover": "FALLING INTO DARKNESS?",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#BlackHoleTok",
+    "#SpaceTok",
+    "#ScienceTok",
+    "#Facts"
+  ],
+  "thumbnail": {
+    "text": "WHAT IF YOU NEVER RETURNED?",
+    "image_prompt": "Vertical 9:16 photorealistic dramatic view of a swirling black hole against a backdrop of distant galaxies, deep blue and purple hues, sense of immense scale and darkness, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 10,
+      "narration": "Imagine falling towards a black hole – a point of no return in space.",
+      "thumbnail_text": "FALLING INTO DARKNESS?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic artist’s rendering of a person falling towards a black hole, stars blurring in the background, a sense of disorientation and accelerating speed, dramatic lighting, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the falling figure",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 10,
+      "narration": "Black holes are formed when massive stars collapse under their own gravity.",
+      "thumbnail_text": "SPACE'S DEADLIEST PLACE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic illustration of a collapsing star, radiating intense light and energy, surrounded by a swirling cloud of gas and dust, dramatic color palette, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow zoom out from the collapsing star",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 10,
+      "narration": "The gravitational pull of a black hole is incredibly strong – one of the strongest forces in the universe.",
+      "thumbnail_text": "GRAVITY'S POWER?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic animation of light bending around a black hole, illustrating the warping of spacetime, vibrant colors, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the bending light",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 10,
+      "narration": "As you approach, time slows down dramatically for an outside observer.",
+      "thumbnail_text": "TIME STRETCHES?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 Photorealistic simulation of time dilation near a black hole, showing a clock appearing to slow down as it gets closer, distorted visual effects, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the clock",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 10,
+      "narration": "According to Einstein’s theory of general relativity, crossing the event horizon is irreversible.",
+      "thumbnail_text": "NO ESCAPE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 Photorealistic depiction of the event horizon, a boundary beyond which nothing, not even light, can escape, dark and undefined, swirling vortex, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow zoom out from the event horizon",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 10,
+      "narration": "You would be stretched out into a long, thin strand – a process known as spaghettification.",
+      "thumbnail_text": "SPAGHETTIFIED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 Animated illustration of spaghettification, showing a person being stretched into a noodle-like shape by the extreme gravitational forces, exaggerated visual effects, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the person being stretched",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 10,
+      "narration": "Ultimately, you would be crushed into an infinitely small point – a singularity.",
+      "thumbnail_text": "THE SINGULARITY?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 Abstract representation of a singularity, a point of infinite density and gravity, surrounded by distorted space, dark and chaotic, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the singularity",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 10,
+      "narration": "Scientists believe this is what happens to anything that ventures too close.",
+      "thumbnail_text": "SCIENCE'S THEORY?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 Photorealistic simulation of a black hole swallowing an object, highlighting the distortion of spacetime, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the object as it approaches",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 10,
+      "narration": "It's a truly terrifying fate – a one-way journey into oblivion.",
+      "thumbnail_text": "A ONE-WAY TRIP?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 Dramatic, dark image of a single point of light disappearing into the blackness of a black hole, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow zoom out",
+        "transition": "cut"
+      }
+    }
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  }
+}

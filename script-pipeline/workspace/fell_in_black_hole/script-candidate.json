@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if you fell into a black hole? | What If #5",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#blackhole",
+    "#space",
+    "#science",
+    "#astronomy"
+  ],
+  "tags": "what if, black hole, space, gravity, physics, science, astronomy, universe",
+  "cover": "FALLING INTO A BLACK HOLE",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#SpaceTok",
+    "#ScienceTok",
+    "#BlackHole",
+    "#Universe"
+  ],
+  "thumbnail": {
+    "text": "YOU FELL IN...",
+    "image_prompt": "Vertical 9:16 ultra-realistic space simulation of a lone human floating in pitch-black void near a glowing event horizon, swirling cosmic dust, distorted spacetime around a black disk, ultra-wide angle lens with lens flare, no text"
+  },
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 15,
+      "narration": "If you were to fall into a black hole, your journey would be incredibly slow, yet profoundly surreal. The forces at play are beyond our everyday comprehension, leading to a unique and dramatic end.",
+      "thumbnail_text": "YOU FELL INTO SPACE?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic 3D-rendered black hole accretion disk in purple and blue hues, ultra-sharp detail with cosmic dust particles swirling in front, ultra-wide angle lens creating starfield distortion, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the glowing event horizon",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 20,
+      "narration": "Initially, time itself would begin to slow down dramatically for you. The distant stars and galaxies around your trajectory would appear to freeze completely, suspended in an eternal moment as you continue your descent.",
+      "thumbnail_text": "TIME STOPS WHILE YOU FALL",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 CGI starfield simulation with a single human silhouette falling toward a glowing black hole, stars and galaxies appear frozen in time except for the human, ultra-wide angle lens with depth of field, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the frozen stars",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 25,
+      "narration": "The most immediate physical threat is spaghettification. The extreme difference in gravitational pull between your head and your feet would stretch your body, pulling you apart like cosmic taffy in a matter of minutes.",
+      "thumbnail_text": "YOUR BODY BECOMES SPAGHETTI",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 sci-fi visualization of a human figure being pulled apart by extreme gravitational forces, elongated arms and legs with glowing blue streaks, cosmic dust swirling around, ultra-wide angle lens, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow horizontal sweep showing the stretching effect",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 15,
+      "narration": "However, it is a common misconception that you would actually impact the singularity. The singularity is not a physical surface you can hit; it is a mathematical concept.",
+      "thumbnail_text": "NO REALLY, YOU WON’T HIT IT",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 abstract cosmic visualization of an invisible black point at the center of a swirling accretion disk, glowing blue and purple, with a single hand reaching toward it, ultra-wide angle lens, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "pull back from the hand to the swirling disk",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 20,
+      "narration": "In reality, the tidal forces of gravity would crush you long before you ever reached that theoretical point. The immense gravitational gradient would overcome your physical structure.",
+      "thumbnail_text": "GRAVITY CRUSHES YOU FIRST",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 ultra-detailed CGI visualization of an invisible black hole pulling apart a human figure, with distorted space-time lines bending toward it, glowing cosmic dust particles, ultra-wide angle lens, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow sweep showing gravitational pull lines",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 15,
+      "narration": "Furthermore, as you approach the event horizon, your body would be subjected to temperatures far exceeding those found on the surface of the sun, due to intense gravitational energy conversion.",
+      "thumbnail_text": "HELLISH HEAT BEFORE THE END",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 ultra-HDR cosmic simulation of a human figure enveloped in fiery blue plasma near a black hole, with extreme heat distortion, ultra-wide angle lens, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the glowing plasma",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 15,
+      "narration": "Ultimately, your mass would not simply vanish. Instead, it would be incorporated, adding to the total mass and expanding the black hole's event horizon over time.",
+      "thumbnail_text": "YOU’RE NOW PART OF IT",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 ultra-realistic space simulation showing a glowing blue accretion disk expanding slightly as a human figure’s glowing silhouette merges with it, cosmic dust particles swirling, ultra-wide angle lens, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "pull back to show the black hole growing",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 15,
+      "narration": "From an outside perspective, the ultimate fate of your atoms remains a profound mystery. The information paradox suggests that what happens inside the event horizon is fundamentally unknown to the universe.",
+      "thumbnail_text": "WHERE DID YOU GO?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 dark cosmic visualization of a glowing human silhouette dissolving into swirling cosmic dust near a black hole, ultra-wide angle lens with lens flare, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow horizontal sweep on the dust particles",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 10,
+      "narration": "For all intents and purposes, the universe would continue on, having absorbed your matter into its deepest, most enigmatic core.",
+      "thumbnail_text": "UNIVERSE FORGOT YOU",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 ultra-black void with faint cosmic dust particles, a single glowing question mark floating in the darkness, ultra-wide angle lens, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the question mark",
+        "transition": "cut"
+      }
+    }
+  ]
+}

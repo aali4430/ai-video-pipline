@@ -1,0 +1,54 @@
+{
+  "pipeline_id": "pipeline-ministral-3-8b-q4",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "Narration word count is 264 words; target is 340 words.",
+      "explanation": "Expected: narration to be close to the target word count of 340. Actual: narration is significantly under the target by 76 words.",
+      "suggested_correction": "Expand narration to meet the target word count of 340 words, ensuring sentences remain short and natural for TTS.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "Scene duration_seconds sum to 150 seconds; target is 136 seconds.",
+      "explanation": "Expected: total scene duration to match the target duration of 136 seconds. Actual: total duration exceeds target by 14 seconds.",
+      "suggested_correction": "Adjust scene durations to sum to 136 seconds, ensuring logical pacing and adherence to the script's narrative flow.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 0,
+      "severity": "minor",
+      "claim": "Opening hook is missing.",
+      "explanation": "Expected: the opening narration to include a hook to engage the audience immediately. Actual: the first scene starts with a general statement without a compelling hook.",
+      "suggested_correction": "Add a more engaging hook in the first scene to capture attention, e.g., 'Imagine standing at the edge of the unknown...'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-004",
+      "scene_id": 0,
+      "severity": "minor",
+      "claim": "Ending lacks a clear loop, conclusion, or teaser.",
+      "explanation": "Expected: the final scene to provide a loop, conclusion, or teaser to leave the audience with a thought-provoking or intriguing note. Actual: the last scene ends abruptly with a vague statement.",
+      "suggested_correction": "Revise the final scene to include a loop, conclusion, or teaser, e.g., 'The universe keeps spinning, but what happens to you? The mystery remains...'",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 4,
+    "critical": 0,
+    "major": 2,
+    "minor": 2
+  },
+  "_meta": {
+    "model": "ministral-3:8b-instruct-2512-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 1
+  }
+}

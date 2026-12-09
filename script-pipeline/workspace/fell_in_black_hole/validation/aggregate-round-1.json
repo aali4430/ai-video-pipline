@@ -1,0 +1,62 @@
+{
+  "round": 1,
+  "needs_revision": true,
+  "counts": {
+    "critical": 0,
+    "major": 2,
+    "minor": 2
+  },
+  "qa_passed": true,
+  "blocking": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"Narration word count is 264 words; target is 340 words.\": Expected: narration to be close to the target word count of 340. Actual: narration is significantly under the target by 76 words.",
+      "suggested_fix": "Expand narration to meet the target word count of 340 words, ensuring sentences remain short and natural for TTS."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"Scene duration_seconds sum to 150 seconds; target is 136 seconds.\": Expected: total scene duration to match the target duration of 136 seconds. Actual: total duration exceeds target by 14 seconds.",
+      "suggested_fix": "Adjust scene durations to sum to 136 seconds, ensuring logical pacing and adherence to the script's narrative flow."
+    }
+  ],
+  "issues": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"Narration word count is 264 words; target is 340 words.\": Expected: narration to be close to the target word count of 340. Actual: narration is significantly under the target by 76 words.",
+      "suggested_fix": "Expand narration to meet the target word count of 340 words, ensuring sentences remain short and natural for TTS."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"Scene duration_seconds sum to 150 seconds; target is 136 seconds.\": Expected: total scene duration to match the target duration of 136 seconds. Actual: total duration exceeds target by 14 seconds.",
+      "suggested_fix": "Adjust scene durations to sum to 136 seconds, ensuring logical pacing and adherence to the script's narrative flow."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "minor",
+      "scene_id": 0,
+      "description": "\"Opening hook is missing.\": Expected: the opening narration to include a hook to engage the audience immediately. Actual: the first scene starts with a general statement without a compelling hook.",
+      "suggested_fix": "Add a more engaging hook in the first scene to capture attention, e.g., 'Imagine standing at the edge of the unknown...'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-004",
+      "severity": "minor",
+      "scene_id": 0,
+      "description": "\"Ending lacks a clear loop, conclusion, or teaser.\": Expected: the final scene to provide a loop, conclusion, or teaser to leave the audience with a thought-provoking or intriguing note. Actual: the last scene ends abruptly with a vague statement.",
+      "suggested_fix": "Revise the final scene to include a loop, conclusion, or teaser, e.g., 'The universe keeps spinning, but what happens to you? The mystery remains...'"
+    }
+  ]
+}

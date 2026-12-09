@@ -1,0 +1,62 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "rounds_used": 1,
+  "history": [
+    {
+      "round": 0,
+      "counts": {
+        "critical": 14,
+        "major": 9,
+        "minor": 3
+      },
+      "qa_passed": false
+    },
+    {
+      "round": 1,
+      "counts": {
+        "critical": 0,
+        "major": 6,
+        "minor": 0
+      },
+      "qa_passed": true
+    }
+  ],
+  "models": {
+    "generator": "gemma4:e4b-it-q4_K_M",
+    "factual_validator": "ministral-3:3b",
+    "scientific_validator": "qwen3:4b-instruct-2507-q4_K_M",
+    "instruction_validator": "qwen3:4b-instruct-2507-q4_K_M",
+    "revision": "gemma4:e4b-it-q4_K_M"
+  },
+  "prompt_versions": {
+    "generator": "ea50e45f",
+    "factual_validator": "fba96de8",
+    "scientific_validator": "a9ee0f35",
+    "instruction_validator": "f08b2b3c",
+    "revision": "669c1256"
+  },
+  "wall_seconds": 1563.2,
+  "per_model": {
+    "gemma4:e4b-it-q4_K_M": {
+      "calls": 2,
+      "failed_attempts": 0,
+      "seconds": 734.6,
+      "prompt_tokens": 9807,
+      "output_tokens": 6470
+    },
+    "ministral-3:3b": {
+      "calls": 2,
+      "failed_attempts": 0,
+      "seconds": 229.5,
+      "prompt_tokens": 7732,
+      "output_tokens": 1092
+    },
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "calls": 4,
+      "failed_attempts": 0,
+      "seconds": 596.7,
+      "prompt_tokens": 19158,
+      "output_tokens": 3289
+    }
+  }
+}

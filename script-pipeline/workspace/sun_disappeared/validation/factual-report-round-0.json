@@ -1,0 +1,73 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "factual",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "FACT-001",
+      "scene_id": 2,
+      "severity": "minor",
+      "claim": "Light would vanish in less than eight minutes.",
+      "explanation": "[model knowledge only] The time for light to travel from the Sun to Earth (~150 million km) is approximately **8 minutes and 20 seconds**. The claim of 'less than eight minutes' is technically precise but slightly imprecise for dramatic effect. The script could clarify that the time is closer to 8 minutes.",
+      "suggested_correction": "Specify 'about 8 minutes' or 'within roughly 8 minutes' to avoid overstating precision.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "FACT-002",
+      "scene_id": 4,
+      "severity": "major",
+      "claim": "Ice caps would start melting fast.",
+      "explanation": "[model knowledge only] The script oversimplifies the timeline. While ice caps would initially melt due to reduced solar heating, the rapidity of melting depends on atmospheric conditions, ocean currents, and latent heat storage. A more accurate phrasing would avoid implying 'fast' without scientific qualification.",
+      "suggested_correction": "Replace 'fast' with 'initially accelerate' or 'respond quickly to cooling' to avoid misleading precision.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "FACT-003",
+      "scene_id": 5,
+      "severity": "major",
+      "claim": "After a month, the average global temperature could drop below freezing everywhere.",
+      "explanation": "[model knowledge only] This is an oversimplification. Global cooling would vary by region—polar regions would freeze rapidly, while equatorial areas might remain warmer due to ocean heat capacity and atmospheric circulation. A more precise claim would acknowledge regional disparities.",
+      "suggested_correction": "Qualify with 'globally average' or 'in extreme cases' to avoid implying uniform freezing.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "FACT-004",
+      "scene_id": 6,
+      "severity": "minor",
+      "claim": "Surface waters would develop thick, persistent layers of ice.",
+      "explanation": "[model knowledge only] Ocean ice formation would depend on salinity and temperature gradients. While polar regions would freeze, tropical oceans might not form persistent ice due to heat retention. Clarify that this applies primarily to high-latitude seas.",
+      "suggested_correction": "Specify 'polar oceans' or 'high-latitude regions' to avoid generalization.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "FACT-005",
+      "scene_id": 8,
+      "severity": "major",
+      "claim": "Within two years, the Earth would become a frozen, dark rock. Complex life would likely cease to exist.",
+      "explanation": "[model knowledge only] While life would face extreme stress, the timeline is speculative. Microbial life might persist in deep subsurface environments for millennia. The claim of 'complex life' ceasing within two years is an overstatement; it aligns more closely with geological timescales for ecosystem collapse.",
+      "suggested_correction": "Replace 'complex life' with 'most ecosystems' or 'higher-order life forms' to avoid implying total extinction within two years.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "FACT-006",
+      "scene_id": 10,
+      "severity": "minor",
+      "claim": "The Earth's core generates some internal heat. This provides a minor, fleeting warmth.",
+      "explanation": "[model knowledge only] The core’s geothermal activity (~40–50 TW) is a minor but persistent heat source (~0.1°C per million years). While it slows cooling, it is insufficient to counteract solar energy loss over centuries. Clarify that this warmth is negligible compared to solar input.",
+      "suggested_correction": "Specify 'long-term residual warmth' or 'subtle geothermal buffering' to avoid implying 'fleetingly significant' warmth.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 6,
+    "critical": 0,
+    "major": 3,
+    "minor": 3
+  },
+  "_meta": {
+    "model": "ministral-3:3b",
+    "prompt_version": "fba96de8",
+    "round": 0,
+    "evidence_mode": "supplied"
+  }
+}

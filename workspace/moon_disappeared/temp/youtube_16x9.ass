@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.48,Default,,0,0,0,,The moon just vanished tonight. Here
+Dialogue: 0,0:00:02.48,0:00:03.54,Default,,0,0,0,,is what happens next.
+Dialogue: 0,0:00:04.25,0:00:06.49,Default,,0,0,0,,Ocean tides shrink to roughly one
+Dialogue: 0,0:00:06.49,0:00:07.43,Default,,0,0,0,,-third of their size.
+Dialogue: 0,0:00:08.20,0:00:11.06,Default,,0,0,0,,Coastal wildlife that depends on tides
+Dialogue: 0,0:00:11.06,0:00:12.16,Default,,0,0,0,,starts to struggle.
+Dialogue: 0,0:00:12.88,0:00:14.50,Default,,0,0,0,,Nights turn much darker.
+Dialogue: 0,0:00:15.22,0:00:17.82,Default,,0,0,0,,Over millions of years, Earth's tilt
+Dialogue: 0,0:00:17.82,0:00:19.70,Default,,0,0,0,,could begin to wobble and that
+Dialogue: 0,0:00:19.70,0:00:20.96,Default,,0,0,0,,would scramble the seasons.
+Dialogue: 0,0:00:21.80,0:00:23.76,Default,,0,0,0,,Our days would also stop getting
+Dialogue: 0,0:00:23.76,0:00:25.80,Default,,0,0,0,,longer because the moon is what
+Dialogue: 0,0:00:25.80,0:00:27.04,Default,,0,0,0,,slows Earth's spin.
+Dialogue: 0,0:00:27.77,0:00:29.45,Default,,0,0,0,,The sky would never look the
+Dialogue: 0,0:00:29.45,0:00:31.38,Default,,0,0,0,,same again, and that is only
+Dialogue: 0,0:00:31.38,0:00:31.85,Default,,0,0,0,,the start.

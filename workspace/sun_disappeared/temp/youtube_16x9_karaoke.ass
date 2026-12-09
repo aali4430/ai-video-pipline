@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.34,Default,,0,0,0,,{\kf76}Imagine {\kf30}the {\kf32}sun {\kf38}simply {\kf44}ceasing {\kf14}to
+Dialogue: 0,0:00:02.34,0:00:04.84,Default,,0,0,0,,{\kf42}exist {\kf24}in {\kf10}an {\kf40}instant. {\kf36}Everything {\kf34}we
+Dialogue: 0,0:00:04.84,0:00:07.56,Default,,0,0,0,,{\kf28}know, {\kf32}everything {\kf40}that {\kf64}sustains {\kf32}life {\kf26}on
+Dialogue: 0,0:00:07.56,0:00:10.50,Default,,0,0,0,,{\kf38}Earth, {\kf12}would {\kf34}end {\kf56}immediately. {\kf12}The {\kf44}cosmic
+Dialogue: 0,0:00:10.50,0:00:11.66,Default,,0,0,0,,{\kf48}silence {\kf32}would {\kf36}begin.
+Dialogue: 0,0:00:12.43,0:00:14.41,Default,,0,0,0,,{\kf50}The {\kf32}initial {\kf46}change {\kf36}is {\kf20}not {\kf14}a
+Dialogue: 0,0:00:14.41,0:00:16.71,Default,,0,0,0,,{\kf64}shockwave. {\kf12}The {\kf30}last {\kf30}light {\kf22}from {\kf14}the
+Dialogue: 0,0:00:16.71,0:00:18.33,Default,,0,0,0,,{\kf34}sun {\kf22}would {\kf24}take {\kf22}about {\kf30}8 {\kf30}minutes
+Dialogue: 0,0:00:18.33,0:00:20.12,Default,,0,0,0,,{\kf28}and {\kf34}20 {\kf38}seconds {\kf24}to {\kf20}reach {\kf36}Earth.
+Dialogue: 0,0:00:20.70,0:00:22.79,Default,,0,0,0,,{\kf34}After {\kf22}that {\kf46}time, {\kf6}the {\kf30}sky {\kf24}would
+Dialogue: 0,0:00:22.79,0:00:24.96,Default,,0,0,0,,{\kf20}go {\kf48}completely {\kf52}dark. {\kf12}There {\kf10}would {\kf16}be
+Dialogue: 0,0:00:24.96,0:00:26.84,Default,,0,0,0,,{\kf22}no {\kf42}physical {\kf66}disturbance {\kf26}in {\kf32}space.
+Dialogue: 0,0:00:27.70,0:00:30.14,Default,,0,0,0,,{\kf80}However, {\kf6}the {\kf34}initial {\kf36}heat {\kf28}takes {\kf36}longer
+Dialogue: 0,0:00:30.14,0:00:32.74,Default,,0,0,0,,{\kf20}to {\kf32}leave. {\kf42}Thermal {\kf30}inertia {\kf50}keeps {\kf20}the
+Dialogue: 0,0:00:32.74,0:00:35.40,Default,,0,0,0,,{\kf24}Earth {\kf40}warm {\kf46}briefly. {\kf8}The {\kf32}planet {\kf42}stores
+Dialogue: 0,0:00:35.40,0:00:37.50,Default,,0,0,0,,{\kf50}vast {\kf42}amounts {\kf22}of {\kf42}energy {\kf30}within {\kf24}its
+Dialogue: 0,0:00:37.50,0:00:40.32,Default,,0,0,0,,{\kf46}oceans {\kf26}and {\kf38}crust, {\kf50}buffering {\kf20}the {\kf52}immediate
+Dialogue: 0,0:00:40.32,0:00:41.30,Default,,0,0,0,,{\kf54}temperature {\kf44}drop.
+Dialogue: 0,0:00:42.00,0:00:44.60,Default,,0,0,0,,{\kf62}Within {\kf20}a {\kf24}week, {\kf24}global {\kf56}temperatures {\kf32}would
+Dialogue: 0,0:00:44.60,0:00:47.40,Default,,0,0,0,,{\kf30}begin {\kf20}a {\kf30}sharp {\kf48}decline. {\kf22}Without {\kf46}solar
+Dialogue: 0,0:00:47.40,0:00:50.86,Default,,0,0,0,,{\kf78}radiation, {\kf34}surface {\kf58}temperatures {\kf32}would {\kf36}drop, {\kf6}and
+Dialogue: 0,0:00:50.86,0:00:52.82,Default,,0,0,0,,{\kf32}ice {\kf38}caps {\kf24}would {\kf32}begin {\kf18}to {\kf52}expand
+Dialogue: 0,0:00:52.82,0:00:55.04,Default,,0,0,0,,{\kf30}as {\kf14}the {\kf34}planet {\kf44}cools, {\kf16}not {\kf36}melt.
+Dialogue: 0,0:00:55.75,0:00:59.05,Default,,0,0,0,,{\kf60}Within {\kf52}days, {\kf64}photosynthesis {\kf30}would {\kf24}cease {\kf60}entirely.
+Dialogue: 0,0:00:59.89,0:01:01.41,Default,,0,0,0,,{\kf16}This {\kf34}loss {\kf16}of {\kf36}energy {\kf26}would {\kf24}lead
+Dialogue: 0,0:01:01.41,0:01:03.17,Default,,0,0,0,,{\kf22}to {\kf16}a {\kf32}rapid {\kf42}collapse {\kf34}of {\kf30}food
+Dialogue: 0,0:01:03.17,0:01:05.35,Default,,0,0,0,,{\kf44}chains {\kf52}and {\kf10}the {\kf52}extinction {\kf32}of {\kf28}most
+Dialogue: 0,0:01:05.35,0:01:07.99,Default,,0,0,0,,{\kf44}surface {\kf34}-based {\kf42}life. {\kf10}The {\kf40}planet {\kf20}would
+Dialogue: 0,0:01:07.99,0:01:10.69,Default,,0,0,0,,{\kf32}become {\kf18}a {\kf52}frozen, {\kf56}lifeless {\kf38}world {\kf32}within
+Dialogue: 0,0:01:10.69,0:01:11.05,Default,,0,0,0,,{\kf36}weeks.
+Dialogue: 0,0:01:11.83,0:01:14.75,Default,,0,0,0,,{\kf50}The {\kf36}oceans {\kf30}would {\kf32}cool {\kf52}rapidly. {\kf8}In
+Dialogue: 0,0:01:14.75,0:01:17.78,Default,,0,0,0,,{\kf28}high {\kf48}-latitude {\kf62}regions, {\kf36}surface {\kf54}waters {\kf32}would
+Dialogue: 0,0:01:17.78,0:01:20.37,Default,,0,0,0,,{\kf34}begin {\kf16}to {\kf40}develop {\kf40}thick, {\kf48}persistent {\kf50}layers
+Dialogue: 0,0:01:20.37,0:01:22.73,Default,,0,0,0,,{\kf26}of {\kf40}ice, {\kf42}sealing {\kf26}the {\kf32}water {\kf34}below
+Dialogue: 0,0:01:22.73,0:01:23.75,Default,,0,0,0,,{\kf36}from {\kf12}the {\kf54}atmosphere.
+Dialogue: 0,0:01:24.55,0:01:27.23,Default,,0,0,0,,{\kf50}The {\kf44}entire {\kf36}global {\kf40}food {\kf38}chain {\kf60}collapses
+Dialogue: 0,0:01:27.23,0:01:30.71,Default,,0,0,0,,{\kf56}swiftly. {\kf32}Without {\kf56}sunlight {\kf24}to {\kf34}drive {\kf82}photosynthesis,
+Dialogue: 0,0:01:31.31,0:01:33.37,Default,,0,0,0,,{\kf10}the {\kf42}primary {\kf50}energy {\kf52}source {\kf26}for {\kf26}nearly
+Dialogue: 0,0:01:33.37,0:01:36.05,Default,,0,0,0,,{\kf46}all {\kf40}life {\kf18}on {\kf34}Earth {\kf72}vanishes {\kf58}instantly.
+Dialogue: 0,0:01:36.83,0:01:38.51,Default,,0,0,0,,{\kf60}Within {\kf14}a {\kf22}couple {\kf14}of {\kf28}years, {\kf6}the
+Dialogue: 0,0:01:38.51,0:01:40.45,Default,,0,0,0,,{\kf26}Earth {\kf18}would {\kf30}become {\kf18}a {\kf50}frozen, {\kf24}dark
+Dialogue: 0,0:01:40.45,0:01:43.39,Default,,0,0,0,,{\kf36}rock. {\kf26}Most {\kf60}ecosystems {\kf56}would {\kf22}cease {\kf22}to
+Dialogue: 0,0:01:43.39,0:01:46.39,Default,,0,0,0,,{\kf52}exist, {\kf36}leaving {\kf40}behind {\kf24}a {\kf52}desolate, {\kf44}silent
+Dialogue: 0,0:01:46.39,0:01:46.81,Default,,0,0,0,,{\kf42}world.
+Dialogue: 0,0:01:47.53,0:01:49.59,Default,,0,0,0,,{\kf48}The {\kf28}Earth {\kf18}would {\kf40}eventually {\kf42}drift {\kf30}into
+Dialogue: 0,0:01:49.59,0:01:51.65,Default,,0,0,0,,{\kf16}the {\kf30}deep {\kf38}freeze {\kf26}of {\kf62}interstellar {\kf34}space.
+Dialogue: 0,0:01:52.31,0:01:54.21,Default,,0,0,0,,{\kf22}It {\kf10}would {\kf30}become {\kf16}a {\kf36}dark, {\kf46}quiet
+Dialogue: 0,0:01:54.21,0:01:56.69,Default,,0,0,0,,{\kf40}tomb, {\kf38}slowly {\kf56}succumbing {\kf18}to {\kf12}the {\kf32}void.
+Dialogue: 0,0:01:57.43,0:01:59.91,Default,,0,0,0,,{\kf76}However, {\kf8}the {\kf40}Earth's {\kf24}core {\kf58}generates {\kf26}some
+Dialogue: 0,0:01:59.91,0:02:02.61,Default,,0,0,0,,{\kf42}internal {\kf44}heat. {\kf14}This {\kf46}provides {\kf20}a {\kf34}subtle
+Dialogue: 0,0:02:02.61,0:02:06.03,Default,,0,0,0,,{\kf72}geothermal {\kf66}buffering, {\kf10}a {\kf40}minor, {\kf32}long {\kf36}-term
+Dialogue: 0,0:02:06.03,0:02:08.45,Default,,0,0,0,,{\kf44}residual {\kf58}warmth {\kf34}against {\kf24}the {\kf42}extreme {\kf40}cold.
+Dialogue: 0,0:02:09.28,0:02:11.41,Default,,0,0,0,,{\kf56}This {\kf50}internal {\kf32}heat {\kf32}is {\kf22}not {\kf22}enough
+Dialogue: 0,0:02:11.41,0:02:13.78,Default,,0,0,0,,{\kf18}to {\kf66}counteract {\kf18}the {\kf38}immense {\kf52}energy {\kf44}loss
+Dialogue: 0,0:02:13.78,0:02:16.25,Default,,0,0,0,,{\kf26}from {\kf38}space. {\kf24}It {\kf24}only {\kf32}slows {\kf40}the
+Dialogue: 0,0:02:16.25,0:02:19.00,Default,,0,0,0,,{\kf42}descent {\kf26}into {\kf66}absolute {\kf50}cold {\kf40}over {\kf50}vast
+Dialogue: 0,0:02:19.00,0:02:20.46,Default,,0,0,0,,{\kf70}geological {\kf30}time {\kf46}scales.
+Dialogue: 0,0:02:21.28,0:02:23.58,Default,,0,0,0,,{\kf52}If {\kf14}the {\kf22}sun {\kf56}vanished, {\kf6}the {\kf36}story
+Dialogue: 0,0:02:23.58,0:02:26.88,Default,,0,0,0,,{\kf44}becomes {\kf24}one {\kf10}of {\kf44}rapid, {\kf88}irreversible {\kf86}thermodynamic
+Dialogue: 0,0:02:26.88,0:02:29.63,Default,,0,0,0,,{\kf54}collapse. {\kf12}It {\kf12}is {\kf10}a {\kf48}silent, {\kf30}cold
+Dialogue: 0,0:02:29.63,0:02:31.62,Default,,0,0,0,,{\kf46}ending {\kf64}dictated {\kf22}by {\kf14}the {\kf36}laws {\kf16}of
+Dialogue: 0,0:02:31.62,0:02:31.92,Default,,0,0,0,,{\kf30}physics.
+Dialogue: 0,0:02:32.75,0:02:35.03,Default,,0,0,0,,{\kf56}So, {\kf16}while {\kf14}the {\kf36}darkness {\kf50}arrives {\kf48}quickly,
+Dialogue: 0,0:02:35.57,0:02:36.91,Default,,0,0,0,,{\kf5}the {\kf26}true {\kf36}killer {\kf24}is {\kf14}the {\kf30}loss
+Dialogue: 0,0:02:36.91,0:02:39.15,Default,,0,0,0,,{\kf22}of {\kf42}energy. {\kf14}It {\kf14}is {\kf14}the {\kf48}ultimate
+Dialogue: 0,0:02:39.15,0:02:42.25,Default,,0,0,0,,{\kf56}cosmic {\kf54}silence, {\kf10}a {\kf54}profound {\kf26}and {\kf56}absolute
+Dialogue: 0,0:02:42.25,0:02:42.71,Default,,0,0,0,,{\kf46}end.
+Dialogue: 0,0:02:43.40,0:02:45.92,Default,,0,0,0,,{\kf56}What {\kf22}other {\kf54}massive {\kf48}cosmic {\kf48}events {\kf24}could
+Dialogue: 0,0:02:45.92,0:02:47.74,Default,,0,0,0,,{\kf32}rewrite {\kf28}the {\kf36}rules {\kf22}of {\kf14}our {\kf50}reality?
+Dialogue: 0,0:02:48.40,0:02:51.20,Default,,0,0,0,,{\kf26}Stay {\kf58}curious {\kf36}about {\kf22}the {\kf50}vast, {\kf58}unpredictable
+Dialogue: 0,0:02:51.20,0:02:53.96,Default,,0,0,0,,{\kf72}universe. {\kf12}We {\kf16}will {\kf40}explore {\kf28}them {\kf40}next.

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if all bacteria disappeared? | What If #6",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#bacteria",
+    "#science",
+    "#biology",
+    "#disaster"
+  ],
+  "tags": "what if, bacteria, extinction, microbiology, science, disaster",
+  "cover": "LIFE WITHOUT BACTERIA?",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#ScienceTok",
+    "#Biology",
+    "#Microbes",
+    "#Disaster"
+  ],
+  "thumbnail": {
+    "text": "WHAT IF BACTERIA VANISHED?",
+    "image_prompt": "Vertical 9:16 photorealistic microscopic view of vibrant, diverse bacteria colonies on a petri dish, dramatic dark lighting, high contrast, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 7,
+      "narration": "Imagine a world where every single bacterium on Earth vanished instantly. Picture the silence where microbial life once thrived.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic microscopic view of vibrant, diverse bacteria colonies on a petri dish, dramatic dark lighting, high contrast, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the microbial colonies",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 10,
+      "narration": "This tiny life form is everywhere on our planet. They are not just present; they are essential recyclers, driving fundamental planetary processes.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic wide shot of diverse environmental samples, soil and water, under laboratory lights, deep focus, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across various samples",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 10,
+      "narration": "They break down dead matter and organic waste. This tireless process is what keeps every ecosystem clean and functioning smoothly.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic abstract visualization of decomposition, dark matter breaking down organic material, moody lighting, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the decomposition process",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 12,
+      "narration": "First, global nutrient cycles would collapse completely. Essential elements like carbon and nitrogen would stagnate, unable to move through the system.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 conceptual visualization of a planetary cycle chart, showing stalled nutrient flow, dramatic blue and red hues, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the stalled cycle visualization",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 12,
+      "narration": "Without decomposition, waste would pile up rapidly everywhere across the globe. Pollution would become absolute, suffocating the environment.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 dystopian landscape showing massive piles of un-decomposed organic waste, overcast sky, sickly green tint, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the accumulating waste",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 10,
+      "narration": "The air quality would plummet drastically across all continents. Unprocessed gases and toxins would build up dangerously in the atmosphere.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 atmospheric visualization of dense, toxic smog engulfing a city skyline, low visibility, oppressive lighting, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the smog-choked environment",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 10,
+      "narration": "Our internal gut microbiomes would fail instantly. Human health would suffer catastrophic failure as essential digestive processes cease to function.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 stylized cross-section of a human intestine, showing empty, barren microbial environment, deep internal glow, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in into the gut interior",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 10,
+      "narration": "Digestion itself would become incredibly difficult for multicellular lifeforms. Survival for complex creatures would become an almost impossible struggle.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 close-up of a complex, struggling animal creature, looking weak and malnourished, muted colors, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the struggling creature",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 10,
+      "narration": "Soil fertility would vanish almost immediately. Without microbial action, plant life would struggle immensely to grow and sustain itself.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 barren, cracked earth, no green growth visible, harsh sunlight casting deep shadows, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the desolate ground",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 10,
+      "narration": "Food chains would unravel completely from the bottom up. The fundamental basis of all life on Earth would disappear.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 graphic showing a broken food web diagram, lines snapping apart, dark background, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the broken web",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 10,
+      "narration": "Water purification systems would fail entirely without microbial action. Clean, potable water would quickly become an impossible myth.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 murky, contaminated water flowing through pipes, industrial setting, dark, unsettling lighting, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the contaminated water flow",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 10,
+      "narration": "In short, life as we know it would cease to function. Human civilization would crumble rapidly under the weight of environmental collapse.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 silhouette of a large, empty city against a polluted, stormy horizon, sense of abandonment, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the desolate city",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 13,
+      "duration_seconds": 10,
+      "narration": "The complex machinery of life relies heavily on these unseen workers. Their presence is absolutely fundamental to our continued existence.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 macro shot of various beneficial microorganisms interacting in soil, bright, hopeful lighting, shallow depth of field, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the thriving microbial life",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 14,
+      "duration_seconds": 10,
+      "narration": "So, while unseen by the naked eye, the bacterial kingdom holds the key to our existence. They are the silent, indispensable foundation of life.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "hopeful"
+      },
+      "image_prompt": "Vertical 9:16 abstract representation of interconnected microbial networks, glowing threads of life, deep space background, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the network visualization",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 15,
+      "duration_seconds": 10,
+      "narration": "Would your world survive if these microscopic giants simply vanished without warning? The answer is a terrifying no.",
+      "thumbnail_text": "WHAT IF BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 split screen showing a vibrant, healthy ecosystem on one side and a desolate, grey wasteland on the other, high contrast, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the split screen",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    }
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  }
+}

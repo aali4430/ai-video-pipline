@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-001",
+  "title": "What If Bees Went Extinct? | What If #6",
+  "hashtags": ["#shorts", "#whatif", "#bees", "#nature", "#science", "#facts"],
+  "tags": "Tags for youtube",
+  "cover": "tik tok video cover",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#BeesTok",
+    "#scienceTok",
+    "#facts",
+    "#nature"
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 90
+  },
+  "thumbnail": {
+    "text": "WHAT IF BEES DISAPPEARED?",
+    "image_prompt": "Video Thumbnail Prompt"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 5,
+      "narration": "...",
+      "thumbnail_text": "NO MORE BEES?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Scene image prompt: Vertical 9:16 photorealistic nature documentary close-up of a single honeybee resting on a vibrant wildflower at golden hour, sunlit pollen grains on its legs, soft blurred meadow background, shallow depth of field, cinematic lighting, 8K, no text.",
+      "video_prompt": {
+        "motion": "...",
+        "camera_movement": "...",
+        "transition": "cut"
+      }
+    }
+  ]
+}

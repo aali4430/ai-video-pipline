@@ -1,0 +1,27 @@
+pipeline:
+  id: pipeline-1-qwen4b
+  name: gemma-led-qwen4b-validators
+  description: Gemma generates and revises; one small Qwen model runs all three validators
+
+models:
+  generator:
+    provider: ollama
+    name: gemma4:e4b-it-q4_K_M
+    think: false
+
+  factual_validator:
+    provider: ollama
+    name: qwen3:4b-instruct-2507-q4_K_M
+
+  scientific_validator:
+    provider: ollama
+    name: qwen3:4b-instruct-2507-q4_K_M
+
+  instruction_validator:
+    provider: ollama
+    name: qwen3:4b-instruct-2507-q4_K_M
+
+  revision:
+    provider: ollama
+    name: gemma4:e4b-it-q4_K_M
+    think: false

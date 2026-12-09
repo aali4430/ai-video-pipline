@@ -1,0 +1,74 @@
+{
+  "pipeline": "pipeline-1-small",
+  "pipeline_config": "pipeline-1-small",
+  "status": "blocked",
+  "blockers": [
+    "Unresolved instruction-compliance issue(s)."
+  ],
+  "stages": {
+    "factual_validation": false,
+    "scientific_validation": false,
+    "instruction_validation": true,
+    "revision": true
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "factual_sources_missing": false,
+  "rounds_used": 1,
+  "input_sha256": "994234d740f9e44c2393fc490a89b6c4bd561c1232a58113d87b9be68cb8848a",
+  "models": {
+    "generator": "gemma4:e4b-it-q4_K_M",
+    "instruction_validator": "qwen3:4b-instruct-2507-q4_K_M",
+    "revision": "gemma4:e4b-it-q4_K_M"
+  },
+  "prompt_versions": {
+    "generator": "ea50e45f",
+    "instruction_validator": "f08b2b3c",
+    "revision": "669c1256"
+  },
+  "qa_passed": true,
+  "qa_stats": {
+    "scene_count": 16,
+    "total_words": 345,
+    "estimated_seconds": 138.0
+  },
+  "remaining_issues": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 10,
+      "description": "\"The narration in scene 10 incorrectly states that 'Cyanobacteria, such as Prochlorococcus, are among the most abundant photosynthesizers, producing a significant share of ocean oxygen.'\": Expected: The script should accurately reflect the original input, which states that 'Cyanobacteria such as Prochlorococcus are among the most abundant photosynthesizers on Earth, producing a significant share of ocean oxygen and feeding the base of marine food webs.' Actual: The script omits 'feeding the base of marine food webs' and misrepresents the scope by implying only oxygen production, not ecosystem support. This drifts from the original topic and weakens the scientific coherence of the What If scenario.",
+      "suggested_fix": "Revise the narration in scene 10 to include: 'Cyanobacteria such as Prochlorococcus are among the most abundant photosynthesizers on Earth, producing a significant share of ocean oxygen and feeding the base of marine food webs.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "minor",
+      "scene_id": 0,
+      "description": "\"The total word count exceeds the target by 5 words.\": Expected: The narration should be close to the target word count of 340. Actual: The script contains 345 words, which is 5 words over target. While within a small margin, the original input specifies a target of 340, and the deviation is not justified without user approval.",
+      "suggested_fix": "Trim the narration slightly to reduce the word count to 340, ensuring no content is lost or altered in meaning."
+    }
+  ],
+  "history": [
+    {
+      "round": 0,
+      "counts": {
+        "critical": 16,
+        "major": 3,
+        "minor": 0
+      },
+      "qa_passed": false
+    },
+    {
+      "round": 1,
+      "counts": {
+        "critical": 0,
+        "major": 1,
+        "minor": 1
+      },
+      "qa_passed": true
+    }
+  ],
+  "finished_at": "2026-12-08T13:11:47"
+}

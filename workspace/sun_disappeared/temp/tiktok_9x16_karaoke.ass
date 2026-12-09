@@ -1,0 +1,145 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.38,Default,,0,0,0,,{\kf76}IMAGINE {\kf30}THE {\kf32}SUN
+Dialogue: 0,0:00:01.38,0:00:02.34,Default,,0,0,0,,{\kf38}SIMPLY {\kf44}CEASING {\kf14}TO
+Dialogue: 0,0:00:02.34,0:00:03.10,Default,,0,0,0,,{\kf42}EXIST {\kf24}IN {\kf10}AN
+Dialogue: 0,0:00:03.10,0:00:04.84,Default,,0,0,0,,{\kf40}INSTANT. {\kf36}EVERYTHING {\kf34}WE
+Dialogue: 0,0:00:04.84,0:00:06.34,Default,,0,0,0,,{\kf28}KNOW, {\kf32}EVERYTHING {\kf40}THAT
+Dialogue: 0,0:00:06.34,0:00:07.56,Default,,0,0,0,,{\kf64}SUSTAINS {\kf32}LIFE {\kf26}ON
+Dialogue: 0,0:00:07.56,0:00:08.56,Default,,0,0,0,,{\kf38}EARTH, {\kf12}WOULD {\kf34}END
+Dialogue: 0,0:00:08.56,0:00:10.50,Default,,0,0,0,,{\kf56}IMMEDIATELY. {\kf12}THE {\kf44}COSMIC
+Dialogue: 0,0:00:10.50,0:00:11.66,Default,,0,0,0,,{\kf48}SILENCE {\kf32}WOULD {\kf36}BEGIN.
+Dialogue: 0,0:00:12.43,0:00:13.70,Default,,0,0,0,,{\kf50}THE {\kf32}INITIAL {\kf46}CHANGE
+Dialogue: 0,0:00:13.70,0:00:14.41,Default,,0,0,0,,{\kf36}IS {\kf20}NOT {\kf14}A
+Dialogue: 0,0:00:14.41,0:00:16.05,Default,,0,0,0,,{\kf64}SHOCKWAVE. {\kf12}THE {\kf30}LAST
+Dialogue: 0,0:00:16.05,0:00:16.71,Default,,0,0,0,,{\kf30}LIGHT {\kf22}FROM {\kf14}THE
+Dialogue: 0,0:00:16.71,0:00:17.51,Default,,0,0,0,,{\kf34}SUN {\kf22}WOULD {\kf24}TAKE
+Dialogue: 0,0:00:17.51,0:00:18.33,Default,,0,0,0,,{\kf22}ABOUT {\kf30}8 {\kf30}MINUTES
+Dialogue: 0,0:00:18.33,0:00:19.33,Default,,0,0,0,,{\kf28}AND {\kf34}20 {\kf38}SECONDS
+Dialogue: 0,0:00:19.33,0:00:20.12,Default,,0,0,0,,{\kf24}TO {\kf20}REACH {\kf36}EARTH.
+Dialogue: 0,0:00:20.70,0:00:21.73,Default,,0,0,0,,{\kf34}AFTER {\kf22}THAT {\kf46}TIME,
+Dialogue: 0,0:00:22.19,0:00:22.79,Default,,0,0,0,,{\kf6}THE {\kf30}SKY {\kf24}WOULD
+Dialogue: 0,0:00:22.79,0:00:23.98,Default,,0,0,0,,{\kf20}GO {\kf48}COMPLETELY {\kf52}DARK.
+Dialogue: 0,0:00:24.59,0:00:24.96,Default,,0,0,0,,{\kf12}THERE {\kf10}WOULD {\kf16}BE
+Dialogue: 0,0:00:24.96,0:00:26.27,Default,,0,0,0,,{\kf22}NO {\kf42}PHYSICAL {\kf66}DISTURBANCE
+Dialogue: 0,0:00:26.27,0:00:26.84,Default,,0,0,0,,{\kf26}IN {\kf32}SPACE.
+Dialogue: 0,0:00:27.70,0:00:29.14,Default,,0,0,0,,{\kf80}HOWEVER, {\kf6}THE {\kf34}INITIAL
+Dialogue: 0,0:00:29.14,0:00:30.14,Default,,0,0,0,,{\kf36}HEAT {\kf28}TAKES {\kf36}LONGER
+Dialogue: 0,0:00:30.14,0:00:31.74,Default,,0,0,0,,{\kf20}TO {\kf32}LEAVE. {\kf42}THERMAL
+Dialogue: 0,0:00:31.74,0:00:32.74,Default,,0,0,0,,{\kf30}INERTIA {\kf50}KEEPS {\kf20}THE
+Dialogue: 0,0:00:32.74,0:00:33.84,Default,,0,0,0,,{\kf24}EARTH {\kf40}WARM {\kf46}BRIEFLY.
+Dialogue: 0,0:00:34.58,0:00:35.40,Default,,0,0,0,,{\kf8}THE {\kf32}PLANET {\kf42}STORES
+Dialogue: 0,0:00:35.40,0:00:36.54,Default,,0,0,0,,{\kf50}VAST {\kf42}AMOUNTS {\kf22}OF
+Dialogue: 0,0:00:36.54,0:00:37.50,Default,,0,0,0,,{\kf42}ENERGY {\kf30}WITHIN {\kf24}ITS
+Dialogue: 0,0:00:37.50,0:00:38.60,Default,,0,0,0,,{\kf46}OCEANS {\kf26}AND {\kf38}CRUST,
+Dialogue: 0,0:00:39.10,0:00:40.32,Default,,0,0,0,,{\kf50}BUFFERING {\kf20}THE {\kf52}IMMEDIATE
+Dialogue: 0,0:00:40.32,0:00:41.30,Default,,0,0,0,,{\kf54}TEMPERATURE {\kf44}DROP.
+Dialogue: 0,0:00:42.00,0:00:43.06,Default,,0,0,0,,{\kf62}WITHIN {\kf20}A {\kf24}WEEK,
+Dialogue: 0,0:00:43.48,0:00:44.60,Default,,0,0,0,,{\kf24}GLOBAL {\kf56}TEMPERATURES {\kf32}WOULD
+Dialogue: 0,0:00:44.60,0:00:45.40,Default,,0,0,0,,{\kf30}BEGIN {\kf20}A {\kf30}SHARP
+Dialogue: 0,0:00:45.40,0:00:47.40,Default,,0,0,0,,{\kf48}DECLINE. {\kf22}WITHOUT {\kf46}SOLAR
+Dialogue: 0,0:00:47.40,0:00:49.62,Default,,0,0,0,,{\kf78}RADIATION, {\kf34}SURFACE {\kf58}TEMPERATURES
+Dialogue: 0,0:00:49.62,0:00:50.86,Default,,0,0,0,,{\kf32}WOULD {\kf36}DROP, {\kf6}AND
+Dialogue: 0,0:00:50.86,0:00:51.80,Default,,0,0,0,,{\kf32}ICE {\kf38}CAPS {\kf24}WOULD
+Dialogue: 0,0:00:51.80,0:00:52.82,Default,,0,0,0,,{\kf32}BEGIN {\kf18}TO {\kf52}EXPAND
+Dialogue: 0,0:00:52.82,0:00:53.60,Default,,0,0,0,,{\kf30}AS {\kf14}THE {\kf34}PLANET
+Dialogue: 0,0:00:53.60,0:00:55.04,Default,,0,0,0,,{\kf44}COOLS, {\kf16}NOT {\kf36}MELT.
+Dialogue: 0,0:00:55.75,0:00:57.91,Default,,0,0,0,,{\kf60}WITHIN {\kf52}DAYS, {\kf64}PHOTOSYNTHESIS
+Dialogue: 0,0:00:57.91,0:00:59.05,Default,,0,0,0,,{\kf30}WOULD {\kf24}CEASE {\kf60}ENTIRELY.
+Dialogue: 0,0:00:59.89,0:01:00.55,Default,,0,0,0,,{\kf16}THIS {\kf34}LOSS {\kf16}OF
+Dialogue: 0,0:01:00.55,0:01:01.41,Default,,0,0,0,,{\kf36}ENERGY {\kf26}WOULD {\kf24}LEAD
+Dialogue: 0,0:01:01.41,0:01:02.11,Default,,0,0,0,,{\kf22}TO {\kf16}A {\kf32}RAPID
+Dialogue: 0,0:01:02.11,0:01:03.17,Default,,0,0,0,,{\kf42}COLLAPSE {\kf34}OF {\kf30}FOOD
+Dialogue: 0,0:01:03.17,0:01:04.23,Default,,0,0,0,,{\kf44}CHAINS {\kf52}AND {\kf10}THE
+Dialogue: 0,0:01:04.23,0:01:05.35,Default,,0,0,0,,{\kf52}EXTINCTION {\kf32}OF {\kf28}MOST
+Dialogue: 0,0:01:05.35,0:01:06.55,Default,,0,0,0,,{\kf44}SURFACE {\kf34}-BASED {\kf42}LIFE.
+Dialogue: 0,0:01:07.29,0:01:07.99,Default,,0,0,0,,{\kf10}THE {\kf40}PLANET {\kf20}WOULD
+Dialogue: 0,0:01:07.99,0:01:09.01,Default,,0,0,0,,{\kf32}BECOME {\kf18}A {\kf52}FROZEN,
+Dialogue: 0,0:01:09.43,0:01:10.69,Default,,0,0,0,,{\kf56}LIFELESS {\kf38}WORLD {\kf32}WITHIN
+Dialogue: 0,0:01:10.69,0:01:11.05,Default,,0,0,0,,{\kf36}WEEKS.
+Dialogue: 0,0:01:11.83,0:01:12.98,Default,,0,0,0,,{\kf50}THE {\kf36}OCEANS {\kf30}WOULD
+Dialogue: 0,0:01:12.98,0:01:14.75,Default,,0,0,0,,{\kf32}COOL {\kf52}RAPIDLY. {\kf8}IN
+Dialogue: 0,0:01:14.75,0:01:16.12,Default,,0,0,0,,{\kf28}HIGH {\kf48}-LATITUDE {\kf62}REGIONS,
+Dialogue: 0,0:01:16.56,0:01:17.78,Default,,0,0,0,,{\kf36}SURFACE {\kf54}WATERS {\kf32}WOULD
+Dialogue: 0,0:01:17.78,0:01:18.69,Default,,0,0,0,,{\kf34}BEGIN {\kf16}TO {\kf40}DEVELOP
+Dialogue: 0,0:01:18.69,0:01:20.37,Default,,0,0,0,,{\kf40}THICK, {\kf48}PERSISTENT {\kf50}LAYERS
+Dialogue: 0,0:01:20.37,0:01:21.81,Default,,0,0,0,,{\kf26}OF {\kf40}ICE, {\kf42}SEALING
+Dialogue: 0,0:01:21.81,0:01:22.73,Default,,0,0,0,,{\kf26}THE {\kf32}WATER {\kf34}BELOW
+Dialogue: 0,0:01:22.73,0:01:23.75,Default,,0,0,0,,{\kf36}FROM {\kf12}THE {\kf54}ATMOSPHERE.
+Dialogue: 0,0:01:24.55,0:01:25.85,Default,,0,0,0,,{\kf50}THE {\kf44}ENTIRE {\kf36}GLOBAL
+Dialogue: 0,0:01:25.85,0:01:27.23,Default,,0,0,0,,{\kf40}FOOD {\kf38}CHAIN {\kf60}COLLAPSES
+Dialogue: 0,0:01:27.23,0:01:29.31,Default,,0,0,0,,{\kf56}SWIFTLY. {\kf32}WITHOUT {\kf56}SUNLIGHT
+Dialogue: 0,0:01:29.31,0:01:30.71,Default,,0,0,0,,{\kf24}TO {\kf34}DRIVE {\kf82}PHOTOSYNTHESIS,
+Dialogue: 0,0:01:31.31,0:01:32.33,Default,,0,0,0,,{\kf10}THE {\kf42}PRIMARY {\kf50}ENERGY
+Dialogue: 0,0:01:32.33,0:01:33.37,Default,,0,0,0,,{\kf52}SOURCE {\kf26}FOR {\kf26}NEARLY
+Dialogue: 0,0:01:33.37,0:01:34.41,Default,,0,0,0,,{\kf46}ALL {\kf40}LIFE {\kf18}ON
+Dialogue: 0,0:01:34.41,0:01:36.05,Default,,0,0,0,,{\kf34}EARTH {\kf72}VANISHES {\kf58}INSTANTLY.
+Dialogue: 0,0:01:36.83,0:01:37.78,Default,,0,0,0,,{\kf60}WITHIN {\kf14}A {\kf22}COUPLE
+Dialogue: 0,0:01:37.78,0:01:38.51,Default,,0,0,0,,{\kf14}OF {\kf28}YEARS, {\kf6}THE
+Dialogue: 0,0:01:38.51,0:01:39.25,Default,,0,0,0,,{\kf26}EARTH {\kf18}WOULD {\kf30}BECOME
+Dialogue: 0,0:01:39.25,0:01:40.45,Default,,0,0,0,,{\kf18}A {\kf50}FROZEN, {\kf24}DARK
+Dialogue: 0,0:01:40.45,0:01:42.39,Default,,0,0,0,,{\kf36}ROCK. {\kf26}MOST {\kf60}ECOSYSTEMS
+Dialogue: 0,0:01:42.39,0:01:43.39,Default,,0,0,0,,{\kf56}WOULD {\kf22}CEASE {\kf22}TO
+Dialogue: 0,0:01:43.39,0:01:45.06,Default,,0,0,0,,{\kf52}EXIST, {\kf36}LEAVING {\kf40}BEHIND
+Dialogue: 0,0:01:45.06,0:01:46.39,Default,,0,0,0,,{\kf24}A {\kf52}DESOLATE, {\kf44}SILENT
+Dialogue: 0,0:01:46.39,0:01:46.81,Default,,0,0,0,,{\kf42}WORLD.
+Dialogue: 0,0:01:47.53,0:01:48.47,Default,,0,0,0,,{\kf48}THE {\kf28}EARTH {\kf18}WOULD
+Dialogue: 0,0:01:48.47,0:01:49.59,Default,,0,0,0,,{\kf40}EVENTUALLY {\kf42}DRIFT {\kf30}INTO
+Dialogue: 0,0:01:49.59,0:01:50.43,Default,,0,0,0,,{\kf16}THE {\kf30}DEEP {\kf38}FREEZE
+Dialogue: 0,0:01:50.43,0:01:51.65,Default,,0,0,0,,{\kf26}OF {\kf62}INTERSTELLAR {\kf34}SPACE.
+Dialogue: 0,0:01:52.31,0:01:52.93,Default,,0,0,0,,{\kf22}IT {\kf10}WOULD {\kf30}BECOME
+Dialogue: 0,0:01:52.93,0:01:54.21,Default,,0,0,0,,{\kf16}A {\kf36}DARK, {\kf46}QUIET
+Dialogue: 0,0:01:54.21,0:01:56.06,Default,,0,0,0,,{\kf40}TOMB, {\kf38}SLOWLY {\kf56}SUCCUMBING
+Dialogue: 0,0:01:56.06,0:01:56.69,Default,,0,0,0,,{\kf18}TO {\kf12}THE {\kf32}VOID.
+Dialogue: 0,0:01:57.43,0:01:58.83,Default,,0,0,0,,{\kf76}HOWEVER, {\kf8}THE {\kf40}EARTH'S
+Dialogue: 0,0:01:58.83,0:01:59.91,Default,,0,0,0,,{\kf24}CORE {\kf58}GENERATES {\kf26}SOME
+Dialogue: 0,0:01:59.91,0:02:01.61,Default,,0,0,0,,{\kf42}INTERNAL {\kf44}HEAT. {\kf14}THIS
+Dialogue: 0,0:02:01.61,0:02:02.61,Default,,0,0,0,,{\kf46}PROVIDES {\kf20}A {\kf34}SUBTLE
+Dialogue: 0,0:02:02.61,0:02:04.57,Default,,0,0,0,,{\kf72}GEOTHERMAL {\kf66}BUFFERING, {\kf10}A
+Dialogue: 0,0:02:04.57,0:02:06.03,Default,,0,0,0,,{\kf40}MINOR, {\kf32}LONG {\kf36}-TERM
+Dialogue: 0,0:02:06.03,0:02:07.39,Default,,0,0,0,,{\kf44}RESIDUAL {\kf58}WARMTH {\kf34}AGAINST
+Dialogue: 0,0:02:07.39,0:02:08.45,Default,,0,0,0,,{\kf24}THE {\kf42}EXTREME {\kf40}COLD.
+Dialogue: 0,0:02:09.28,0:02:10.66,Default,,0,0,0,,{\kf56}THIS {\kf50}INTERNAL {\kf32}HEAT
+Dialogue: 0,0:02:10.66,0:02:11.41,Default,,0,0,0,,{\kf32}IS {\kf22}NOT {\kf22}ENOUGH
+Dialogue: 0,0:02:11.41,0:02:12.44,Default,,0,0,0,,{\kf18}TO {\kf66}COUNTERACT {\kf18}THE
+Dialogue: 0,0:02:12.44,0:02:13.78,Default,,0,0,0,,{\kf38}IMMENSE {\kf52}ENERGY {\kf44}LOSS
+Dialogue: 0,0:02:13.78,0:02:15.30,Default,,0,0,0,,{\kf26}FROM {\kf38}SPACE. {\kf24}IT
+Dialogue: 0,0:02:15.30,0:02:16.25,Default,,0,0,0,,{\kf24}ONLY {\kf32}SLOWS {\kf40}THE
+Dialogue: 0,0:02:16.25,0:02:17.59,Default,,0,0,0,,{\kf42}DESCENT {\kf26}INTO {\kf66}ABSOLUTE
+Dialogue: 0,0:02:17.59,0:02:19.00,Default,,0,0,0,,{\kf50}COLD {\kf40}OVER {\kf50}VAST
+Dialogue: 0,0:02:19.00,0:02:20.46,Default,,0,0,0,,{\kf70}GEOLOGICAL {\kf30}TIME {\kf46}SCALES.
+Dialogue: 0,0:02:21.28,0:02:22.16,Default,,0,0,0,,{\kf52}IF {\kf14}THE {\kf22}SUN
+Dialogue: 0,0:02:22.16,0:02:23.58,Default,,0,0,0,,{\kf56}VANISHED, {\kf6}THE {\kf36}STORY
+Dialogue: 0,0:02:23.58,0:02:24.36,Default,,0,0,0,,{\kf44}BECOMES {\kf24}ONE {\kf10}OF
+Dialogue: 0,0:02:24.36,0:02:26.88,Default,,0,0,0,,{\kf44}RAPID, {\kf88}IRREVERSIBLE {\kf86}THERMODYNAMIC
+Dialogue: 0,0:02:26.88,0:02:28.41,Default,,0,0,0,,{\kf54}COLLAPSE. {\kf12}IT {\kf12}IS
+Dialogue: 0,0:02:28.41,0:02:29.63,Default,,0,0,0,,{\kf10}A {\kf48}SILENT, {\kf30}COLD
+Dialogue: 0,0:02:29.63,0:02:30.96,Default,,0,0,0,,{\kf46}ENDING {\kf64}DICTATED {\kf22}BY
+Dialogue: 0,0:02:30.96,0:02:31.62,Default,,0,0,0,,{\kf14}THE {\kf36}LAWS {\kf16}OF
+Dialogue: 0,0:02:31.62,0:02:31.92,Default,,0,0,0,,{\kf30}PHYSICS.
+Dialogue: 0,0:02:32.75,0:02:33.69,Default,,0,0,0,,{\kf56}SO, {\kf16}WHILE {\kf14}THE
+Dialogue: 0,0:02:33.69,0:02:35.03,Default,,0,0,0,,{\kf36}DARKNESS {\kf50}ARRIVES {\kf48}QUICKLY,
+Dialogue: 0,0:02:35.57,0:02:36.23,Default,,0,0,0,,{\kf5}THE {\kf26}TRUE {\kf36}KILLER
+Dialogue: 0,0:02:36.23,0:02:36.91,Default,,0,0,0,,{\kf24}IS {\kf14}THE {\kf30}LOSS
+Dialogue: 0,0:02:36.91,0:02:38.39,Default,,0,0,0,,{\kf22}OF {\kf42}ENERGY. {\kf14}IT
+Dialogue: 0,0:02:38.39,0:02:39.15,Default,,0,0,0,,{\kf14}IS {\kf14}THE {\kf48}ULTIMATE
+Dialogue: 0,0:02:39.15,0:02:40.89,Default,,0,0,0,,{\kf56}COSMIC {\kf54}SILENCE, {\kf10}A
+Dialogue: 0,0:02:40.89,0:02:42.25,Default,,0,0,0,,{\kf54}PROFOUND {\kf26}AND {\kf56}ABSOLUTE
+Dialogue: 0,0:02:42.25,0:02:42.71,Default,,0,0,0,,{\kf46}END.
+Dialogue: 0,0:02:43.40,0:02:44.72,Default,,0,0,0,,{\kf56}WHAT {\kf22}OTHER {\kf54}MASSIVE
+Dialogue: 0,0:02:44.72,0:02:45.92,Default,,0,0,0,,{\kf48}COSMIC {\kf48}EVENTS {\kf24}COULD
+Dialogue: 0,0:02:45.92,0:02:46.88,Default,,0,0,0,,{\kf32}REWRITE {\kf28}THE {\kf36}RULES
+Dialogue: 0,0:02:46.88,0:02:47.74,Default,,0,0,0,,{\kf22}OF {\kf14}OUR {\kf50}REALITY?
+Dialogue: 0,0:02:48.40,0:02:49.60,Default,,0,0,0,,{\kf26}STAY {\kf58}CURIOUS {\kf36}ABOUT
+Dialogue: 0,0:02:49.60,0:02:51.20,Default,,0,0,0,,{\kf22}THE {\kf50}VAST, {\kf58}UNPREDICTABLE
+Dialogue: 0,0:02:51.20,0:02:52.88,Default,,0,0,0,,{\kf72}UNIVERSE. {\kf12}WE {\kf16}WILL
+Dialogue: 0,0:02:52.88,0:02:53.96,Default,,0,0,0,,{\kf40}EXPLORE {\kf28}THEM {\kf40}NEXT.

@@ -1,0 +1,26 @@
+pipeline:
+  id: pipeline-gemma3-4b
+  name: pipeline-gemma3-4b
+
+models:
+  generator:
+    provider: ollama
+    name: gemma3:4b-it-qat
+    think: false
+
+  factual_validator:
+    provider: ollama
+    name: ministral-3:3b
+
+  scientific_validator:
+    provider: ollama
+    name: qwen3:4b-instruct-2507-q4_K_M
+
+  instruction_validator:
+    provider: ollama
+    name: qwen3:4b-instruct-2507-q4_K_M
+
+  revision:
+    provider: ollama
+    name: gemma4:e4b-it-q4_K_M
+    think: false

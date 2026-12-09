@@ -1,0 +1,54 @@
+{
+  "title": "What if you never slept again?",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "What if you never slept again?",
+      "thumbnail_text": "Forever Sleepless",
+      "image_prompt": "Cinematic medium close-up of a tired person sitting on the edge of a bed in a dark bedroom, illuminated only by the harsh blue glow of a digital alarm clock reading 3:00 AM, deep dark circles under wide-open bloodshot eyes, moody shadows, photorealistic, 8k",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "narration": "After one day, your focus drops.",
+      "thumbnail_text": "Forever Sleepless",
+      "image_prompt": "First-person POV looking at a blurry computer screen covered in unreadable text, a half-empty mug of black coffee on a messy desk, shallow depth of field, motion blur around the edges of the frame, cold morning light, photorealistic, 8k",
+      "motion": "pan_right"
+    },
+    {
+      "scene_id": 3,
+      "narration": "After two, you get microsleeps, tiny blackouts you cannot control.",
+      "thumbnail_text": "Forever Sleepless",
+      "image_prompt": "Dramatic side profile of a person sitting in a dimly lit room, head tilting forward slightly as eyelids heavily droop, surrounded by swirling dark smoke and subtle glitching light streaks representing a sudden blackout, high contrast, photorealistic, 8k",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 4,
+      "narration": "By day three, hallucinations can begin.",
+      "thumbnail_text": "Forever Sleepless",
+      "image_prompt": "Surreal psychological thriller scene, a terrified person standing in a dimly lit hallway looking at ominous shadowy figures emerging from the walls, warped perspective, eerie fog on the floor, cinematic film grain, dark atmospheric lighting, 8k",
+      "motion": "zoom_out"
+    },
+    {
+      "scene_id": 5,
+      "narration": "In nineteen sixty-four, student Randy Gardner stayed awake for eleven days. He struggled to think and speak clearly.",
+      "thumbnail_text": "Forever Sleepless",
+      "image_prompt": "1960s vintage documentary photography style, a tired young man sitting at a wooden table surrounded by retro scientific monitoring equipment and clipboards, wearing a 1960s button-down shirt, visibly exhausted and unfocused, warm tungsten indoor lighting, authentic Kodak film grain, 8k",
+      "motion": "pan_left"
+    },
+    {
+      "scene_id": 6,
+      "narration": "Animal studies show total sleep loss can be fatal within weeks.",
+      "thumbnail_text": "Forever Sleepless",
+      "image_prompt": "Close-up of a glowing medical monitor displaying erratic brainwave lines flatlining into red warning signals, dark sterile laboratory background out of focus, intense dramatic lighting, photorealistic, 8k",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 7,
+      "narration": "A rare disease called fatal familial insomnia proves your brain cannot skip sleep. Not for long.",
+      "thumbnail_text": "Forever Sleepless",
+      "image_prompt": "3D medical illustration of a glowing translucent human brain inside a dark silhouette of a head, neural pathways slowly dimming and turning from bright electric blue to dark ash, dramatic rim lighting, macro shot, cinematic dark background, 8k",
+      "motion": "zoom_in"
+    }
+  ]
+}

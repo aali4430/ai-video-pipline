@@ -1,0 +1,46 @@
+{
+  "round": 1,
+  "needs_revision": true,
+  "counts": {
+    "critical": 0,
+    "major": 2,
+    "minor": 0
+  },
+  "qa_passed": true,
+  "blocking": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"target_duration_seconds\": Expected: total scene duration seconds should match target_duration_seconds (136). Actual: sum of all scene durations is 130.4 seconds, which does not match the required 136 seconds.",
+      "suggested_fix": "Adjust scene durations to sum to exactly 136 seconds, ensuring the total matches the target_duration_seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"target_word_count\": Expected: total narration word count should be close to target_word_count (340). Actual: total word count is 326, which is 14 words short of the target.",
+      "suggested_fix": "Expand the narration to reach a total of 340 words, ensuring sentences remain short and natural for TTS."
+    }
+  ],
+  "issues": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"target_duration_seconds\": Expected: total scene duration seconds should match target_duration_seconds (136). Actual: sum of all scene durations is 130.4 seconds, which does not match the required 136 seconds.",
+      "suggested_fix": "Adjust scene durations to sum to exactly 136 seconds, ensuring the total matches the target_duration_seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"target_word_count\": Expected: total narration word count should be close to target_word_count (340). Actual: total word count is 326, which is 14 words short of the target.",
+      "suggested_fix": "Expand the narration to reach a total of 340 words, ensuring sentences remain short and natural for TTS."
+    }
+  ]
+}

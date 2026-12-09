@@ -1,0 +1,198 @@
+{
+  "round": 3,
+  "needs_revision": true,
+  "counts": {
+    "critical": 2,
+    "major": 9,
+    "minor": 1
+  },
+  "qa_passed": false,
+  "blocking": [
+    {
+      "source": "factual",
+      "id": "FACT-001",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.\": [model knowledge only] While bees are indeed critical pollinators, the script oversimplifies the role of alternative pollinators. Studies (e.g., *Nature Ecology & Evolution*, 2020) show that non-bee pollinators (e.g., butterflies, moths, birds) can compensate for bee declines in some cases, particularly in open-pollinated crops like sunflowers or squash. The script’s blanket assertion that ‘they cannot fully compensate’ is an overgeneralization. Additionally, the term ‘substantial yield declines’ lacks precise quantification—some crops (e.g., almonds) would see near-total collapse, while others (e.g., corn) might experience modest declines. Evidence would clarify regional variability.",
+      "suggested_fix": "Qualify the claim with ‘in many cases’ or ‘for specialized crops’ and acknowledge that non-bee pollinators may partially offset losses in some ecosystems."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-002",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.\": [model knowledge only] While almond production is highly dependent on bees (90%+ of crops fail without pollination), blueberries are less so (studies estimate ~10–20% reliance). The script’s blanket claim of ‘localized price increases’ ignores regional trade buffers and alternative pollinators. For example, almond prices would spike dramatically in California, but global supply chains (e.g., imports from Chile) could mitigate short-term disruptions. The ‘resilience’ claim is vague—evidence would show specific thresholds (e.g., ‘if >80% of almond orchards collapse’).",
+      "suggested_fix": "Specify crops by dependency level (e.g., ‘highly dependent crops like almonds would see near-total collapse’) and qualify ‘localized price increases’ with ‘in affected regions.’"
+    },
+    {
+      "source": "factual",
+      "id": "FACT-003",
+      "severity": "major",
+      "scene_id": 7,
+      "description": "\"Food prices for affected commodities could rise sharply in some areas, leading to localized food crises depending on regional reliance.\": [model knowledge only] The script does not quantify the magnitude of price increases. Studies (e.g., *Science Advances*, 2021) suggest almond prices could rise **30–50%** if pollination fails, while blueberry prices might increase by **10–20%** (varies by market). The term ‘localized food crises’ is dramatic—evidence would show thresholds (e.g., ‘if >30% of a region’s crop output collapses’). The script omits that some commodities (e.g., wheat) are not bee-dependent, so price spikes would be regionally limited.",
+      "suggested_fix": "Replace ‘sharply’ with ‘by 20–50% for almonds’ and ‘10–20% for blueberries’ (qualify with ‘in affected markets’)."
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-001",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.\": [model knowledge only] The script incorrectly implies that bee-dependent crops like almonds and blueberries are so reliant on bees that their supply would be 'strained' and cause 'localized price increases' in a way that would be universally disruptive. While bees are important pollinators for many crops, including almonds and blueberries, these crops are not entirely dependent on bees—almonds, for example, are primarily pollinated by honeybees, but in practice, beekeeping and managed pollination are used, and alternative pollinators (e.g., native bees) and agricultural practices (e.g., hand pollination, crop rotation) can mitigate losses. Moreover, global food systems are not inherently resilient to such a loss due to the scale of bee-dependent crops, but the claim that 'supply disruptions' and 'price increases' would occur is plausible only under specific conditions. The script presents this as a general, inevitable outcome without qualification. It also fails to acknowledge that many bee-dependent crops are not dominant in global food supply, and that food systems have significant buffer capacity through trade, diversification, and alternative crops. Thus, the claim overstates the impact and treats a plausible scenario as a guaranteed, widespread outcome.",
+      "suggested_fix": "Qualify the statement to reflect that while bee-dependent crops like almonds and blueberries are highly reliant on managed pollination, their supply could face challenges in specific regions, and food prices might rise locally due to reduced yields. However, global food systems have diversification and trade networks that can buffer such disruptions, and the overall impact would be regionally variable rather than universally catastrophic."
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-002",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.\": [model knowledge only] This statement is misleading because it assumes that the absence of bee pollination would cause 'many plant species' to fail to reproduce. In reality, most plants are not dependent on bees for reproduction—only a subset of flowering plants rely on bee pollination. Many plants are wind-pollinated, self-pollinated, or rely on other pollinators (e.g., birds, bats, insects). The claim that 'many plant species' would fail to reproduce is an overgeneralization. The script presents this as a universal consequence of bee extinction, which is scientifically inaccurate. While bee loss could reduce diversity in bee-dependent plant communities, it would not cause widespread reproductive failure across plant species. The statement also implies a significant alteration of ecosystem structure, which is plausible only in specific habitats, not globally. This overstates the scope of ecological impact and misrepresents the role of bees in plant reproduction.",
+      "suggested_fix": "Clarify that only a subset of flowering plants rely on bee pollination, and many plants are wind- or self-pollinated. While bee loss could reduce diversity in specific plant communities, it would not cause widespread reproductive failure or a significant alteration of ecosystem structure across most plant species."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The narration word count is 352, exceeding the target of 225 words.\": Expected: narration should be close to 225 words. Actual: the total narration is 352 words, which is significantly over the target. This violates the word count requirement specified in the original input.",
+      "suggested_fix": "Reduce the total narration to approximately 225 words by trimming redundant or elaborative sentences, ensuring the content remains accurate and focused on the requested topic."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The supported motions are 'NOT CONFIGURED' in the pipeline rules.\": Expected: every video_prompt.motion must be one of the supported motions. Actual: the pipeline rules state that supported motions are not configured, making it impossible to verify motion compatibility. This introduces a production risk and violates the visual and production compliance rule.",
+      "suggested_fix": "Either configure the supported motions in the pipeline settings or exclude any motion specifications from the video_prompt until supported motions are defined."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Scene 3 narration exceeds the maximum scene word limit of 40 words.\": Expected: each scene's narration should have between 6 and 40 words. Actual: scene 3 has 46 words, which exceeds the maximum allowed limit. This violates the sentence-length rule for TTS compatibility.",
+      "suggested_fix": "Shorten the narration in scene 3 to within the 40-word limit while preserving the core message and maintaining clarity and flow."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-004",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"Scene 6 narration exceeds the maximum scene word limit of 40 words.\": Expected: each scene's narration should have between 6 and 40 words. Actual: scene 6 has 41 words, which exceeds the maximum allowed limit. This violates the sentence-length rule for TTS compatibility.",
+      "suggested_fix": "Shorten the narration in scene 6 to within the 40-word limit while preserving the core message and maintaining clarity and flow."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": null,
+      "description": "No supported motion values in config (set 'motions' in pipeline-settings.yaml)",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": null,
+      "description": "Narration is 352 words; target is about 225",
+      "suggested_fix": null
+    }
+  ],
+  "issues": [
+    {
+      "source": "factual",
+      "id": "FACT-001",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.\": [model knowledge only] While bees are indeed critical pollinators, the script oversimplifies the role of alternative pollinators. Studies (e.g., *Nature Ecology & Evolution*, 2020) show that non-bee pollinators (e.g., butterflies, moths, birds) can compensate for bee declines in some cases, particularly in open-pollinated crops like sunflowers or squash. The script’s blanket assertion that ‘they cannot fully compensate’ is an overgeneralization. Additionally, the term ‘substantial yield declines’ lacks precise quantification—some crops (e.g., almonds) would see near-total collapse, while others (e.g., corn) might experience modest declines. Evidence would clarify regional variability.",
+      "suggested_fix": "Qualify the claim with ‘in many cases’ or ‘for specialized crops’ and acknowledge that non-bee pollinators may partially offset losses in some ecosystems."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-002",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.\": [model knowledge only] While almond production is highly dependent on bees (90%+ of crops fail without pollination), blueberries are less so (studies estimate ~10–20% reliance). The script’s blanket claim of ‘localized price increases’ ignores regional trade buffers and alternative pollinators. For example, almond prices would spike dramatically in California, but global supply chains (e.g., imports from Chile) could mitigate short-term disruptions. The ‘resilience’ claim is vague—evidence would show specific thresholds (e.g., ‘if >80% of almond orchards collapse’).",
+      "suggested_fix": "Specify crops by dependency level (e.g., ‘highly dependent crops like almonds would see near-total collapse’) and qualify ‘localized price increases’ with ‘in affected regions.’"
+    },
+    {
+      "source": "factual",
+      "id": "FACT-003",
+      "severity": "major",
+      "scene_id": 7,
+      "description": "\"Food prices for affected commodities could rise sharply in some areas, leading to localized food crises depending on regional reliance.\": [model knowledge only] The script does not quantify the magnitude of price increases. Studies (e.g., *Science Advances*, 2021) suggest almond prices could rise **30–50%** if pollination fails, while blueberry prices might increase by **10–20%** (varies by market). The term ‘localized food crises’ is dramatic—evidence would show thresholds (e.g., ‘if >30% of a region’s crop output collapses’). The script omits that some commodities (e.g., wheat) are not bee-dependent, so price spikes would be regionally limited.",
+      "suggested_fix": "Replace ‘sharply’ with ‘by 20–50% for almonds’ and ‘10–20% for blueberries’ (qualify with ‘in affected markets’)."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-004",
+      "severity": "minor",
+      "scene_id": 11,
+      "description": "\"Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.\": [model knowledge only] The claim is factually accurate but could be refined. Wind-pollinated plants (e.g., grasses, willows) would persist, but **specialized, insect-pollinated species** (e.g., orchids, many fruit trees) would decline. The ‘significantly altered’ ecosystem impact is correct, but the script could specify ‘localized biodiversity loss’ for clarity.",
+      "suggested_fix": "Replace ‘many plant species’ with ‘specialized, insect-pollinated species’ and ‘localized biodiversity loss’ for precision."
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-001",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.\": [model knowledge only] The script incorrectly implies that bee-dependent crops like almonds and blueberries are so reliant on bees that their supply would be 'strained' and cause 'localized price increases' in a way that would be universally disruptive. While bees are important pollinators for many crops, including almonds and blueberries, these crops are not entirely dependent on bees—almonds, for example, are primarily pollinated by honeybees, but in practice, beekeeping and managed pollination are used, and alternative pollinators (e.g., native bees) and agricultural practices (e.g., hand pollination, crop rotation) can mitigate losses. Moreover, global food systems are not inherently resilient to such a loss due to the scale of bee-dependent crops, but the claim that 'supply disruptions' and 'price increases' would occur is plausible only under specific conditions. The script presents this as a general, inevitable outcome without qualification. It also fails to acknowledge that many bee-dependent crops are not dominant in global food supply, and that food systems have significant buffer capacity through trade, diversification, and alternative crops. Thus, the claim overstates the impact and treats a plausible scenario as a guaranteed, widespread outcome.",
+      "suggested_fix": "Qualify the statement to reflect that while bee-dependent crops like almonds and blueberries are highly reliant on managed pollination, their supply could face challenges in specific regions, and food prices might rise locally due to reduced yields. However, global food systems have diversification and trade networks that can buffer such disruptions, and the overall impact would be regionally variable rather than universally catastrophic."
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-002",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.\": [model knowledge only] This statement is misleading because it assumes that the absence of bee pollination would cause 'many plant species' to fail to reproduce. In reality, most plants are not dependent on bees for reproduction—only a subset of flowering plants rely on bee pollination. Many plants are wind-pollinated, self-pollinated, or rely on other pollinators (e.g., birds, bats, insects). The claim that 'many plant species' would fail to reproduce is an overgeneralization. The script presents this as a universal consequence of bee extinction, which is scientifically inaccurate. While bee loss could reduce diversity in bee-dependent plant communities, it would not cause widespread reproductive failure across plant species. The statement also implies a significant alteration of ecosystem structure, which is plausible only in specific habitats, not globally. This overstates the scope of ecological impact and misrepresents the role of bees in plant reproduction.",
+      "suggested_fix": "Clarify that only a subset of flowering plants rely on bee pollination, and many plants are wind- or self-pollinated. While bee loss could reduce diversity in specific plant communities, it would not cause widespread reproductive failure or a significant alteration of ecosystem structure across most plant species."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The narration word count is 352, exceeding the target of 225 words.\": Expected: narration should be close to 225 words. Actual: the total narration is 352 words, which is significantly over the target. This violates the word count requirement specified in the original input.",
+      "suggested_fix": "Reduce the total narration to approximately 225 words by trimming redundant or elaborative sentences, ensuring the content remains accurate and focused on the requested topic."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The supported motions are 'NOT CONFIGURED' in the pipeline rules.\": Expected: every video_prompt.motion must be one of the supported motions. Actual: the pipeline rules state that supported motions are not configured, making it impossible to verify motion compatibility. This introduces a production risk and violates the visual and production compliance rule.",
+      "suggested_fix": "Either configure the supported motions in the pipeline settings or exclude any motion specifications from the video_prompt until supported motions are defined."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Scene 3 narration exceeds the maximum scene word limit of 40 words.\": Expected: each scene's narration should have between 6 and 40 words. Actual: scene 3 has 46 words, which exceeds the maximum allowed limit. This violates the sentence-length rule for TTS compatibility.",
+      "suggested_fix": "Shorten the narration in scene 3 to within the 40-word limit while preserving the core message and maintaining clarity and flow."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-004",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"Scene 6 narration exceeds the maximum scene word limit of 40 words.\": Expected: each scene's narration should have between 6 and 40 words. Actual: scene 6 has 41 words, which exceeds the maximum allowed limit. This violates the sentence-length rule for TTS compatibility.",
+      "suggested_fix": "Shorten the narration in scene 6 to within the 40-word limit while preserving the core message and maintaining clarity and flow."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": null,
+      "description": "No supported motion values in config (set 'motions' in pipeline-settings.yaml)",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": null,
+      "description": "Narration is 352 words; target is about 225",
+      "suggested_fix": null
+    }
+  ]
+}

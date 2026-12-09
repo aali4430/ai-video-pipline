@@ -1,0 +1,74 @@
+{
+  "pipeline": "pipeline-1-small",
+  "pipeline_config": "pipeline-1-small",
+  "status": "blocked",
+  "blockers": [
+    "Unresolved instruction-compliance issue(s)."
+  ],
+  "stages": {
+    "factual_validation": false,
+    "scientific_validation": false,
+    "instruction_validation": true,
+    "revision": true
+  },
+  "schema_valid": true,
+  "schema_errors": [],
+  "factual_sources_missing": false,
+  "rounds_used": 1,
+  "input_sha256": "0bfb474f1fe88d3cef3bfda0cf626cfa6bdf6d3bd2c438b83f0db51f2f713785",
+  "models": {
+    "generator": "gemma4:e4b-it-q4_K_M",
+    "instruction_validator": "qwen3:4b-instruct-2507-q4_K_M",
+    "revision": "gemma4:e4b-it-q4_K_M"
+  },
+  "prompt_versions": {
+    "generator": "ea50e45f",
+    "instruction_validator": "f08b2b3c",
+    "revision": "669c1256"
+  },
+  "qa_passed": true,
+  "qa_stats": {
+    "scene_count": 14,
+    "total_words": 326,
+    "estimated_seconds": 130.4
+  },
+  "remaining_issues": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"target_duration_seconds\": Expected: total scene duration seconds should match target_duration_seconds (136). Actual: sum of all scene durations is 130.4 seconds, which does not match the required 136 seconds.",
+      "suggested_fix": "Adjust scene durations to sum to exactly 136 seconds, ensuring the total matches the target_duration_seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"target_word_count\": Expected: total narration word count should be close to target_word_count (340). Actual: total word count is 326, which is 14 words short of the target.",
+      "suggested_fix": "Expand the narration to reach a total of 340 words, ensuring sentences remain short and natural for TTS."
+    }
+  ],
+  "history": [
+    {
+      "round": 0,
+      "counts": {
+        "critical": 14,
+        "major": 2,
+        "minor": 0
+      },
+      "qa_passed": false
+    },
+    {
+      "round": 1,
+      "counts": {
+        "critical": 0,
+        "major": 2,
+        "minor": 0
+      },
+      "qa_passed": true
+    }
+  ],
+  "finished_at": "2026-12-08T16:38:13"
+}

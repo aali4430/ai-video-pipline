@@ -1,0 +1,406 @@
+{
+  "round": 0,
+  "needs_revision": true,
+  "counts": {
+    "critical": 14,
+    "major": 9,
+    "minor": 3
+  },
+  "qa_passed": false,
+  "blocking": [
+    {
+      "source": "factual",
+      "id": "FACT-002",
+      "severity": "major",
+      "scene_id": 4,
+      "description": "\"Ice caps would start melting fast.\": [model knowledge only] The script oversimplifies the timeline. While ice caps would initially melt due to reduced solar heating, the rapidity of melting depends on atmospheric conditions, ocean currents, and latent heat storage. A more accurate phrasing would avoid implying 'fast' without scientific qualification.",
+      "suggested_fix": "Replace 'fast' with 'initially accelerate' or 'respond quickly to cooling' to avoid misleading precision."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-003",
+      "severity": "major",
+      "scene_id": 5,
+      "description": "\"After a month, the average global temperature could drop below freezing everywhere.\": [model knowledge only] This is an oversimplification. Global cooling would vary by region—polar regions would freeze rapidly, while equatorial areas might remain warmer due to ocean heat capacity and atmospheric circulation. A more precise claim would acknowledge regional disparities.",
+      "suggested_fix": "Qualify with 'globally average' or 'in extreme cases' to avoid implying uniform freezing."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-005",
+      "severity": "major",
+      "scene_id": 8,
+      "description": "\"Within two years, the Earth would become a frozen, dark rock. Complex life would likely cease to exist.\": [model knowledge only] While life would face extreme stress, the timeline is speculative. Microbial life might persist in deep subsurface environments for millennia. The claim of 'complex life' ceasing within two years is an overstatement; it aligns more closely with geological timescales for ecosystem collapse.",
+      "suggested_fix": "Replace 'complex life' with 'most ecosystems' or 'higher-order life forms' to avoid implying total extinction within two years."
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-001",
+      "severity": "major",
+      "scene_id": 2,
+      "description": "\"The immediate shockwave would be devastating. Light would vanish in less than eight minutes.\": [model knowledge only] Light does not vanish in 'less than eight minutes' after the Sun disappears. The speed of light is finite, but the absence of light from the Sun is not a 'shockwave'—it is a consequence of the cessation of electromagnetic radiation. The time it takes for the last photons to reach Earth is approximately 8 minutes and 20 seconds, which is the time it takes for light to travel from the Sun to Earth. However, the claim that 'light would vanish in less than eight minutes' is misleading because it implies a physical wave or disturbance propagating through space, which is not how light propagation works. Light is not a mechanical wave that travels through space and then 'vanishes'—it simply stops being emitted. The statement confuses the propagation of light with a physical shockwave, which is a fundamental error in physics. Furthermore, the phrase 'immediate shockwave' is incorrect; there is no such phenomenon in vacuum. The disappearance of the Sun would not produce a shockwave in space, as space is a vacuum and does not transmit mechanical waves. This is a material misrepresentation of physical principles.",
+      "suggested_fix": "Replace the claim with: 'The last light from the Sun would take about eight minutes and twenty seconds to reach Earth, after which the sky would go dark. There would be no shockwave or physical disturbance in space.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-002",
+      "severity": "major",
+      "scene_id": 4,
+      "description": "\"Within a week, global temperatures would begin a sharp, relentless decline. Ice caps would start melting fast.\": [model knowledge only] This statement is fundamentally incorrect. If the Sun disappeared, Earth would immediately lose its primary source of energy, and temperatures would begin to drop rapidly—but ice caps would not start melting fast. Instead, they would begin to freeze. The claim that ice caps would 'melt fast' is a direct reversal of the physical process. With no solar radiation, Earth would lose heat to space, and surface temperatures would fall, leading to widespread freezing. The melting of ice caps requires energy input (solar radiation), not a loss of energy. Without sunlight, ice caps would grow, not shrink. This is a critical error in thermodynamics and climate science. The script incorrectly assumes that the Earth would continue to absorb energy and warm, when in fact, energy loss would dominate, leading to cooling and freezing.",
+      "suggested_fix": "Replace the claim with: 'Within a week, global temperatures would begin a sharp decline. Without solar radiation, surface temperatures would drop, and ice caps would begin to expand as the planet cooled.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-003",
+      "severity": "major",
+      "scene_id": 5,
+      "description": "\"After a month, the average global temperature could drop below freezing everywhere. Life as we know it struggles.\": [model knowledge only] While it is true that Earth's temperature would drop significantly after the Sun disappears, the claim that 'life as we know it struggles' is scientifically plausible but misleading in context. The script implies that life would 'struggle' after a month, which is an oversimplification. However, the actual timeline and biological consequences are not well defined. More importantly, the script does not qualify that photosynthesis would cease immediately, which would lead to a collapse of food chains within days, not months. The claim that 'life struggles' after a month is vague and lacks a clear causal mechanism. It also fails to acknowledge that most life forms would be extinguished within days or weeks due to the loss of photosynthesis and energy input. The statement is speculative and not grounded in a clear, supported timeline. It should be qualified as a consequence of a rapid collapse, not a gradual struggle.",
+      "suggested_fix": "Replace the claim with: 'Within days, photosynthesis would cease, leading to a rapid collapse of food chains and the extinction of most surface-based life. The planet would become a frozen, lifeless world within weeks.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The script lacks duration_seconds values for all scenes.\": Expected: each scene has a duration_seconds field that is a positive number. Actual: all scenes in the script have no duration_seconds field, violating the requirement that scene duration_seconds must be a positive number.",
+      "suggested_fix": "Add a duration_seconds value for each scene such that the sum of all durations equals the target_duration_seconds (136 seconds)."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The total narration word count is significantly below the target.\": Expected: the narration should be close to the target_word_count (340 words). Actual: the narration contains only 224 words, which is 116 words short of the target. This deviation is substantial and violates the word count requirement.",
+      "suggested_fix": "Expand the narration to reach approximately 340 words while maintaining clarity, scientific accuracy, and TTS-friendliness."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The script does not adhere to the required scene structure and field completeness.\": Expected: every scene has all required fields including duration_seconds, narration, thumbnail_text, audio, image_prompt, and video_prompt. Actual: all scenes are missing the duration_seconds field, which is a required field per pipeline rules and scene structure rules.",
+      "suggested_fix": "Ensure every scene includes a duration_seconds value that is a positive number and adds up to 136 seconds."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": 1,
+      "description": "Scene 1: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": 2,
+      "description": "Scene 2: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-3",
+      "severity": "critical",
+      "scene_id": 3,
+      "description": "Scene 3: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-4",
+      "severity": "critical",
+      "scene_id": 4,
+      "description": "Scene 4: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-5",
+      "severity": "critical",
+      "scene_id": 5,
+      "description": "Scene 5: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-6",
+      "severity": "critical",
+      "scene_id": 6,
+      "description": "Scene 6: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-7",
+      "severity": "critical",
+      "scene_id": 7,
+      "description": "Scene 7: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-8",
+      "severity": "critical",
+      "scene_id": 8,
+      "description": "Scene 8: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-9",
+      "severity": "critical",
+      "scene_id": 9,
+      "description": "Scene 9: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-10",
+      "severity": "critical",
+      "scene_id": 10,
+      "description": "Scene 10: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-11",
+      "severity": "critical",
+      "scene_id": 11,
+      "description": "Scene 11: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-12",
+      "severity": "critical",
+      "scene_id": 12,
+      "description": "Scene 12: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-13",
+      "severity": "critical",
+      "scene_id": 13,
+      "description": "Scene 13: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-14",
+      "severity": "critical",
+      "scene_id": 14,
+      "description": "Scene 14: duration_seconds must be a positive number",
+      "suggested_fix": null
+    }
+  ],
+  "issues": [
+    {
+      "source": "factual",
+      "id": "FACT-001",
+      "severity": "minor",
+      "scene_id": 2,
+      "description": "\"Light would vanish in less than eight minutes.\": [model knowledge only] The time for light to travel from the Sun to Earth (~150 million km) is approximately **8 minutes and 20 seconds**. The claim of 'less than eight minutes' is technically precise but slightly imprecise for dramatic effect. The script could clarify that the time is closer to 8 minutes.",
+      "suggested_fix": "Specify 'about 8 minutes' or 'within roughly 8 minutes' to avoid overstating precision."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-002",
+      "severity": "major",
+      "scene_id": 4,
+      "description": "\"Ice caps would start melting fast.\": [model knowledge only] The script oversimplifies the timeline. While ice caps would initially melt due to reduced solar heating, the rapidity of melting depends on atmospheric conditions, ocean currents, and latent heat storage. A more accurate phrasing would avoid implying 'fast' without scientific qualification.",
+      "suggested_fix": "Replace 'fast' with 'initially accelerate' or 'respond quickly to cooling' to avoid misleading precision."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-003",
+      "severity": "major",
+      "scene_id": 5,
+      "description": "\"After a month, the average global temperature could drop below freezing everywhere.\": [model knowledge only] This is an oversimplification. Global cooling would vary by region—polar regions would freeze rapidly, while equatorial areas might remain warmer due to ocean heat capacity and atmospheric circulation. A more precise claim would acknowledge regional disparities.",
+      "suggested_fix": "Qualify with 'globally average' or 'in extreme cases' to avoid implying uniform freezing."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-004",
+      "severity": "minor",
+      "scene_id": 6,
+      "description": "\"Surface waters would develop thick, persistent layers of ice.\": [model knowledge only] Ocean ice formation would depend on salinity and temperature gradients. While polar regions would freeze, tropical oceans might not form persistent ice due to heat retention. Clarify that this applies primarily to high-latitude seas.",
+      "suggested_fix": "Specify 'polar oceans' or 'high-latitude regions' to avoid generalization."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-005",
+      "severity": "major",
+      "scene_id": 8,
+      "description": "\"Within two years, the Earth would become a frozen, dark rock. Complex life would likely cease to exist.\": [model knowledge only] While life would face extreme stress, the timeline is speculative. Microbial life might persist in deep subsurface environments for millennia. The claim of 'complex life' ceasing within two years is an overstatement; it aligns more closely with geological timescales for ecosystem collapse.",
+      "suggested_fix": "Replace 'complex life' with 'most ecosystems' or 'higher-order life forms' to avoid implying total extinction within two years."
+    },
+    {
+      "source": "factual",
+      "id": "FACT-006",
+      "severity": "minor",
+      "scene_id": 10,
+      "description": "\"The Earth's core generates some internal heat. This provides a minor, fleeting warmth.\": [model knowledge only] The core’s geothermal activity (~40–50 TW) is a minor but persistent heat source (~0.1°C per million years). While it slows cooling, it is insufficient to counteract solar energy loss over centuries. Clarify that this warmth is negligible compared to solar input.",
+      "suggested_fix": "Specify 'long-term residual warmth' or 'subtle geothermal buffering' to avoid implying 'fleetingly significant' warmth."
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-001",
+      "severity": "major",
+      "scene_id": 2,
+      "description": "\"The immediate shockwave would be devastating. Light would vanish in less than eight minutes.\": [model knowledge only] Light does not vanish in 'less than eight minutes' after the Sun disappears. The speed of light is finite, but the absence of light from the Sun is not a 'shockwave'—it is a consequence of the cessation of electromagnetic radiation. The time it takes for the last photons to reach Earth is approximately 8 minutes and 20 seconds, which is the time it takes for light to travel from the Sun to Earth. However, the claim that 'light would vanish in less than eight minutes' is misleading because it implies a physical wave or disturbance propagating through space, which is not how light propagation works. Light is not a mechanical wave that travels through space and then 'vanishes'—it simply stops being emitted. The statement confuses the propagation of light with a physical shockwave, which is a fundamental error in physics. Furthermore, the phrase 'immediate shockwave' is incorrect; there is no such phenomenon in vacuum. The disappearance of the Sun would not produce a shockwave in space, as space is a vacuum and does not transmit mechanical waves. This is a material misrepresentation of physical principles.",
+      "suggested_fix": "Replace the claim with: 'The last light from the Sun would take about eight minutes and twenty seconds to reach Earth, after which the sky would go dark. There would be no shockwave or physical disturbance in space.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-002",
+      "severity": "major",
+      "scene_id": 4,
+      "description": "\"Within a week, global temperatures would begin a sharp, relentless decline. Ice caps would start melting fast.\": [model knowledge only] This statement is fundamentally incorrect. If the Sun disappeared, Earth would immediately lose its primary source of energy, and temperatures would begin to drop rapidly—but ice caps would not start melting fast. Instead, they would begin to freeze. The claim that ice caps would 'melt fast' is a direct reversal of the physical process. With no solar radiation, Earth would lose heat to space, and surface temperatures would fall, leading to widespread freezing. The melting of ice caps requires energy input (solar radiation), not a loss of energy. Without sunlight, ice caps would grow, not shrink. This is a critical error in thermodynamics and climate science. The script incorrectly assumes that the Earth would continue to absorb energy and warm, when in fact, energy loss would dominate, leading to cooling and freezing.",
+      "suggested_fix": "Replace the claim with: 'Within a week, global temperatures would begin a sharp decline. Without solar radiation, surface temperatures would drop, and ice caps would begin to expand as the planet cooled.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-003",
+      "severity": "major",
+      "scene_id": 5,
+      "description": "\"After a month, the average global temperature could drop below freezing everywhere. Life as we know it struggles.\": [model knowledge only] While it is true that Earth's temperature would drop significantly after the Sun disappears, the claim that 'life as we know it struggles' is scientifically plausible but misleading in context. The script implies that life would 'struggle' after a month, which is an oversimplification. However, the actual timeline and biological consequences are not well defined. More importantly, the script does not qualify that photosynthesis would cease immediately, which would lead to a collapse of food chains within days, not months. The claim that 'life struggles' after a month is vague and lacks a clear causal mechanism. It also fails to acknowledge that most life forms would be extinguished within days or weeks due to the loss of photosynthesis and energy input. The statement is speculative and not grounded in a clear, supported timeline. It should be qualified as a consequence of a rapid collapse, not a gradual struggle.",
+      "suggested_fix": "Replace the claim with: 'Within days, photosynthesis would cease, leading to a rapid collapse of food chains and the extinction of most surface-based life. The planet would become a frozen, lifeless world within weeks.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The script lacks duration_seconds values for all scenes.\": Expected: each scene has a duration_seconds field that is a positive number. Actual: all scenes in the script have no duration_seconds field, violating the requirement that scene duration_seconds must be a positive number.",
+      "suggested_fix": "Add a duration_seconds value for each scene such that the sum of all durations equals the target_duration_seconds (136 seconds)."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The total narration word count is significantly below the target.\": Expected: the narration should be close to the target_word_count (340 words). Actual: the narration contains only 224 words, which is 116 words short of the target. This deviation is substantial and violates the word count requirement.",
+      "suggested_fix": "Expand the narration to reach approximately 340 words while maintaining clarity, scientific accuracy, and TTS-friendliness."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The script does not adhere to the required scene structure and field completeness.\": Expected: every scene has all required fields including duration_seconds, narration, thumbnail_text, audio, image_prompt, and video_prompt. Actual: all scenes are missing the duration_seconds field, which is a required field per pipeline rules and scene structure rules.",
+      "suggested_fix": "Ensure every scene includes a duration_seconds value that is a positive number and adds up to 136 seconds."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": 1,
+      "description": "Scene 1: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": 2,
+      "description": "Scene 2: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-3",
+      "severity": "critical",
+      "scene_id": 3,
+      "description": "Scene 3: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-4",
+      "severity": "critical",
+      "scene_id": 4,
+      "description": "Scene 4: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-5",
+      "severity": "critical",
+      "scene_id": 5,
+      "description": "Scene 5: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-6",
+      "severity": "critical",
+      "scene_id": 6,
+      "description": "Scene 6: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-7",
+      "severity": "critical",
+      "scene_id": 7,
+      "description": "Scene 7: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-8",
+      "severity": "critical",
+      "scene_id": 8,
+      "description": "Scene 8: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-9",
+      "severity": "critical",
+      "scene_id": 9,
+      "description": "Scene 9: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-10",
+      "severity": "critical",
+      "scene_id": 10,
+      "description": "Scene 10: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-11",
+      "severity": "critical",
+      "scene_id": 11,
+      "description": "Scene 11: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-12",
+      "severity": "critical",
+      "scene_id": 12,
+      "description": "Scene 12: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-13",
+      "severity": "critical",
+      "scene_id": 13,
+      "description": "Scene 13: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-14",
+      "severity": "critical",
+      "scene_id": 14,
+      "description": "Scene 14: duration_seconds must be a positive number",
+      "suggested_fix": null
+    }
+  ]
+}

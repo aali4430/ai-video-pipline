@@ -1,0 +1,45 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "scientific",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "SCI-001",
+      "scene_id": 5,
+      "severity": "major",
+      "claim": "Scientists believe many staple crops would fail to set seed. The harvest would vanish.",
+      "explanation": "[model knowledge only] While bees are important pollinators, the claim that 'many staple crops would fail to set seed' and 'the harvest would vanish' is an oversimplification and potentially misleading. Not all crops rely solely on bee pollination; many are wind-pollinated (e.g., corn, sunflowers) or rely on other pollinators (e.g., butterflies, beetles, birds). Moreover, even in the absence of bees, some crops can still produce viable seeds through alternative pollination mechanisms. The statement implies a complete collapse of harvests, which is not supported by ecological evidence. The assumption that bee extinction would lead to total seed failure ignores the diversity of pollination strategies and the resilience of agricultural systems. This conclusion treats a hypothetical scenario as a guaranteed outcome without qualifying it with assumptions about crop types, pollinator redundancy, or ecosystem complexity.",
+      "suggested_correction": "Qualify the statement to specify that 'many crops, especially those dependent on bee pollination (such as apples, almonds, and blueberries), would see significant reductions in yield, but not complete failure, due to the presence of alternative pollinators and wind pollination in other crops.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-002",
+      "scene_id": 12,
+      "severity": "major",
+      "claim": "Human civilization would face profound challenges. Massive migrations would begin.",
+      "explanation": "[model knowledge only] The claim that 'massive migrations would begin' as a direct consequence of bee extinction is speculative and lacks scientific grounding. While food scarcity could lead to social and economic disruptions, there is no established mechanism or evidence that bee extinction would trigger large-scale human migrations. Such a scenario depends on a cascade of unverified assumptions—such as a complete collapse of agriculture, widespread famine, and a global response to food scarcity—none of which are supported by current ecological or demographic models. The script presents this as a likely outcome without specifying the conditions or timescales under which such a scenario might occur, thereby creating a materially wrong impression of inevitability.",
+      "suggested_correction": "Qualify the statement to read: 'In the absence of bee pollination, food production would decline for many crops, potentially leading to regional food shortages and economic strain, which could, under extreme conditions, contribute to social instability—but massive human migrations are not a direct or inevitable consequence.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-003",
+      "scene_id": 10,
+      "severity": "major",
+      "claim": "The entire food web would unravel. Biodiversity would rapidly plummet.",
+      "explanation": "[model knowledge only] The assertion that 'the entire food web would unravel' and 'biodiversity would rapidly plummet' is an overgeneralization. While bee extinction could impact certain plant species and, by extension, some animal populations that depend on those plants, ecosystems are highly interconnected and resilient. The loss of bees would affect only a subset of plant species, and many other pollinators and ecological processes would continue. The idea of a 'rapid' and 'complete' collapse of biodiversity is not supported by ecological science. Biodiversity changes are typically gradual and context-dependent, and the role of bees in ecosystem stability is limited to specific plant-pollinator relationships. This statement misrepresents the scale and dynamics of ecological systems.",
+      "suggested_correction": "Qualify the statement to read: 'The loss of bees would reduce biodiversity in certain plant communities and affect species that depend on bee-pollinated plants, but the broader food web would not 'unravel' or experience rapid biodiversity loss—ecosystems are resilient and have multiple pathways for plant reproduction and animal survival.'",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 3,
+    "critical": 0,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "a9ee0f35",
+    "round": 0
+  }
+}

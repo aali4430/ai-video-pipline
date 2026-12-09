@@ -1,0 +1,64 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "factual",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "FACT-001",
+      "scene_id": 3,
+      "severity": "major",
+      "claim": "They are the world's primary pollinators.",
+      "explanation": "[model knowledge only] While bees are indeed highly important pollinators, they are not the *sole* primary pollinators globally. Other insects (e.g., butterflies, moths, beetles) and even some birds, bats, and mammals play significant roles in pollination. The script’s claim oversimplifies the ecological complexity.",
+      "suggested_correction": "Qualify as 'major contributors' or 'one of the most critical pollinators' to avoid misrepresentation.",
+      "evidence_required": true
+    },
+    {
+      "issue_id": "FACT-002",
+      "scene_id": 5,
+      "severity": "major",
+      "claim": "Scientists believe many staple crops would fail to set seed.",
+      "explanation": "[model knowledge only] While bee-dependent crops (e.g., almonds, apples, blueberries) would indeed struggle, the script’s phrasing implies *all* staple crops would fail. In reality, many crops (e.g., rice, wheat, corn) rely on wind or self-pollination and would not be directly affected. The claim is exaggerated.",
+      "suggested_correction": "Specify 'bee-dependent crops' or 'highly reliant on pollinators' to avoid blanket generalization.",
+      "evidence_required": true
+    },
+    {
+      "issue_id": "FACT-003",
+      "scene_id": 7,
+      "severity": "major",
+      "claim": "Food prices would skyrocket.",
+      "explanation": "[model knowledge only] While bee-dependent crop shortages would likely drive up prices for those commodities (e.g., almonds, nuts, berries), the script’s claim is overly dramatic. Global food systems have buffers (e.g., imports, alternative pollinators like wind-pollinated crops), and price spikes would vary by region. The implication of a *global* collapse is exaggerated.",
+      "suggested_correction": "Qualify as 'prices would rise significantly for affected crops' or 'localized food crises would emerge.'",
+      "evidence_required": true
+    },
+    {
+      "issue_id": "FACT-004",
+      "scene_id": 10,
+      "severity": "minor",
+      "claim": "The entire food web would unravel.",
+      "explanation": "[model knowledge only] While bee-dependent species would suffer, the script’s phrasing implies a *total* collapse. In reality, some food web links would persist (e.g., herbivores eating non-pollinated plants), though biodiversity would decline. The claim is hyperbolic.",
+      "suggested_correction": "Specify 'major disruption' or 'critical pathways would break.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "FACT-005",
+      "scene_id": 11,
+      "severity": "minor",
+      "claim": "Forests and grasslands would change drastically.",
+      "explanation": "[model knowledge only] While pollinator-dependent species would decline, the script’s claim is too broad. Non-pollinated plants (e.g., grasses, some trees) would persist, though ecosystem composition would shift. The phrasing risks oversimplifying ecological resilience.",
+      "suggested_correction": "Qualify as 'ecosystem composition would shift' or 'pollinator-dependent species would decline.'",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 5,
+    "critical": 0,
+    "major": 3,
+    "minor": 2
+  },
+  "_meta": {
+    "model": "ministral-3:3b",
+    "prompt_version": "fba96de8",
+    "round": 0,
+    "evidence_mode": "supplied"
+  }
+}

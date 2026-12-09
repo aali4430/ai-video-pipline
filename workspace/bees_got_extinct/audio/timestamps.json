@@ -1,0 +1,546 @@
+[
+  {
+    "scene_id": 1,
+    "audio_file": "scene_1.wav",
+    "duration": 3.3,
+    "words": [
+      {
+        "word": "What",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "word": "if",
+        "start": 0.5,
+        "end": 0.62
+      },
+      {
+        "word": "every",
+        "start": 0.62,
+        "end": 0.9
+      },
+      {
+        "word": "be",
+        "start": 0.9,
+        "end": 1.12
+      },
+      {
+        "word": "on",
+        "start": 1.12,
+        "end": 1.28
+      },
+      {
+        "word": "earth",
+        "start": 1.28,
+        "end": 1.56
+      },
+      {
+        "word": "vanished",
+        "start": 1.56,
+        "end": 2.02
+      },
+      {
+        "word": "tomorrow?",
+        "start": 2.02,
+        "end": 2.48
+      }
+    ]
+  },
+  {
+    "scene_id": 2,
+    "audio_file": "scene_2.wav",
+    "duration": 7.7,
+    "words": [
+      {
+        "word": "Over",
+        "start": 0.0,
+        "end": 0.62
+      },
+      {
+        "word": "75",
+        "start": 0.62,
+        "end": 1.18
+      },
+      {
+        "word": "%",
+        "start": 1.18,
+        "end": 1.72
+      },
+      {
+        "word": "of",
+        "start": 1.72,
+        "end": 1.88
+      },
+      {
+        "word": "the",
+        "start": 1.88,
+        "end": 1.98
+      },
+      {
+        "word": "world's",
+        "start": 1.98,
+        "end": 2.5
+      },
+      {
+        "word": "flowering",
+        "start": 2.5,
+        "end": 3.24
+      },
+      {
+        "word": "plants",
+        "start": 3.24,
+        "end": 3.7
+      },
+      {
+        "word": "rely",
+        "start": 3.7,
+        "end": 4.22
+      },
+      {
+        "word": "on",
+        "start": 4.22,
+        "end": 4.66
+      },
+      {
+        "word": "pollinators",
+        "start": 4.66,
+        "end": 5.38
+      },
+      {
+        "word": "like",
+        "start": 5.38,
+        "end": 5.66
+      },
+      {
+        "word": "bees",
+        "start": 5.66,
+        "end": 6.06
+      },
+      {
+        "word": "to",
+        "start": 6.06,
+        "end": 6.34
+      },
+      {
+        "word": "reproduce.",
+        "start": 6.34,
+        "end": 6.68
+      }
+    ]
+  },
+  {
+    "scene_id": 3,
+    "audio_file": "scene_3.wav",
+    "duration": 6.175,
+    "words": [
+      {
+        "word": "Without",
+        "start": 0.0,
+        "end": 0.58
+      },
+      {
+        "word": "them,",
+        "start": 0.58,
+        "end": 0.92
+      },
+      {
+        "word": "grocery",
+        "start": 1.3,
+        "end": 1.58
+      },
+      {
+        "word": "shelves",
+        "start": 1.58,
+        "end": 2.04
+      },
+      {
+        "word": "would",
+        "start": 2.04,
+        "end": 2.26
+      },
+      {
+        "word": "quickly",
+        "start": 2.26,
+        "end": 2.56
+      },
+      {
+        "word": "lose",
+        "start": 2.56,
+        "end": 2.9
+      },
+      {
+        "word": "apples,",
+        "start": 2.9,
+        "end": 3.32
+      },
+      {
+        "word": "almonds,",
+        "start": 3.7,
+        "end": 4.12
+      },
+      {
+        "word": "berries,",
+        "start": 4.46,
+        "end": 4.76
+      },
+      {
+        "word": "and",
+        "start": 5.02,
+        "end": 5.06
+      },
+      {
+        "word": "coffee.",
+        "start": 5.06,
+        "end": 5.42
+      }
+    ]
+  },
+  {
+    "scene_id": 4,
+    "audio_file": "scene_4.wav",
+    "duration": 7.4,
+    "words": [
+      {
+        "word": "Staple",
+        "start": 0.0,
+        "end": 0.76
+      },
+      {
+        "word": "grains,",
+        "start": 0.76,
+        "end": 1.06
+      },
+      {
+        "word": "like",
+        "start": 1.34,
+        "end": 1.44
+      },
+      {
+        "word": "wheat",
+        "start": 1.44,
+        "end": 1.74
+      },
+      {
+        "word": "and",
+        "start": 1.74,
+        "end": 1.96
+      },
+      {
+        "word": "rice,",
+        "start": 1.96,
+        "end": 2.28
+      },
+      {
+        "word": "use",
+        "start": 2.74,
+        "end": 2.96
+      },
+      {
+        "word": "wind",
+        "start": 2.96,
+        "end": 3.3
+      },
+      {
+        "word": "pollination,",
+        "start": 3.3,
+        "end": 3.98
+      },
+      {
+        "word": "so",
+        "start": 4.5,
+        "end": 4.74
+      },
+      {
+        "word": "humans",
+        "start": 4.74,
+        "end": 5.12
+      },
+      {
+        "word": "would",
+        "start": 5.12,
+        "end": 5.38
+      },
+      {
+        "word": "not",
+        "start": 5.38,
+        "end": 5.56
+      },
+      {
+        "word": "starve",
+        "start": 5.56,
+        "end": 6.0
+      },
+      {
+        "word": "immediately.",
+        "start": 6.0,
+        "end": 6.48
+      }
+    ]
+  },
+  {
+    "scene_id": 5,
+    "audio_file": "scene_5.wav",
+    "duration": 9.175,
+    "words": [
+      {
+        "word": "However,",
+        "start": 0.0,
+        "end": 0.82
+      },
+      {
+        "word": "global",
+        "start": 1.12,
+        "end": 1.3
+      },
+      {
+        "word": "diets",
+        "start": 1.3,
+        "end": 1.8
+      },
+      {
+        "word": "would",
+        "start": 1.8,
+        "end": 2.04
+      },
+      {
+        "word": "collapse",
+        "start": 2.04,
+        "end": 2.48
+      },
+      {
+        "word": "into",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "word": "bland",
+        "start": 2.72,
+        "end": 3.06
+      },
+      {
+        "word": "carbs,",
+        "start": 3.06,
+        "end": 3.64
+      },
+      {
+        "word": "triggering",
+        "start": 4.1,
+        "end": 4.46
+      },
+      {
+        "word": "severe",
+        "start": 4.46,
+        "end": 4.98
+      },
+      {
+        "word": "vitamin",
+        "start": 4.98,
+        "end": 5.58
+      },
+      {
+        "word": "deficiencies",
+        "start": 5.58,
+        "end": 6.42
+      },
+      {
+        "word": "and",
+        "start": 6.42,
+        "end": 6.8
+      },
+      {
+        "word": "skyrocketing",
+        "start": 6.8,
+        "end": 7.58
+      },
+      {
+        "word": "food",
+        "start": 7.58,
+        "end": 7.88
+      },
+      {
+        "word": "prices.",
+        "start": 7.88,
+        "end": 8.34
+      }
+    ]
+  },
+  {
+    "scene_id": 6,
+    "audio_file": "scene_6.wav",
+    "duration": 7.8,
+    "words": [
+      {
+        "word": "Wild",
+        "start": 0.0,
+        "end": 0.68
+      },
+      {
+        "word": "ecosystems",
+        "start": 0.68,
+        "end": 1.3
+      },
+      {
+        "word": "would",
+        "start": 1.3,
+        "end": 1.82
+      },
+      {
+        "word": "unravel",
+        "start": 1.82,
+        "end": 2.3
+      },
+      {
+        "word": "next,",
+        "start": 2.3,
+        "end": 2.88
+      },
+      {
+        "word": "starving",
+        "start": 3.22,
+        "end": 3.64
+      },
+      {
+        "word": "birds,",
+        "start": 3.64,
+        "end": 4.18
+      },
+      {
+        "word": "small",
+        "start": 4.62,
+        "end": 4.94
+      },
+      {
+        "word": "mammals,",
+        "start": 4.94,
+        "end": 5.38
+      },
+      {
+        "word": "and",
+        "start": 5.76,
+        "end": 5.88
+      },
+      {
+        "word": "the",
+        "start": 5.88,
+        "end": 5.98
+      },
+      {
+        "word": "predators",
+        "start": 5.98,
+        "end": 6.32
+      },
+      {
+        "word": "that",
+        "start": 6.32,
+        "end": 6.68
+      },
+      {
+        "word": "hunt",
+        "start": 6.68,
+        "end": 6.88
+      },
+      {
+        "word": "them.",
+        "start": 6.88,
+        "end": 7.12
+      }
+    ]
+  },
+  {
+    "scene_id": 7,
+    "audio_file": "scene_7.wav",
+    "duration": 7.05,
+    "words": [
+      {
+        "word": "Tiny",
+        "start": 0.0,
+        "end": 0.6
+      },
+      {
+        "word": "wings",
+        "start": 0.6,
+        "end": 1.02
+      },
+      {
+        "word": "hold",
+        "start": 1.02,
+        "end": 1.32
+      },
+      {
+        "word": "up",
+        "start": 1.32,
+        "end": 1.5
+      },
+      {
+        "word": "our",
+        "start": 1.5,
+        "end": 1.64
+      },
+      {
+        "word": "entire",
+        "start": 1.64,
+        "end": 1.98
+      },
+      {
+        "word": "food",
+        "start": 1.98,
+        "end": 2.4
+      },
+      {
+        "word": "web,",
+        "start": 2.4,
+        "end": 2.7
+      },
+      {
+        "word": "lose",
+        "start": 3.18,
+        "end": 3.58
+      },
+      {
+        "word": "the",
+        "start": 3.58,
+        "end": 3.8
+      },
+      {
+        "word": "bees,",
+        "start": 3.8,
+        "end": 4.16
+      },
+      {
+        "word": "and",
+        "start": 4.58,
+        "end": 4.64
+      },
+      {
+        "word": "the",
+        "start": 4.64,
+        "end": 4.74
+      },
+      {
+        "word": "whole",
+        "start": 4.74,
+        "end": 4.96
+      },
+      {
+        "word": "world",
+        "start": 4.96,
+        "end": 5.34
+      },
+      {
+        "word": "feels",
+        "start": 5.34,
+        "end": 5.74
+      },
+      {
+        "word": "the",
+        "start": 5.74,
+        "end": 6.0
+      },
+      {
+        "word": "sting.",
+        "start": 6.0,
+        "end": 6.28
+      }
+    ]
+  }
+]

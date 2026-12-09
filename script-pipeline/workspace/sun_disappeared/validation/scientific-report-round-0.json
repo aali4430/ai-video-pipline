@@ -1,0 +1,45 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "scientific",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "SCI-001",
+      "scene_id": 2,
+      "severity": "major",
+      "claim": "The immediate shockwave would be devastating. Light would vanish in less than eight minutes.",
+      "explanation": "[model knowledge only] Light does not vanish in 'less than eight minutes' after the Sun disappears. The speed of light is finite, but the absence of light from the Sun is not a 'shockwave'—it is a consequence of the cessation of electromagnetic radiation. The time it takes for the last photons to reach Earth is approximately 8 minutes and 20 seconds, which is the time it takes for light to travel from the Sun to Earth. However, the claim that 'light would vanish in less than eight minutes' is misleading because it implies a physical wave or disturbance propagating through space, which is not how light propagation works. Light is not a mechanical wave that travels through space and then 'vanishes'—it simply stops being emitted. The statement confuses the propagation of light with a physical shockwave, which is a fundamental error in physics. Furthermore, the phrase 'immediate shockwave' is incorrect; there is no such phenomenon in vacuum. The disappearance of the Sun would not produce a shockwave in space, as space is a vacuum and does not transmit mechanical waves. This is a material misrepresentation of physical principles.",
+      "suggested_correction": "Replace the claim with: 'The last light from the Sun would take about eight minutes and twenty seconds to reach Earth, after which the sky would go dark. There would be no shockwave or physical disturbance in space.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-002",
+      "scene_id": 4,
+      "severity": "major",
+      "claim": "Within a week, global temperatures would begin a sharp, relentless decline. Ice caps would start melting fast.",
+      "explanation": "[model knowledge only] This statement is fundamentally incorrect. If the Sun disappeared, Earth would immediately lose its primary source of energy, and temperatures would begin to drop rapidly—but ice caps would not start melting fast. Instead, they would begin to freeze. The claim that ice caps would 'melt fast' is a direct reversal of the physical process. With no solar radiation, Earth would lose heat to space, and surface temperatures would fall, leading to widespread freezing. The melting of ice caps requires energy input (solar radiation), not a loss of energy. Without sunlight, ice caps would grow, not shrink. This is a critical error in thermodynamics and climate science. The script incorrectly assumes that the Earth would continue to absorb energy and warm, when in fact, energy loss would dominate, leading to cooling and freezing.",
+      "suggested_correction": "Replace the claim with: 'Within a week, global temperatures would begin a sharp decline. Without solar radiation, surface temperatures would drop, and ice caps would begin to expand as the planet cooled.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-003",
+      "scene_id": 5,
+      "severity": "major",
+      "claim": "After a month, the average global temperature could drop below freezing everywhere. Life as we know it struggles.",
+      "explanation": "[model knowledge only] While it is true that Earth's temperature would drop significantly after the Sun disappears, the claim that 'life as we know it struggles' is scientifically plausible but misleading in context. The script implies that life would 'struggle' after a month, which is an oversimplification. However, the actual timeline and biological consequences are not well defined. More importantly, the script does not qualify that photosynthesis would cease immediately, which would lead to a collapse of food chains within days, not months. The claim that 'life struggles' after a month is vague and lacks a clear causal mechanism. It also fails to acknowledge that most life forms would be extinguished within days or weeks due to the loss of photosynthesis and energy input. The statement is speculative and not grounded in a clear, supported timeline. It should be qualified as a consequence of a rapid collapse, not a gradual struggle.",
+      "suggested_correction": "Replace the claim with: 'Within days, photosynthesis would cease, leading to a rapid collapse of food chains and the extinction of most surface-based life. The planet would become a frozen, lifeless world within weeks.'",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 3,
+    "critical": 0,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "a9ee0f35",
+    "round": 0
+  }
+}

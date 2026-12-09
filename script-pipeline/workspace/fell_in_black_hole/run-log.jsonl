@@ -1,0 +1,4 @@
+{"ts": "20261207-225623", "tag": "generator", "model": "ministral-3:8b-instruct-2512-q4_K_M", "attempt": 1, "seconds": 1490.74, "prompt_tokens": 1947, "output_tokens": 1540, "thinking_chars": 0, "ok": true, "problems": []}
+{"ts": "20261207-231937", "tag": "r0-instruction", "model": "ministral-3:8b-instruct-2512-q4_K_M", "attempt": 1, "seconds": 1393.98, "prompt_tokens": 3861, "output_tokens": 1010, "thinking_chars": 0, "ok": true, "problems": []}
+{"ts": "20261207-233200", "tag": "r1-revision", "model": "gemma4:e4b-it-q4_K_M", "attempt": 1, "seconds": 743.56, "prompt_tokens": 5391, "output_tokens": 3148, "thinking_chars": 0, "ok": true, "problems": []}
+{"ts": "20261207-233718", "tag": "r1-instruction", "model": "ministral-3:8b-instruct-2512-q4_K_M", "attempt": 1, "seconds": 317.38, "prompt_tokens": 3726, "output_tokens": 623, "thinking_chars": 0, "ok": true, "problems": []}

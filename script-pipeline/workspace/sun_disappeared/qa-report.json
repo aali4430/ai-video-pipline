@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "narration_long",
+      "scene_id": 2,
+      "message": "Scene 2: 41 words (max 40)"
+    }
+  ],
+  "stats": {
+    "scene_count": 14,
+    "total_words": 388,
+    "estimated_seconds": 155.2
+  }
+}

@@ -1,0 +1,7 @@
+file 'C:/AI/ai-video-pipline/workspace/never_slept_again/temp/youtube_16x9_scene_1.mp4'
+file 'C:/AI/ai-video-pipline/workspace/never_slept_again/temp/youtube_16x9_scene_2.mp4'
+file 'C:/AI/ai-video-pipline/workspace/never_slept_again/temp/youtube_16x9_scene_3.mp4'
+file 'C:/AI/ai-video-pipline/workspace/never_slept_again/temp/youtube_16x9_scene_4.mp4'
+file 'C:/AI/ai-video-pipline/workspace/never_slept_again/temp/youtube_16x9_scene_5.mp4'
+file 'C:/AI/ai-video-pipline/workspace/never_slept_again/temp/youtube_16x9_scene_6.mp4'
+file 'C:/AI/ai-video-pipline/workspace/never_slept_again/temp/youtube_16x9_scene_7.mp4'

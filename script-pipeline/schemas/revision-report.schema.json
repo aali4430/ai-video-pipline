@@ -1,0 +1,16 @@
+{
+  "pipeline_id": "pipeline-1",
+  "revision_number": 1,
+  "status": "COMPLETED",
+  "changes": [
+    {
+      "issue_id": "SCI-001",
+      "scene_id": 2,
+      "change_type": "NARRATION",
+      "original_value": "...",
+      "revised_value": "...",
+      "reason": "Corrected scientific misconception"
+    }
+  ],
+  "unresolved_issue_ids": []
+}

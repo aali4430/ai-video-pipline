@@ -1,0 +1,1645 @@
+[
+  {
+    "scene_id": 1,
+    "audio_file": "scene_1.wav",
+    "duration": 11.05,
+    "words": [
+      {
+        "word": "What",
+        "start": 0.0,
+        "end": 0.52
+      },
+      {
+        "word": "if",
+        "start": 0.52,
+        "end": 0.66
+      },
+      {
+        "word": "you",
+        "start": 0.66,
+        "end": 0.78
+      },
+      {
+        "word": "drifted",
+        "start": 0.78,
+        "end": 1.24
+      },
+      {
+        "word": "toward",
+        "start": 1.24,
+        "end": 1.54
+      },
+      {
+        "word": "an",
+        "start": 1.54,
+        "end": 1.78
+      },
+      {
+        "word": "inescapable",
+        "start": 1.78,
+        "end": 2.52
+      },
+      {
+        "word": "cosmic",
+        "start": 2.52,
+        "end": 2.98
+      },
+      {
+        "word": "void?",
+        "start": 2.98,
+        "end": 3.44
+      },
+      {
+        "word": "Imagine",
+        "start": 4.04,
+        "end": 4.34
+      },
+      {
+        "word": "crossing",
+        "start": 4.34,
+        "end": 4.94
+      },
+      {
+        "word": "the",
+        "start": 4.94,
+        "end": 5.2
+      },
+      {
+        "word": "boundary",
+        "start": 5.2,
+        "end": 5.62
+      },
+      {
+        "word": "of",
+        "start": 5.62,
+        "end": 5.92
+      },
+      {
+        "word": "a",
+        "start": 5.92,
+        "end": 6.02
+      },
+      {
+        "word": "black",
+        "start": 6.02,
+        "end": 6.22
+      },
+      {
+        "word": "hole.",
+        "start": 6.22,
+        "end": 6.64
+      },
+      {
+        "word": "The",
+        "start": 7.28,
+        "end": 7.38
+      },
+      {
+        "word": "pull",
+        "start": 7.38,
+        "end": 7.64
+      },
+      {
+        "word": "of",
+        "start": 7.64,
+        "end": 7.8
+      },
+      {
+        "word": "gravity",
+        "start": 7.8,
+        "end": 8.26
+      },
+      {
+        "word": "becomes",
+        "start": 8.26,
+        "end": 8.76
+      },
+      {
+        "word": "overwhelmingly",
+        "start": 8.76,
+        "end": 9.56
+      },
+      {
+        "word": "strong.",
+        "start": 9.56,
+        "end": 10.26
+      }
+    ]
+  },
+  {
+    "scene_id": 2,
+    "audio_file": "scene_2.wav",
+    "duration": 9.2,
+    "words": [
+      {
+        "word": "Nothing",
+        "start": 0.0,
+        "end": 0.7
+      },
+      {
+        "word": "can",
+        "start": 0.7,
+        "end": 0.96
+      },
+      {
+        "word": "escape",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "word": "its",
+        "start": 1.28,
+        "end": 1.48
+      },
+      {
+        "word": "grasp",
+        "start": 1.48,
+        "end": 2.0
+      },
+      {
+        "word": "once",
+        "start": 2.0,
+        "end": 2.28
+      },
+      {
+        "word": "you",
+        "start": 2.28,
+        "end": 2.48
+      },
+      {
+        "word": "cross",
+        "start": 2.48,
+        "end": 2.7
+      },
+      {
+        "word": "the",
+        "start": 2.7,
+        "end": 2.9
+      },
+      {
+        "word": "point",
+        "start": 2.9,
+        "end": 3.22
+      },
+      {
+        "word": "of",
+        "start": 3.22,
+        "end": 3.38
+      },
+      {
+        "word": "no",
+        "start": 3.38,
+        "end": 3.6
+      },
+      {
+        "word": "return,",
+        "start": 3.6,
+        "end": 4.16
+      },
+      {
+        "word": "known",
+        "start": 4.52,
+        "end": 4.82
+      },
+      {
+        "word": "as",
+        "start": 4.82,
+        "end": 5.04
+      },
+      {
+        "word": "the",
+        "start": 5.04,
+        "end": 5.2
+      },
+      {
+        "word": "event",
+        "start": 5.2,
+        "end": 5.48
+      },
+      {
+        "word": "horizon.",
+        "start": 5.48,
+        "end": 6.06
+      },
+      {
+        "word": "Gravity",
+        "start": 6.68,
+        "end": 7.08
+      },
+      {
+        "word": "dominates",
+        "start": 7.08,
+        "end": 7.88
+      },
+      {
+        "word": "completely.",
+        "start": 7.88,
+        "end": 8.32
+      }
+    ]
+  },
+  {
+    "scene_id": 3,
+    "audio_file": "scene_3.wav",
+    "duration": 9.275,
+    "words": [
+      {
+        "word": "As",
+        "start": 0.0,
+        "end": 0.54
+      },
+      {
+        "word": "you",
+        "start": 0.54,
+        "end": 0.68
+      },
+      {
+        "word": "near",
+        "start": 0.68,
+        "end": 0.88
+      },
+      {
+        "word": "the",
+        "start": 0.88,
+        "end": 1.06
+      },
+      {
+        "word": "event",
+        "start": 1.06,
+        "end": 1.32
+      },
+      {
+        "word": "horizon,",
+        "start": 1.32,
+        "end": 1.88
+      },
+      {
+        "word": "tidal",
+        "start": 2.44,
+        "end": 2.72
+      },
+      {
+        "word": "forces",
+        "start": 2.72,
+        "end": 3.12
+      },
+      {
+        "word": "stretch",
+        "start": 3.12,
+        "end": 3.5
+      },
+      {
+        "word": "you",
+        "start": 3.5,
+        "end": 3.74
+      },
+      {
+        "word": "apart.",
+        "start": 3.74,
+        "end": 4.08
+      },
+      {
+        "word": "This",
+        "start": 4.76,
+        "end": 4.96
+      },
+      {
+        "word": "extreme",
+        "start": 4.96,
+        "end": 5.42
+      },
+      {
+        "word": "effect",
+        "start": 5.42,
+        "end": 5.86
+      },
+      {
+        "word": "is",
+        "start": 5.86,
+        "end": 6.14
+      },
+      {
+        "word": "scientifically",
+        "start": 6.14,
+        "end": 6.78
+      },
+      {
+        "word": "known",
+        "start": 6.78,
+        "end": 7.3
+      },
+      {
+        "word": "as",
+        "start": 7.3,
+        "end": 7.6
+      },
+      {
+        "word": "spaghettification.",
+        "start": 7.6,
+        "end": 8.46
+      }
+    ]
+  },
+  {
+    "scene_id": 4,
+    "audio_file": "scene_4.wav",
+    "duration": 9.95,
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.46
+      },
+      {
+        "word": "difference",
+        "start": 0.46,
+        "end": 0.8
+      },
+      {
+        "word": "in",
+        "start": 0.8,
+        "end": 1.08
+      },
+      {
+        "word": "gravitational",
+        "start": 1.08,
+        "end": 1.6
+      },
+      {
+        "word": "pull",
+        "start": 1.6,
+        "end": 2.18
+      },
+      {
+        "word": "between",
+        "start": 2.18,
+        "end": 2.5
+      },
+      {
+        "word": "your",
+        "start": 2.5,
+        "end": 2.78
+      },
+      {
+        "word": "head",
+        "start": 2.78,
+        "end": 3.12
+      },
+      {
+        "word": "and",
+        "start": 3.12,
+        "end": 3.32
+      },
+      {
+        "word": "your",
+        "start": 3.32,
+        "end": 3.5
+      },
+      {
+        "word": "feet",
+        "start": 3.5,
+        "end": 3.82
+      },
+      {
+        "word": "becomes",
+        "start": 3.82,
+        "end": 4.26
+      },
+      {
+        "word": "immense.",
+        "start": 4.26,
+        "end": 4.74
+      },
+      {
+        "word": "You",
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "word": "would",
+        "start": 5.6,
+        "end": 5.7
+      },
+      {
+        "word": "be",
+        "start": 5.7,
+        "end": 5.8
+      },
+      {
+        "word": "stretched",
+        "start": 5.8,
+        "end": 6.14
+      },
+      {
+        "word": "into",
+        "start": 6.14,
+        "end": 6.5
+      },
+      {
+        "word": "a",
+        "start": 6.5,
+        "end": 6.68
+      },
+      {
+        "word": "thin,",
+        "start": 6.68,
+        "end": 7.06
+      },
+      {
+        "word": "elongated",
+        "start": 7.48,
+        "end": 8.28
+      },
+      {
+        "word": "strand",
+        "start": 8.28,
+        "end": 8.66
+      },
+      {
+        "word": "of",
+        "start": 8.66,
+        "end": 8.9
+      },
+      {
+        "word": "matter.",
+        "start": 8.9,
+        "end": 9.24
+      }
+    ]
+  },
+  {
+    "scene_id": 5,
+    "audio_file": "scene_5.wav",
+    "duration": 9.4,
+    "words": [
+      {
+        "word": "For",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "an",
+        "start": 0.48,
+        "end": 0.62
+      },
+      {
+        "word": "outside",
+        "start": 0.62,
+        "end": 0.96
+      },
+      {
+        "word": "observer",
+        "start": 0.96,
+        "end": 1.62
+      },
+      {
+        "word": "time",
+        "start": 1.62,
+        "end": 2.22
+      },
+      {
+        "word": "would",
+        "start": 2.22,
+        "end": 2.48
+      },
+      {
+        "word": "appear",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "word": "to",
+        "start": 2.72,
+        "end": 2.86
+      },
+      {
+        "word": "slow",
+        "start": 2.86,
+        "end": 3.14
+      },
+      {
+        "word": "down",
+        "start": 3.14,
+        "end": 3.54
+      },
+      {
+        "word": "dramatically.",
+        "start": 3.54,
+        "end": 4.3
+      },
+      {
+        "word": "They",
+        "start": 4.68,
+        "end": 5.16
+      },
+      {
+        "word": "would",
+        "start": 5.16,
+        "end": 5.32
+      },
+      {
+        "word": "see",
+        "start": 5.32,
+        "end": 5.58
+      },
+      {
+        "word": "you",
+        "start": 5.58,
+        "end": 5.72
+      },
+      {
+        "word": "freeze",
+        "start": 5.72,
+        "end": 6.06
+      },
+      {
+        "word": "near",
+        "start": 6.06,
+        "end": 6.4
+      },
+      {
+        "word": "the",
+        "start": 6.4,
+        "end": 6.56
+      },
+      {
+        "word": "horizon",
+        "start": 6.56,
+        "end": 7.06
+      },
+      {
+        "word": "never",
+        "start": 7.06,
+        "end": 7.72
+      },
+      {
+        "word": "quite",
+        "start": 7.72,
+        "end": 8.04
+      },
+      {
+        "word": "crossing",
+        "start": 8.04,
+        "end": 8.52
+      },
+      {
+        "word": "it",
+        "start": 8.52,
+        "end": 8.8
+      }
+    ]
+  },
+  {
+    "scene_id": 6,
+    "audio_file": "scene_6.wav",
+    "duration": 8.65,
+    "words": [
+      {
+        "word": "But",
+        "start": 0.0,
+        "end": 0.46
+      },
+      {
+        "word": "for",
+        "start": 0.46,
+        "end": 0.6
+      },
+      {
+        "word": "you,",
+        "start": 0.6,
+        "end": 0.82
+      },
+      {
+        "word": "time",
+        "start": 1.16,
+        "end": 1.4
+      },
+      {
+        "word": "would",
+        "start": 1.4,
+        "end": 1.64
+      },
+      {
+        "word": "proceed",
+        "start": 1.64,
+        "end": 2.02
+      },
+      {
+        "word": "normally",
+        "start": 2.02,
+        "end": 2.54
+      },
+      {
+        "word": "as",
+        "start": 2.54,
+        "end": 2.94
+      },
+      {
+        "word": "you",
+        "start": 2.94,
+        "end": 3.08
+      },
+      {
+        "word": "fall",
+        "start": 3.08,
+        "end": 3.38
+      },
+      {
+        "word": "inward.",
+        "start": 3.38,
+        "end": 3.78
+      },
+      {
+        "word": "The",
+        "start": 4.56,
+        "end": 4.66
+      },
+      {
+        "word": "stretching",
+        "start": 4.66,
+        "end": 5.0
+      },
+      {
+        "word": "happens",
+        "start": 5.0,
+        "end": 5.46
+      },
+      {
+        "word": "very",
+        "start": 5.46,
+        "end": 5.78
+      },
+      {
+        "word": "quickly",
+        "start": 5.78,
+        "end": 6.26
+      },
+      {
+        "word": "in",
+        "start": 6.26,
+        "end": 6.52
+      },
+      {
+        "word": "your",
+        "start": 6.52,
+        "end": 6.64
+      },
+      {
+        "word": "own",
+        "start": 6.64,
+        "end": 6.92
+      },
+      {
+        "word": "frame",
+        "start": 6.92,
+        "end": 7.28
+      },
+      {
+        "word": "of",
+        "start": 7.28,
+        "end": 7.46
+      },
+      {
+        "word": "reference.",
+        "start": 7.46,
+        "end": 7.84
+      }
+    ]
+  },
+  {
+    "scene_id": 7,
+    "audio_file": "scene_7.wav",
+    "duration": 8.3,
+    "words": [
+      {
+        "word": "Beyond",
+        "start": 0.0,
+        "end": 0.64
+      },
+      {
+        "word": "the",
+        "start": 0.64,
+        "end": 0.86
+      },
+      {
+        "word": "horizon,",
+        "start": 0.86,
+        "end": 1.32
+      },
+      {
+        "word": "the",
+        "start": 1.8,
+        "end": 1.88
+      },
+      {
+        "word": "known",
+        "start": 1.88,
+        "end": 2.14
+      },
+      {
+        "word": "laws",
+        "start": 2.14,
+        "end": 2.5
+      },
+      {
+        "word": "of",
+        "start": 2.5,
+        "end": 2.66
+      },
+      {
+        "word": "physics",
+        "start": 2.66,
+        "end": 2.96
+      },
+      {
+        "word": "break",
+        "start": 2.96,
+        "end": 3.34
+      },
+      {
+        "word": "down",
+        "start": 3.34,
+        "end": 3.64
+      },
+      {
+        "word": "completely.",
+        "start": 3.64,
+        "end": 4.12
+      },
+      {
+        "word": "You",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "word": "enter",
+        "start": 5.12,
+        "end": 5.36
+      },
+      {
+        "word": "a",
+        "start": 5.36,
+        "end": 5.56
+      },
+      {
+        "word": "region",
+        "start": 5.56,
+        "end": 5.94
+      },
+      {
+        "word": "that",
+        "start": 5.94,
+        "end": 6.18
+      },
+      {
+        "word": "is",
+        "start": 6.18,
+        "end": 6.34
+      },
+      {
+        "word": "purely",
+        "start": 6.34,
+        "end": 6.82
+      },
+      {
+        "word": "theoretical.",
+        "start": 6.82,
+        "end": 7.36
+      }
+    ]
+  },
+  {
+    "scene_id": 8,
+    "audio_file": "scene_8.wav",
+    "duration": 8.625,
+    "words": [
+      {
+        "word": "Ultimately,",
+        "start": 0.0,
+        "end": 0.8
+      },
+      {
+        "word": "you",
+        "start": 1.24,
+        "end": 1.36
+      },
+      {
+        "word": "would",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "word": "reach",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "word": "the",
+        "start": 1.76,
+        "end": 1.94
+      },
+      {
+        "word": "singularity.",
+        "start": 1.94,
+        "end": 2.76
+      },
+      {
+        "word": "This",
+        "start": 3.32,
+        "end": 3.6
+      },
+      {
+        "word": "is",
+        "start": 3.6,
+        "end": 3.82
+      },
+      {
+        "word": "the",
+        "start": 3.82,
+        "end": 3.96
+      },
+      {
+        "word": "infinitely",
+        "start": 3.96,
+        "end": 4.46
+      },
+      {
+        "word": "dense",
+        "start": 4.46,
+        "end": 4.92
+      },
+      {
+        "word": "point",
+        "start": 4.92,
+        "end": 5.38
+      },
+      {
+        "word": "located",
+        "start": 5.38,
+        "end": 5.96
+      },
+      {
+        "word": "at",
+        "start": 5.96,
+        "end": 6.3
+      },
+      {
+        "word": "the",
+        "start": 6.3,
+        "end": 6.44
+      },
+      {
+        "word": "very",
+        "start": 6.44,
+        "end": 6.72
+      },
+      {
+        "word": "core",
+        "start": 6.72,
+        "end": 7.08
+      },
+      {
+        "word": "of",
+        "start": 7.08,
+        "end": 7.28
+      },
+      {
+        "word": "the",
+        "start": 7.28,
+        "end": 7.36
+      },
+      {
+        "word": "black",
+        "start": 7.36,
+        "end": 7.6
+      },
+      {
+        "word": "hole.",
+        "start": 7.6,
+        "end": 7.92
+      }
+    ]
+  },
+  {
+    "scene_id": 9,
+    "audio_file": "scene_9.wav",
+    "duration": 8.85,
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "matter",
+        "start": 0.48,
+        "end": 0.82
+      },
+      {
+        "word": "that",
+        "start": 0.82,
+        "end": 1.08
+      },
+      {
+        "word": "forms",
+        "start": 1.08,
+        "end": 1.54
+      },
+      {
+        "word": "you",
+        "start": 1.54,
+        "end": 1.78
+      },
+      {
+        "word": "would",
+        "start": 1.78,
+        "end": 1.92
+      },
+      {
+        "word": "be",
+        "start": 1.92,
+        "end": 2.06
+      },
+      {
+        "word": "crushed",
+        "start": 2.06,
+        "end": 2.42
+      },
+      {
+        "word": "out",
+        "start": 2.42,
+        "end": 2.74
+      },
+      {
+        "word": "of",
+        "start": 2.74,
+        "end": 2.86
+      },
+      {
+        "word": "existence,",
+        "start": 2.86,
+        "end": 3.34
+      },
+      {
+        "word": "your",
+        "start": 3.9,
+        "end": 4.2
+      },
+      {
+        "word": "physical",
+        "start": 4.2,
+        "end": 4.56
+      },
+      {
+        "word": "structure",
+        "start": 4.56,
+        "end": 5.12
+      },
+      {
+        "word": "would",
+        "start": 5.12,
+        "end": 5.38
+      },
+      {
+        "word": "cease",
+        "start": 5.38,
+        "end": 5.62
+      },
+      {
+        "word": "to",
+        "start": 5.62,
+        "end": 5.82
+      },
+      {
+        "word": "hold",
+        "start": 5.82,
+        "end": 6.06
+      },
+      {
+        "word": "together",
+        "start": 6.06,
+        "end": 6.5
+      },
+      {
+        "word": "under",
+        "start": 6.5,
+        "end": 6.94
+      },
+      {
+        "word": "this",
+        "start": 6.94,
+        "end": 7.18
+      },
+      {
+        "word": "immense",
+        "start": 7.18,
+        "end": 7.6
+      },
+      {
+        "word": "pressure.",
+        "start": 7.6,
+        "end": 8.16
+      }
+    ]
+  },
+  {
+    "scene_id": 10,
+    "audio_file": "scene_10.wav",
+    "duration": 11.4,
+    "words": [
+      {
+        "word": "Scientists",
+        "start": 0.0,
+        "end": 0.74
+      },
+      {
+        "word": "believe",
+        "start": 0.74,
+        "end": 1.34
+      },
+      {
+        "word": "that",
+        "start": 1.34,
+        "end": 1.72
+      },
+      {
+        "word": "inside",
+        "start": 1.72,
+        "end": 2.14
+      },
+      {
+        "word": "the",
+        "start": 2.14,
+        "end": 2.46
+      },
+      {
+        "word": "singularity,",
+        "start": 2.46,
+        "end": 3.28
+      },
+      {
+        "word": "our",
+        "start": 3.62,
+        "end": 3.84
+      },
+      {
+        "word": "current",
+        "start": 3.84,
+        "end": 4.2
+      },
+      {
+        "word": "understanding",
+        "start": 4.2,
+        "end": 4.74
+      },
+      {
+        "word": "of",
+        "start": 4.74,
+        "end": 5.02
+      },
+      {
+        "word": "time",
+        "start": 5.02,
+        "end": 5.38
+      },
+      {
+        "word": "and",
+        "start": 5.38,
+        "end": 5.62
+      },
+      {
+        "word": "space",
+        "start": 5.62,
+        "end": 5.92
+      },
+      {
+        "word": "fails.",
+        "start": 5.92,
+        "end": 6.42
+      },
+      {
+        "word": "It",
+        "start": 7.14,
+        "end": 7.26
+      },
+      {
+        "word": "remains",
+        "start": 7.26,
+        "end": 7.58
+      },
+      {
+        "word": "a",
+        "start": 7.58,
+        "end": 7.86
+      },
+      {
+        "word": "realm",
+        "start": 7.86,
+        "end": 8.2
+      },
+      {
+        "word": "of",
+        "start": 8.2,
+        "end": 8.4
+      },
+      {
+        "word": "pure,",
+        "start": 8.4,
+        "end": 8.82
+      },
+      {
+        "word": "unproven",
+        "start": 9.22,
+        "end": 9.9
+      },
+      {
+        "word": "physics",
+        "start": 9.9,
+        "end": 10.2
+      },
+      {
+        "word": "theory.",
+        "start": 10.2,
+        "end": 10.66
+      }
+    ]
+  },
+  {
+    "scene_id": 11,
+    "audio_file": "scene_11.wav",
+    "duration": 10.35,
+    "words": [
+      {
+        "word": "Hawking",
+        "start": 0.0,
+        "end": 0.76
+      },
+      {
+        "word": "radiation",
+        "start": 0.76,
+        "end": 1.16
+      },
+      {
+        "word": "suggests",
+        "start": 1.16,
+        "end": 1.82
+      },
+      {
+        "word": "black",
+        "start": 1.82,
+        "end": 2.26
+      },
+      {
+        "word": "holes",
+        "start": 2.26,
+        "end": 2.72
+      },
+      {
+        "word": "slowly",
+        "start": 2.72,
+        "end": 3.34
+      },
+      {
+        "word": "evaporate",
+        "start": 3.34,
+        "end": 4.12
+      },
+      {
+        "word": "over",
+        "start": 4.12,
+        "end": 4.34
+      },
+      {
+        "word": "vast",
+        "start": 4.34,
+        "end": 4.76
+      },
+      {
+        "word": "time",
+        "start": 4.76,
+        "end": 5.06
+      },
+      {
+        "word": "scales.",
+        "start": 5.06,
+        "end": 5.5
+      },
+      {
+        "word": "However,",
+        "start": 6.24,
+        "end": 6.6
+      },
+      {
+        "word": "this",
+        "start": 6.96,
+        "end": 7.06
+      },
+      {
+        "word": "process",
+        "start": 7.06,
+        "end": 7.48
+      },
+      {
+        "word": "takes",
+        "start": 7.48,
+        "end": 7.94
+      },
+      {
+        "word": "an",
+        "start": 7.94,
+        "end": 8.14
+      },
+      {
+        "word": "incredibly",
+        "start": 8.14,
+        "end": 8.62
+      },
+      {
+        "word": "long",
+        "start": 8.62,
+        "end": 9.14
+      },
+      {
+        "word": "time.",
+        "start": 9.14,
+        "end": 9.62
+      }
+    ]
+  },
+  {
+    "scene_id": 12,
+    "audio_file": "scene_12.wav",
+    "duration": 9.175,
+    "words": [
+      {
+        "word": "So",
+        "start": 0.0,
+        "end": 0.56
+      },
+      {
+        "word": "if",
+        "start": 0.56,
+        "end": 0.74
+      },
+      {
+        "word": "you",
+        "start": 0.74,
+        "end": 0.86
+      },
+      {
+        "word": "fell",
+        "start": 0.86,
+        "end": 1.08
+      },
+      {
+        "word": "in",
+        "start": 1.08,
+        "end": 1.38
+      },
+      {
+        "word": "the",
+        "start": 1.38,
+        "end": 1.9
+      },
+      {
+        "word": "journey",
+        "start": 1.9,
+        "end": 2.22
+      },
+      {
+        "word": "would",
+        "start": 2.22,
+        "end": 2.44
+      },
+      {
+        "word": "end",
+        "start": 2.44,
+        "end": 2.82
+      },
+      {
+        "word": "in",
+        "start": 2.82,
+        "end": 3.06
+      },
+      {
+        "word": "ultimate",
+        "start": 3.06,
+        "end": 3.5
+      },
+      {
+        "word": "compression",
+        "start": 3.5,
+        "end": 4.18
+      },
+      {
+        "word": "the",
+        "start": 4.18,
+        "end": 5.04
+      },
+      {
+        "word": "universe",
+        "start": 5.04,
+        "end": 5.44
+      },
+      {
+        "word": "would",
+        "start": 5.44,
+        "end": 5.74
+      },
+      {
+        "word": "effectively",
+        "start": 5.74,
+        "end": 6.22
+      },
+      {
+        "word": "consume",
+        "start": 6.22,
+        "end": 6.8
+      },
+      {
+        "word": "all",
+        "start": 6.8,
+        "end": 7.28
+      },
+      {
+        "word": "matter",
+        "start": 7.28,
+        "end": 7.66
+      },
+      {
+        "word": "you",
+        "start": 7.66,
+        "end": 7.86
+      },
+      {
+        "word": "contained",
+        "start": 7.86,
+        "end": 8.26
+      }
+    ]
+  },
+  {
+    "scene_id": 13,
+    "audio_file": "scene_13.wav",
+    "duration": 9.7,
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "journey",
+        "start": 0.48,
+        "end": 0.82
+      },
+      {
+        "word": "into",
+        "start": 0.82,
+        "end": 1.14
+      },
+      {
+        "word": "the",
+        "start": 1.14,
+        "end": 1.3
+      },
+      {
+        "word": "black",
+        "start": 1.3,
+        "end": 1.54
+      },
+      {
+        "word": "hole",
+        "start": 1.54,
+        "end": 1.9
+      },
+      {
+        "word": "is",
+        "start": 1.9,
+        "end": 2.3
+      },
+      {
+        "word": "a",
+        "start": 2.3,
+        "end": 2.42
+      },
+      {
+        "word": "profound",
+        "start": 2.42,
+        "end": 2.92
+      },
+      {
+        "word": "test",
+        "start": 2.92,
+        "end": 3.38
+      },
+      {
+        "word": "of",
+        "start": 3.38,
+        "end": 3.7
+      },
+      {
+        "word": "physical",
+        "start": 3.7,
+        "end": 4.06
+      },
+      {
+        "word": "limits.",
+        "start": 4.06,
+        "end": 4.6
+      },
+      {
+        "word": "It",
+        "start": 5.06,
+        "end": 5.36
+      },
+      {
+        "word": "pushes",
+        "start": 5.36,
+        "end": 5.66
+      },
+      {
+        "word": "the",
+        "start": 5.66,
+        "end": 5.94
+      },
+      {
+        "word": "boundaries",
+        "start": 5.94,
+        "end": 6.44
+      },
+      {
+        "word": "of",
+        "start": 6.44,
+        "end": 6.76
+      },
+      {
+        "word": "what",
+        "start": 6.76,
+        "end": 6.92
+      },
+      {
+        "word": "we",
+        "start": 6.92,
+        "end": 7.08
+      },
+      {
+        "word": "currently",
+        "start": 7.08,
+        "end": 7.46
+      },
+      {
+        "word": "understand",
+        "start": 7.46,
+        "end": 8.14
+      },
+      {
+        "word": "about",
+        "start": 8.14,
+        "end": 8.36
+      },
+      {
+        "word": "reality.",
+        "start": 8.36,
+        "end": 8.94
+      }
+    ]
+  },
+  {
+    "scene_id": 14,
+    "audio_file": "scene_14.wav",
+    "duration": 11.15,
+    "words": [
+      {
+        "word": "The",
+        "start": 0.0,
+        "end": 0.48
+      },
+      {
+        "word": "final",
+        "start": 0.48,
+        "end": 0.9
+      },
+      {
+        "word": "fate",
+        "start": 0.9,
+        "end": 1.2
+      },
+      {
+        "word": "of",
+        "start": 1.2,
+        "end": 1.34
+      },
+      {
+        "word": "matter",
+        "start": 1.34,
+        "end": 1.68
+      },
+      {
+        "word": "near",
+        "start": 1.68,
+        "end": 1.94
+      },
+      {
+        "word": "these",
+        "start": 1.94,
+        "end": 2.22
+      },
+      {
+        "word": "cosmic",
+        "start": 2.22,
+        "end": 2.74
+      },
+      {
+        "word": "giants",
+        "start": 2.74,
+        "end": 3.28
+      },
+      {
+        "word": "remains",
+        "start": 3.28,
+        "end": 4.0
+      },
+      {
+        "word": "one",
+        "start": 4.0,
+        "end": 4.44
+      },
+      {
+        "word": "of",
+        "start": 4.44,
+        "end": 4.56
+      },
+      {
+        "word": "science's",
+        "start": 4.56,
+        "end": 5.24
+      },
+      {
+        "word": "deepest",
+        "start": 5.24,
+        "end": 5.6
+      },
+      {
+        "word": "mysteries.",
+        "start": 5.6,
+        "end": 6.22
+      },
+      {
+        "word": "What",
+        "start": 6.98,
+        "end": 7.16
+      },
+      {
+        "word": "other",
+        "start": 7.16,
+        "end": 7.44
+      },
+      {
+        "word": "incredible",
+        "start": 7.44,
+        "end": 8.0
+      },
+      {
+        "word": "secrets",
+        "start": 8.0,
+        "end": 8.52
+      },
+      {
+        "word": "are",
+        "start": 8.52,
+        "end": 8.82
+      },
+      {
+        "word": "hidden",
+        "start": 8.82,
+        "end": 9.08
+      },
+      {
+        "word": "out",
+        "start": 9.08,
+        "end": 9.34
+      },
+      {
+        "word": "there",
+        "start": 9.34,
+        "end": 9.6
+      },
+      {
+        "word": "in",
+        "start": 9.6,
+        "end": 9.74
+      },
+      {
+        "word": "the",
+        "start": 9.74,
+        "end": 9.84
+      },
+      {
+        "word": "cosmos?",
+        "start": 9.84,
+        "end": 10.24
+      }
+    ]
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What If Bees Went Extinct? | What If #6",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#bees",
+    "#nature",
+    "#foodcrisis",
+    "#science"
+  ],
+  "tags": "what if, bees extinction, pollination, food supply, agriculture, ecosystem",
+  "cover": "THE SILENT EXTINCTION",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#Bees",
+    "#FoodTok",
+    "#Science",
+    "#Nature"
+  ],
+  "thumbnail": {
+    "text": "WHAT IF BEES DISAPPEARED?",
+    "image_prompt": "Vertical 9:16 photorealistic nature documentary close-up of a single honeybee on a wilting flower, empty meadow behind it, dramatic golden light, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 6,
+      "narration": "Imagine every bee on Earth vanishing overnight. The quiet world changes instantly. What would happen to our world?",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary close-up of a single honeybee resting on a vibrant wildflower at golden hour, soft blurred meadow background, shallow depth of field, cinematic lighting, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the bee",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 7,
+      "narration": "Pollination is a vital, silent service. Bees facilitate the reproduction of countless plants. They are nature's essential workers.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary wide shot of a lush, colorful field of wildflowers teeming with various insects, bright sunny day, deep focus, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "smooth pan across the field",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 8,
+      "narration": "Many staple crops rely on this help. Apples, almonds, and berries need bees to thrive. Without them, harvests would plummet.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary close-up of an apple tree laden with fruit, but some blossoms appear faded and unpollinated, overcast lighting, high detail, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the fruit",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 8,
+      "narration": "Scientists suggest food availability would drop sharply. Our diet would become severely limited. Certain vegetables might survive without pollination.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary shot of a barren, dry agricultural field under a harsh sky, emphasizing lack of life, high contrast, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the field",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 8,
+      "narration": "This scarcity would drive food prices soaring. Grocery bills would become astronomical. Affordability for most people would vanish.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary extreme close-up on a stack of increasingly high, empty grocery shelves, dramatic shadows, cold blue light, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow lateral scan across the shelves",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 7,
+      "narration": "Beyond food, ecosystem stability suffers. Plant diversity would shrink dramatically. The entire food web would begin to unravel.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary visualization of a complex food web graph decaying, colors fading from vibrant to gray, abstract background, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the decaying web",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 7,
+      "narration": "Wild plant populations would decline rapidly. This impacts wildlife that depends on them. Bird and small mammal populations would also suffer.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary scene of a sparse, brown forest, few birds visible, muted color palette, low angle shot, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan through the sparse woods",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 7,
+      "narration": "Human reliance on these resources grows. We would need massive, complex technological fixes. Large-scale farming would face unprecedented challenges.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary image of massive, futuristic indoor vertical farms under bright artificial lights, contrasting with surrounding decay, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the technology",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 7,
+      "narration": "Could synthetic pollination replace them? Perhaps, but it is not yet scaled. The complexity of natural interaction is hard to replicate.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary shot of a complex piece of robotic pollination equipment interacting with a flower, highly detailed, laboratory setting, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "smooth side tracking shot",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 7,
+      "narration": "The immediate impact would be devastating. It would reshape global economies quickly. Society would adapt, or it might fracture.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary montage of global cities looking stressed, muted colors, high angle shot, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the city view",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 7,
+      "narration": "We must protect these tiny creatures. Their role is far beyond simple pollination. They are threads in the web of life itself.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "hopeful"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary close-up of a healthy bee buzzing near a bright, perfect flower, vibrant colors, strong sunlight, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the bee",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 7,
+      "narration": "The real question remains unanswered. Can we reverse this silent crisis? What other species are at risk?",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary deep focus image of a vast, healthy, diverse meadow teeming with pollinators, soft morning light, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the healthy meadow",
+        "transition": "cut"
+      }
+    }
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 90
+  }
+}

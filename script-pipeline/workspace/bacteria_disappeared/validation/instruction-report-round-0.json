@@ -1,0 +1,45 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "duration_seconds field missing in all scenes",
+      "explanation": "Expected: each scene has a positive duration_seconds value that contributes to the total video duration. Actual: all 16 scenes are missing the duration_seconds field, so no scene duration can be calculated.",
+      "suggested_correction": "Add a positive duration_seconds value to each scene, ensuring the sum of all durations equals 136 seconds.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "total narration word count is below target",
+      "explanation": "Expected: narration should be close to the target word count of 340. Actual: the script contains only 242 words, which is 98 words short of the target.",
+      "suggested_correction": "Expand the narration to reach approximately 340 words by adding detail or elaborating on existing points, while maintaining a natural, TTS-friendly tone.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "scene duration does not match target duration",
+      "explanation": "Expected: the total duration of all scenes should equal 136 seconds. Actual: no duration_seconds values are provided, so the total cannot be calculated. The estimated duration from stats is 96.8 seconds, which is 39.2 seconds short of the target.",
+      "suggested_correction": "Assign duration_seconds values to each scene such that their sum is exactly 136 seconds, based on the scene structure and pacing.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 3,
+    "critical": 0,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 0
+  }
+}

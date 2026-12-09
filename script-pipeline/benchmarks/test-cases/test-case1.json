@@ -1,0 +1,15 @@
+{
+  "test_id": "001",
+  "topic": "What if the Moon disappeared?",
+  "category": "space-science",
+  "target_audience": "general",
+  "video_format": "short",
+  "tone": "cinematic-documentary",
+  "requirements": [
+    "Use scientifically accurate explanations",
+    "Create an engaging opening hook",
+    "Generate image and video prompts for every scene",
+    "Do not include text in generated visual prompts"
+  ],
+  "reference_sources": []
+}

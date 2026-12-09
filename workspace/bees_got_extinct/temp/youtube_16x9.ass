@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.56,Default,,0,0,0,,What if every be on earth
+Dialogue: 0,0:00:01.56,0:00:02.48,Default,,0,0,0,,vanished tomorrow?
+Dialogue: 0,0:00:03.30,0:00:05.80,Default,,0,0,0,,Over 75 % of the world's
+Dialogue: 0,0:00:05.80,0:00:08.96,Default,,0,0,0,,flowering plants rely on pollinators like
+Dialogue: 0,0:00:08.96,0:00:09.98,Default,,0,0,0,,bees to reproduce.
+Dialogue: 0,0:00:11.00,0:00:13.56,Default,,0,0,0,,Without them, grocery shelves would quickly
+Dialogue: 0,0:00:13.56,0:00:16.42,Default,,0,0,0,,lose apples, almonds, berries, and coffee.
+Dialogue: 0,0:00:17.18,0:00:19.46,Default,,0,0,0,,Staple grains, like wheat and rice,
+Dialogue: 0,0:00:19.91,0:00:22.55,Default,,0,0,0,,use wind pollination, so humans would
+Dialogue: 0,0:00:22.55,0:00:23.66,Default,,0,0,0,,not starve immediately.
+Dialogue: 0,0:00:24.58,0:00:27.30,Default,,0,0,0,,However, global diets would collapse into
+Dialogue: 0,0:00:27.30,0:00:31.00,Default,,0,0,0,,bland carbs, triggering severe vitamin deficiencies
+Dialogue: 0,0:00:31.00,0:00:32.92,Default,,0,0,0,,and skyrocketing food prices.
+Dialogue: 0,0:00:33.75,0:00:37.39,Default,,0,0,0,,Wild ecosystems would unravel next, starving
+Dialogue: 0,0:00:37.39,0:00:40.07,Default,,0,0,0,,birds, small mammals, and the predators
+Dialogue: 0,0:00:40.07,0:00:40.87,Default,,0,0,0,,that hunt them.
+Dialogue: 0,0:00:41.55,0:00:43.53,Default,,0,0,0,,Tiny wings hold up our entire
+Dialogue: 0,0:00:43.53,0:00:46.19,Default,,0,0,0,,food web, lose the bees, and
+Dialogue: 0,0:00:46.19,0:00:47.83,Default,,0,0,0,,the whole world feels the sting.

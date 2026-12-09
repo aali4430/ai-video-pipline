@@ -1,0 +1,54 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The narration word count is 352, exceeding the target of 225 words.",
+      "explanation": "Expected: narration should be close to 225 words. Actual: the total narration is 352 words, which is significantly over the target. This violates the word count requirement specified in the original input.",
+      "suggested_correction": "Reduce the total narration to approximately 225 words by trimming redundant or elaborative sentences, ensuring the content remains accurate and focused on the requested topic.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The supported motions are 'NOT CONFIGURED' in the pipeline rules.",
+      "explanation": "Expected: every video_prompt.motion must be one of the supported motions. Actual: the pipeline rules state that supported motions are not configured, making it impossible to verify motion compatibility. This introduces a production risk and violates the visual and production compliance rule.",
+      "suggested_correction": "Either configure the supported motions in the pipeline settings or exclude any motion specifications from the video_prompt until supported motions are defined.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 3,
+      "severity": "major",
+      "claim": "Scene 3 narration exceeds the maximum scene word limit of 40 words.",
+      "explanation": "Expected: each scene's narration should have between 6 and 40 words. Actual: scene 3 has 46 words, which exceeds the maximum allowed limit. This violates the sentence-length rule for TTS compatibility.",
+      "suggested_correction": "Shorten the narration in scene 3 to within the 40-word limit while preserving the core message and maintaining clarity and flow.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-004",
+      "scene_id": 6,
+      "severity": "major",
+      "claim": "Scene 6 narration exceeds the maximum scene word limit of 40 words.",
+      "explanation": "Expected: each scene's narration should have between 6 and 40 words. Actual: scene 6 has 41 words, which exceeds the maximum allowed limit. This violates the sentence-length rule for TTS compatibility.",
+      "suggested_correction": "Shorten the narration in scene 6 to within the 40-word limit while preserving the core message and maintaining clarity and flow.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 4,
+    "critical": 0,
+    "major": 4,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 3
+  }
+}

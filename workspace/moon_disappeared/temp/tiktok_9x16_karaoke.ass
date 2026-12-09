@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.98,Default,,0,0,0,,{\kf46}THE {\kf26}MOON {\kf26}JUST
+Dialogue: 0,0:00:00.98,0:00:02.48,Default,,0,0,0,,{\kf38}VANISHED {\kf42}TONIGHT. {\kf28}HERE
+Dialogue: 0,0:00:02.48,0:00:03.18,Default,,0,0,0,,{\kf18}IS {\kf18}WHAT {\kf34}HAPPENS
+Dialogue: 0,0:00:03.18,0:00:03.54,Default,,0,0,0,,{\kf36}NEXT.
+Dialogue: 0,0:00:04.25,0:00:05.61,Default,,0,0,0,,{\kf68}OCEAN {\kf46}TIDES {\kf22}SHRINK
+Dialogue: 0,0:00:05.61,0:00:06.49,Default,,0,0,0,,{\kf22}TO {\kf32}ROUGHLY {\kf34}ONE
+Dialogue: 0,0:00:06.49,0:00:07.07,Default,,0,0,0,,{\kf28}-THIRD {\kf18}OF {\kf12}THEIR
+Dialogue: 0,0:00:07.07,0:00:07.43,Default,,0,0,0,,{\kf36}SIZE.
+Dialogue: 0,0:00:08.20,0:00:09.90,Default,,0,0,0,,{\kf80}COASTAL {\kf46}WILDLIFE {\kf44}THAT
+Dialogue: 0,0:00:09.90,0:00:11.06,Default,,0,0,0,,{\kf32}DEPENDS {\kf26}ON {\kf58}TIDES
+Dialogue: 0,0:00:11.06,0:00:12.16,Default,,0,0,0,,{\kf44}STARTS {\kf26}TO {\kf40}STRUGGLE.
+Dialogue: 0,0:00:12.88,0:00:14.07,Default,,0,0,0,,{\kf68}NIGHTS {\kf24}TURN {\kf28}MUCH
+Dialogue: 0,0:00:14.07,0:00:14.50,Default,,0,0,0,,{\kf42}DARKER.
+Dialogue: 0,0:00:15.22,0:00:16.43,Default,,0,0,0,,{\kf58}OVER {\kf36}MILLIONS {\kf26}OF
+Dialogue: 0,0:00:16.43,0:00:17.82,Default,,0,0,0,,{\kf34}YEARS, {\kf42}EARTH'S {\kf18}TILT
+Dialogue: 0,0:00:17.82,0:00:18.54,Default,,0,0,0,,{\kf24}COULD {\kf28}BEGIN {\kf20}TO
+Dialogue: 0,0:00:18.54,0:00:19.70,Default,,0,0,0,,{\kf52}WOBBLE {\kf46}AND {\kf18}THAT
+Dialogue: 0,0:00:19.70,0:00:20.59,Default,,0,0,0,,{\kf16}WOULD {\kf54}SCRAMBLE {\kf18}THE
+Dialogue: 0,0:00:20.59,0:00:20.96,Default,,0,0,0,,{\kf38}SEASONS.
+Dialogue: 0,0:00:21.80,0:00:22.84,Default,,0,0,0,,{\kf50}OUR {\kf32}DAYS {\kf22}WOULD
+Dialogue: 0,0:00:22.84,0:00:23.76,Default,,0,0,0,,{\kf28}ALSO {\kf28}STOP {\kf36}GETTING
+Dialogue: 0,0:00:23.76,0:00:25.10,Default,,0,0,0,,{\kf42}LONGER {\kf70}BECAUSE {\kf22}THE
+Dialogue: 0,0:00:25.10,0:00:25.80,Default,,0,0,0,,{\kf30}MOON {\kf22}IS {\kf18}WHAT
+Dialogue: 0,0:00:25.80,0:00:27.04,Default,,0,0,0,,{\kf32}SLOWS {\kf68}EARTH'S {\kf24}SPIN.
+Dialogue: 0,0:00:27.77,0:00:28.79,Default,,0,0,0,,{\kf48}THE {\kf28}SKY {\kf26}WOULD
+Dialogue: 0,0:00:28.79,0:00:29.45,Default,,0,0,0,,{\kf26}NEVER {\kf26}LOOK {\kf14}THE
+Dialogue: 0,0:00:29.45,0:00:30.71,Default,,0,0,0,,{\kf26}SAME {\kf34}AGAIN, {\kf22}AND
+Dialogue: 0,0:00:30.71,0:00:31.38,Default,,0,0,0,,{\kf16}THAT {\kf16}IS {\kf34}ONLY
+Dialogue: 0,0:00:31.38,0:00:31.85,Default,,0,0,0,,{\kf20}THE {\kf28}START.

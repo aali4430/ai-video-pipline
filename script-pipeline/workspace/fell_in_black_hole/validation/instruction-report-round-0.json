@@ -1,0 +1,90 @@
+{
+  "pipeline_id": "pipeline-ministral-3-8b-q4",
+  "validation_type": "instruction",
+  "status": "FAIL",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "critical",
+      "claim": "Missing required root object fields",
+      "explanation": "Expected: root object must include `schema_version`, `project_id`, `title`, `hashtags`, `tags`, `cover`, `tiktok-hashtags`, `video`, and `thumbnail`. Actual: `cover`, `thumbnail`, and `video` fields are missing from the root object.",
+      "suggested_correction": "Add the missing root-level fields with appropriate values.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "critical",
+      "claim": "Missing `duration_seconds` in all scenes",
+      "explanation": "Expected: each scene must include a `duration_seconds` field. Actual: all scenes lack this field.",
+      "suggested_correction": "Add `duration_seconds` to each scene, ensuring the total sums to 136 seconds.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 0,
+      "severity": "critical",
+      "claim": "Missing `video` field in root object",
+      "explanation": "Expected: root object must include a `video` field with `format`, `aspect_ratio`, and `target_duration_seconds`. Actual: `video` field is missing.",
+      "suggested_correction": "Add the `video` field with required properties.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-004",
+      "scene_id": 0,
+      "severity": "critical",
+      "claim": "Missing `thumbnail` field in root object",
+      "explanation": "Expected: root object must include a `thumbnail` field with `text` and `image_prompt`. Actual: `thumbnail` field is missing.",
+      "suggested_correction": "Add the `thumbnail` field with required properties.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-005",
+      "scene_id": 0,
+      "severity": "critical",
+      "claim": "Missing `cover` field in root object",
+      "explanation": "Expected: root object must include a `cover` field. Actual: `cover` field is missing.",
+      "suggested_correction": "Add the `cover` field with an appropriate value.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-006",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "Incorrect `video_prompt.camera_movement` field name",
+      "explanation": "Expected: `camera_movement` (not `camera_motion`). Actual: Scene 2 has `camera_motion` instead of `camera_movement`.",
+      "suggested_correction": "Correct the field name to `camera_movement` in scene 2.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-007",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "Word count and duration off target",
+      "explanation": "Expected: narration should be ~340 words and total scene duration should be 136 seconds. Actual: narration is 108 words and total duration is estimated at 43.2 seconds.",
+      "suggested_correction": "Expand narration to ~340 words and distribute scene durations appropriately.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-008",
+      "scene_id": 9,
+      "severity": "major",
+      "claim": "Scene 9 narration is too short",
+      "explanation": "Expected: each scene should have narration between 6 and 40 words. Actual: Scene 9 has only 5 words.",
+      "suggested_correction": "Expand scene 9 narration to meet the word count requirement.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 8,
+    "critical": 5,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "ministral-3:8b-instruct-2512-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 0
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "round": 0,
+  "needs_revision": true,
+  "counts": {
+    "critical": 16,
+    "major": 3,
+    "minor": 0
+  },
+  "qa_passed": false,
+  "blocking": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"duration_seconds field missing in all scenes\": Expected: each scene has a positive duration_seconds value that contributes to the total video duration. Actual: all 16 scenes are missing the duration_seconds field, so no scene duration can be calculated.",
+      "suggested_fix": "Add a positive duration_seconds value to each scene, ensuring the sum of all durations equals 136 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"total narration word count is below target\": Expected: narration should be close to the target word count of 340. Actual: the script contains only 242 words, which is 98 words short of the target.",
+      "suggested_fix": "Expand the narration to reach approximately 340 words by adding detail or elaborating on existing points, while maintaining a natural, TTS-friendly tone."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"scene duration does not match target duration\": Expected: the total duration of all scenes should equal 136 seconds. Actual: no duration_seconds values are provided, so the total cannot be calculated. The estimated duration from stats is 96.8 seconds, which is 39.2 seconds short of the target.",
+      "suggested_fix": "Assign duration_seconds values to each scene such that their sum is exactly 136 seconds, based on the scene structure and pacing."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": 1,
+      "description": "Scene 1: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": 2,
+      "description": "Scene 2: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-3",
+      "severity": "critical",
+      "scene_id": 3,
+      "description": "Scene 3: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-4",
+      "severity": "critical",
+      "scene_id": 4,
+      "description": "Scene 4: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-5",
+      "severity": "critical",
+      "scene_id": 5,
+      "description": "Scene 5: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-6",
+      "severity": "critical",
+      "scene_id": 6,
+      "description": "Scene 6: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-7",
+      "severity": "critical",
+      "scene_id": 7,
+      "description": "Scene 7: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-8",
+      "severity": "critical",
+      "scene_id": 8,
+      "description": "Scene 8: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-9",
+      "severity": "critical",
+      "scene_id": 9,
+      "description": "Scene 9: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-10",
+      "severity": "critical",
+      "scene_id": 10,
+      "description": "Scene 10: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-11",
+      "severity": "critical",
+      "scene_id": 11,
+      "description": "Scene 11: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-12",
+      "severity": "critical",
+      "scene_id": 12,
+      "description": "Scene 12: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-13",
+      "severity": "critical",
+      "scene_id": 13,
+      "description": "Scene 13: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-14",
+      "severity": "critical",
+      "scene_id": 14,
+      "description": "Scene 14: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-15",
+      "severity": "critical",
+      "scene_id": 15,
+      "description": "Scene 15: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-16",
+      "severity": "critical",
+      "scene_id": 16,
+      "description": "Scene 16: duration_seconds must be a positive number",
+      "suggested_fix": null
+    }
+  ],
+  "issues": [
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"duration_seconds field missing in all scenes\": Expected: each scene has a positive duration_seconds value that contributes to the total video duration. Actual: all 16 scenes are missing the duration_seconds field, so no scene duration can be calculated.",
+      "suggested_fix": "Add a positive duration_seconds value to each scene, ensuring the sum of all durations equals 136 seconds."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"total narration word count is below target\": Expected: narration should be close to the target word count of 340. Actual: the script contains only 242 words, which is 98 words short of the target.",
+      "suggested_fix": "Expand the narration to reach approximately 340 words by adding detail or elaborating on existing points, while maintaining a natural, TTS-friendly tone."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"scene duration does not match target duration\": Expected: the total duration of all scenes should equal 136 seconds. Actual: no duration_seconds values are provided, so the total cannot be calculated. The estimated duration from stats is 96.8 seconds, which is 39.2 seconds short of the target.",
+      "suggested_fix": "Assign duration_seconds values to each scene such that their sum is exactly 136 seconds, based on the scene structure and pacing."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": 1,
+      "description": "Scene 1: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-2",
+      "severity": "critical",
+      "scene_id": 2,
+      "description": "Scene 2: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-3",
+      "severity": "critical",
+      "scene_id": 3,
+      "description": "Scene 3: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-4",
+      "severity": "critical",
+      "scene_id": 4,
+      "description": "Scene 4: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-5",
+      "severity": "critical",
+      "scene_id": 5,
+      "description": "Scene 5: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-6",
+      "severity": "critical",
+      "scene_id": 6,
+      "description": "Scene 6: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-7",
+      "severity": "critical",
+      "scene_id": 7,
+      "description": "Scene 7: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-8",
+      "severity": "critical",
+      "scene_id": 8,
+      "description": "Scene 8: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-9",
+      "severity": "critical",
+      "scene_id": 9,
+      "description": "Scene 9: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-10",
+      "severity": "critical",
+      "scene_id": 10,
+      "description": "Scene 10: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-11",
+      "severity": "critical",
+      "scene_id": 11,
+      "description": "Scene 11: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-12",
+      "severity": "critical",
+      "scene_id": 12,
+      "description": "Scene 12: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-13",
+      "severity": "critical",
+      "scene_id": 13,
+      "description": "Scene 13: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-14",
+      "severity": "critical",
+      "scene_id": 14,
+      "description": "Scene 14: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-15",
+      "severity": "critical",
+      "scene_id": 15,
+      "description": "Scene 15: duration_seconds must be a positive number",
+      "suggested_fix": null
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-16",
+      "severity": "critical",
+      "scene_id": 16,
+      "description": "Scene 16: duration_seconds must be a positive number",
+      "suggested_fix": null
+    }
+  ]
+}

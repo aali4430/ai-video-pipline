@@ -1,0 +1,71 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.62,Default,,0,0,0,,{\kf52}What {\kf12}if {\kf14}you {\kf16}could {\kf44}travel {\kf24}at
+Dialogue: 0,0:00:01.62,0:00:04.10,Default,,0,0,0,,{\kf62}99 {\kf74}.9 {\kf36}percent {\kf18}of {\kf20}light {\kf38}speed
+Dialogue: 0,0:00:04.10,0:00:06.80,Default,,0,0,0,,{\kf90}your {\kf40}journey {\kf42}becomes {\kf18}a {\kf38}voyage {\kf42}through
+Dialogue: 0,0:00:06.80,0:00:07.94,Default,,0,0,0,,{\kf64}impossible {\kf50}physics?
+Dialogue: 0,0:00:08.75,0:00:11.83,Default,,0,0,0,,{\kf56}This {\kf40}speed {\kf20}is {\kf56}incredibly {\kf60}fast. {\kf8}It
+Dialogue: 0,0:00:11.83,0:00:14.01,Default,,0,0,0,,{\kf14}is {\kf28}nearly {\kf28}the {\kf48}ultimate {\kf52}cosmic {\kf48}limit.
+Dialogue: 0,0:00:14.63,0:00:17.75,Default,,0,0,0,,{\kf58}Einstein's {\kf32}special {\kf74}relativity {\kf72}governs {\kf18}this {\kf58}entire
+Dialogue: 0,0:00:17.75,0:00:18.33,Default,,0,0,0,,{\kf58}scenario.
+Dialogue: 0,0:00:19.18,0:00:21.28,Default,,0,0,0,,{\kf46}The {\kf28}first {\kf34}strange {\kf38}effect {\kf30}is {\kf34}time
+Dialogue: 0,0:00:21.28,0:00:24.09,Default,,0,0,0,,{\kf64}dilation. {\kf34}Time {\kf32}itself {\kf36}slows {\kf48}down {\kf22}for
+Dialogue: 0,0:00:24.09,0:00:26.66,Default,,0,0,0,,{\kf20}you. {\kf46}External {\kf42}observers {\kf50}see {\kf16}your {\kf32}clock
+Dialogue: 0,0:00:26.66,0:00:28.54,Default,,0,0,0,,{\kf44}moving {\kf30}much {\kf40}slower {\kf24}than {\kf20}their {\kf30}own.
+Dialogue: 0,0:00:29.27,0:00:31.11,Default,,0,0,0,,{\kf52}If {\kf10}you {\kf42}traveled {\kf26}for {\kf18}what {\kf36}feels
+Dialogue: 0,0:00:31.11,0:00:33.35,Default,,0,0,0,,{\kf30}like {\kf34}only {\kf16}a {\kf16}few {\kf42}years, {\kf30}decades
+Dialogue: 0,0:00:33.35,0:00:35.94,Default,,0,0,0,,{\kf38}could {\kf32}pass {\kf28}back {\kf38}home. {\kf18}This {\kf34}difference
+Dialogue: 0,0:00:35.94,0:00:37.84,Default,,0,0,0,,{\kf36}between {\kf22}your {\kf38}time {\kf22}and {\kf36}theirs {\kf36}is
+Dialogue: 0,0:00:37.84,0:00:39.94,Default,,0,0,0,,{\kf54}profound {\kf40}and {\kf66}absolutely {\kf50}real.
+Dialogue: 0,0:00:40.67,0:00:43.85,Default,,0,0,0,,{\kf70}Another {\kf42}bizarre {\kf62}consequence {\kf44}is {\kf34}length {\kf66}contraction.
+Dialogue: 0,0:00:44.65,0:00:46.67,Default,,0,0,0,,{\kf46}Distances {\kf30}in {\kf14}your {\kf44}direction {\kf20}of {\kf48}travel
+Dialogue: 0,0:00:46.67,0:00:49.31,Default,,0,0,0,,{\kf40}appear {\kf16}to {\kf30}shrink. {\kf14}The {\kf48}entire {\kf44}universe
+Dialogue: 0,0:00:49.31,0:00:50.81,Default,,0,0,0,,{\kf42}seems {\kf20}to {\kf34}compress {\kf32}for {\kf22}you.
+Dialogue: 0,0:00:51.45,0:00:53.87,Default,,0,0,0,,{\kf98}Galaxies {\kf28}ahead {\kf28}appear {\kf50}closer {\kf24}than {\kf14}they
+Dialogue: 0,0:00:53.87,0:00:56.09,Default,,0,0,0,,{\kf22}should {\kf24}be. {\kf10}The {\kf56}vastness {\kf14}of {\kf34}space
+Dialogue: 0,0:00:56.09,0:00:58.65,Default,,0,0,0,,{\kf50}is {\kf40}warped {\kf20}by {\kf22}your {\kf54}incredible {\kf70}velocity.
+Dialogue: 0,0:00:59.35,0:01:01.59,Default,,0,0,0,,{\kf18}This {\kf46}warping {\kf44}creates {\kf24}a {\kf44}powerful {\kf48}visual
+Dialogue: 0,0:01:01.59,0:01:02.79,Default,,0,0,0,,{\kf58}illusion {\kf26}of {\kf36}speed.
+Dialogue: 0,0:01:03.55,0:01:07.35,Default,,0,0,0,,{\kf70}Energy {\kf70}requirements {\kf44}become {\kf86}astronomical. {\kf16}To {\kf30}push
+Dialogue: 0,0:01:07.35,0:01:09.39,Default,,0,0,0,,{\kf34}mass {\kf32}this {\kf42}fast {\kf44}demands {\kf22}an {\kf30}amount
+Dialogue: 0,0:01:09.39,0:01:12.47,Default,,0,0,0,,{\kf20}of {\kf46}energy {\kf32}that {\kf46}approaches {\kf58}infinity. {\kf26}This
+Dialogue: 0,0:01:12.47,0:01:14.71,Default,,0,0,0,,{\kf28}is {\kf14}the {\kf44}ultimate {\kf42}hurdle {\kf28}for {\kf68}interstellar
+Dialogue: 0,0:01:14.71,0:01:15.19,Default,,0,0,0,,{\kf48}travel.
+Dialogue: 0,0:01:15.90,0:01:19.10,Default,,0,0,0,,{\kf112}Relativistic {\kf32}mass {\kf56}increase {\kf40}is {\kf26}another {\kf54}factor.
+Dialogue: 0,0:01:19.74,0:01:21.56,Default,,0,0,0,,{\kf12}Your {\kf40}ship's {\kf30}mass {\kf46}appears {\kf22}to {\kf32}grow
+Dialogue: 0,0:01:21.56,0:01:25.08,Default,,0,0,0,,{\kf42}toward {\kf52}infinity. {\kf78}Accelerating {\kf16}it {\kf44}requires {\kf50}ever
+Dialogue: 0,0:01:25.08,0:01:26.30,Default,,0,0,0,,{\kf40}more {\kf20}and {\kf18}more {\kf44}power.
+Dialogue: 0,0:01:27.02,0:01:30.96,Default,,0,0,0,,{\kf78}Also, {\kf10}light {\kf32}itself {\kf52}behaves {\kf50}strangely. {\kf60}Photons
+Dialogue: 0,0:01:30.96,0:01:33.84,Default,,0,0,0,,{\kf34}emitted {\kf54}forward {\kf36}appear {\kf48}blue {\kf46}-shifted. {\kf32}Light
+Dialogue: 0,0:01:33.84,0:01:36.00,Default,,0,0,0,,{\kf40}waves {\kf42}become {\kf58}compressed {\kf32}toward {\kf20}the {\kf24}blue
+Dialogue: 0,0:01:36.00,0:01:36.90,Default,,0,0,0,,{\kf34}end {\kf12}of {\kf8}the {\kf36}spectrum.
+Dialogue: 0,0:01:37.70,0:01:40.90,Default,,0,0,0,,{\kf82}Gamma {\kf32}rays {\kf44}become {\kf32}more {\kf44}intense. {\kf6}The
+Dialogue: 0,0:01:40.90,0:01:45.14,Default,,0,0,0,,{\kf48}environment {\kf54}becomes {\kf64}lethally {\kf50}energetic. {\kf78}Radiation {\kf60}shielding
+Dialogue: 0,0:01:45.14,0:01:47.64,Default,,0,0,0,,{\kf36}becomes {\kf24}an {\kf48}absolute {\kf70}necessity {\kf38}for {\kf34}any
+Dialogue: 0,0:01:47.64,0:01:48.70,Default,,0,0,0,,{\kf50}survival {\kf56}attempt.
+Dialogue: 0,0:01:49.45,0:01:52.23,Default,,0,0,0,,{\kf80}However, {\kf20}reaching {\kf32}that {\kf30}speed {\kf30}is {\kf58}impossible
+Dialogue: 0,0:01:52.23,0:01:55.53,Default,,0,0,0,,{\kf34}for {\kf34}anything {\kf70}possessing {\kf28}mass. {\kf18}Mass {\kf64}requires
+Dialogue: 0,0:01:55.53,0:01:57.69,Default,,0,0,0,,{\kf32}an {\kf44}infinite {\kf40}amount {\kf18}of {\kf42}energy {\kf40}to
+Dialogue: 0,0:01:57.69,0:01:59.21,Default,,0,0,0,,{\kf22}reach {\kf18}the {\kf28}speed {\kf16}of {\kf26}light {\kf42}itself.
+Dialogue: 0,0:01:59.97,0:02:02.03,Default,,0,0,0,,{\kf58}So, {\kf12}while {\kf18}we {\kf24}cannot {\kf48}match {\kf28}light
+Dialogue: 0,0:02:02.03,0:02:04.71,Default,,0,0,0,,{\kf38}speed, {\kf10}we {\kf16}can {\kf36}approach {\kf22}it. {\kf36}Minor
+Dialogue: 0,0:02:04.71,0:02:06.75,Default,,0,0,0,,{\kf40}shifts {\kf32}in {\kf30}time {\kf22}and {\kf36}space {\kf44}become
+Dialogue: 0,0:02:06.75,0:02:09.03,Default,,0,0,0,,{\kf62}noticeable {\kf46}even {\kf20}at {\kf50}fractions {\kf32}of {\kf18}that
+Dialogue: 0,0:02:09.03,0:02:10.29,Default,,0,0,0,,{\kf58}incredible {\kf68}velocity.
+Dialogue: 0,0:02:11.07,0:02:13.85,Default,,0,0,0,,{\kf56}These {\kf52}extreme {\kf32}physics {\kf66}concepts {\kf52}shape {\kf20}our
+Dialogue: 0,0:02:13.85,0:02:16.59,Default,,0,0,0,,{\kf64}understanding {\kf24}of {\kf10}the {\kf42}cosmos. {\kf32}They {\kf40}define
+Dialogue: 0,0:02:16.59,0:02:18.75,Default,,0,0,0,,{\kf30}the {\kf50}absolute {\kf58}boundaries {\kf42}of {\kf22}what {\kf14}is
+Dialogue: 0,0:02:18.75,0:02:20.59,Default,,0,0,0,,{\kf54}physically {\kf60}possible {\kf26}in {\kf12}the {\kf32}universe.
+Dialogue: 0,0:02:21.45,0:02:24.21,Default,,0,0,0,,{\kf50}Could {\kf34}future {\kf72}technology {\kf60}circumvent {\kf20}these {\kf40}rules?
+Dialogue: 0,0:02:24.87,0:02:27.13,Default,,0,0,0,,{\kf32}Perhaps, {\kf18}but {\kf14}for {\kf26}now {\kf40}the {\kf28}speed
+Dialogue: 0,0:02:27.13,0:02:29.27,Default,,0,0,0,,{\kf14}of {\kf26}light {\kf36}remains {\kf38}the {\kf44}ultimate {\kf56}cosmic
+Dialogue: 0,0:02:29.27,0:02:30.95,Default,,0,0,0,,{\kf42}speed {\kf44}limit {\kf24}for {\kf24}all {\kf34}matter.

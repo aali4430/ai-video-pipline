@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if you fell into a black hole? | What If #5",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#blackhole",
+    "#physics",
+    "#space",
+    "#science"
+  ],
+  "tags": "what if, black hole, physics, space, gravity, science",
+  "cover": "DO YOU RETURN?",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#SpaceTok",
+    "#PhysicsTok",
+    "#facts",
+    "#astronomy"
+  ],
+  "thumbnail": {
+    "text": "DO YOU RETURN?",
+    "image_prompt": "Vertical 9:16 photorealistic deep space view of a glowing event horizon with swirling dark matter, starry background, dramatic blue and purple lighting, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 7,
+      "narration": "Imagine stepping toward a black hole without looking back. This is a journey into the ultimate cosmic mystery.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic deep space view of a glowing event horizon with swirling dark matter, starry background, dramatic blue and purple lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in toward the dark sphere",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 8,
+      "narration": "You cross the point where light cannot escape your view. This boundary is known as the event horizon.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic space scene showing a silhouette of a human figure frozen in time near the edge of a black hole, intense gravitational distortion visible, dark void background, space for text at top, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "steady approach to the frozen figure",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 10,
+      "narration": "Time passes differently for you compared to people watching from far away. This phenomenon is called time dilation.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "confused"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic comparison split screen showing a person aging rapidly in space while another watches normally on Earth, contrasting timelines visually represented by speed lines, dark cosmic setting, space for text, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan from Earth view to traveler view",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 10,
+      "narration": "Your body stretches as gravity pulls harder on your feet than your head. This extreme effect is known as tidal forces.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic dramatic rendering of a human figure elongating vertically due to extreme tidal forces, dark space background with visible gravitational distortion lines, high contrast lighting, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull back from stretched figure",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 9,
+      "narration": "The universe itself bends around you, creating a lens of warped light. This warping is a key feature of spacetime.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "mysterious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic abstract visualization of spacetime curvature showing light rays bending around a massive object, vibrant colors in the warped light trails, deep black center, space for text, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the curved light paths",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 8,
+      "narration": "Scientists suggest that you might freeze in time before ever reaching the black hole's center.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic scientific diagram of a black hole with labeled regions for event horizon and singularity, glowing geometric lines representing time dilation effects, clean dark background, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "focus on the event horizon label",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 7,
+      "narration": "Once you cross that boundary, nothing, not even light, can pull you back out again.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic close up of a glowing horizon line with arrows pointing inward showing irreversible path, dark void beyond the line, dramatic rim lighting, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "push into the glowing boundary line",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 9,
+      "narration": "Your body would be ripped apart as you spiral toward the singularity. This process is known as spaghettification.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic microscopic view of atomic structures being stretched and torn apart by invisible forces, chaotic energy particles surrounding a central point, dark background, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull back from disintegrating atoms",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 8,
+      "narration": "The singularity is a point of infinite density where our current understanding of physics breaks down completely.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "mysterious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic abstract representation of infinite density as a blinding white singularity surrounded by swirling chaos, colors fading into darkness, minimalist composition, space for text, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan around the central point",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 9,
+      "narration": "Some advanced theories suggest you might become part of the fabric of space itself, merging with cosmic energy.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "hopeful"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic surreal image of a person blending into geometric star patterns, light threads connecting individual points in space, ethereal glowing atmosphere, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in toward the blending figure",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 7,
+      "narration": "You would not see the end of your journey, but perhaps something entirely new emerging from the void.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "mysterious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic horizon line with a mysterious glowing portal appearing beyond it, starry sky reflecting off a dark surface, sense of discovery and wonder, space for text, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan toward the mysterious portal",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 9,
+      "narration": "The universe appears to fold in on itself, creating paths and dimensions no one has ever traveled before.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic visualization of folding space with dimensions twisting and overlapping, complex geometric shapes in vibrant colors against deep black, abstract yet structured, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull back from the folding geometry",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 13,
+      "duration_seconds": 8,
+      "narration": "Your story ends here, or perhaps it begins in a place that defies all our current imagination.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic silhouette of a person standing at the edge of a vast unknown landscape, horizon glowing faintly in distance, sense of finality and mystery, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the lone figure",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 14,
+      "duration_seconds": 7,
+      "narration": "We still do not know if anything survives the fall into that ultimate darkness. The answers remain hidden.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic dark void with a faint hint of light disappearing into nothingness, deep shadows and minimal details, evocative of the unknown, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull back from the fading light",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 15,
+      "duration_seconds": 9,
+      "narration": "Perhaps you simply become a story told in languages and concepts we have not yet learned to understand.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "hopeful"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic abstract concept of ancient symbols forming a spiral in the dark, glowing letters that seem to float and dissolve, mysterious and philosophical atmosphere, space for text, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the dissolving symbols",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 16,
+      "duration_seconds": 8,
+      "narration": "Will you ever return to tell us what happened inside the black hole? The cosmos waits for your answer.",
+      "thumbnail_text": "DO YOU RETURN?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic wide shot of Earth from space looking toward a distant black hole, tiny blue dot representing humanity, vast darkness surrounding us, dramatic starry night sky, space for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in from Earth toward the black hole",
+        "transition": "cut"
+      }
+    }
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  }
+}

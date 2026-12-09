@@ -1,0 +1,174 @@
+{
+  "round": 2,
+  "needs_revision": true,
+  "counts": {
+    "critical": 1,
+    "major": 9,
+    "minor": 0
+  },
+  "qa_passed": false,
+  "blocking": [
+    {
+      "source": "factual",
+      "id": "FACT-001",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, though other pollinators and natural processes would lessen the impact.\": [model knowledge only] While bees are indeed critical pollinators, the script oversimplifies the impact of their extinction. Studies indicate that while bee-dependent crops (e.g., almonds, apples, blueberries) would experience significant yield declines (often 30–70% reductions), the exact magnitude varies by crop and region. Other pollinators (e.g., butterflies, bats, birds) and wind/self-pollination can compensate for some losses, but not all. The script’s blanket claim of ",
+      "suggested_fix": null
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-001",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, though other pollinators and natural processes would lessen the impact.\": [model knowledge only] The script claims that 'other pollinators and natural processes would lessen the impact' of bee extinction, implying a significant buffer to crop yield declines. However, this is scientifically misleading. While other pollinators (e.g., butterflies, beetles, birds, and wind) do contribute to pollination, their capacity is limited and highly variable. For many crops—especially those with specialized floral structures (e.g., tomatoes, almonds, blueberries, and squash)—bees are the primary or most efficient pollinators. In such cases, their absence leads to substantial yield reductions. The statement that 'other pollinators and natural processes would lessen the impact' incorrectly suggests a robust, generalizable mitigation, which contradicts ecological evidence. The claim is not only oversimplified but also implies a level of resilience that does not exist for many economically vital crops. This creates a materially wrong impression of the scale of agricultural disruption.",
+      "suggested_fix": "Replace with: 'Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-002",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"This agricultural decline would trigger economic strain. Food scarcity would become a real threat to populations in heavily dependent regions.\": [model knowledge only] The script presents food scarcity as a 'real threat' in 'heavily dependent regions' without specifying which crops or regions. While bee-dependent crops like almonds (which rely on 90% bee pollination) are critical, the economic impact depends on supply chain dynamics, trade, and agricultural diversity. The claim that food scarcity would become a 'real threat' is plausible but speculative in a global context. It assumes a direct, widespread collapse of food supply, which is not supported by current models of agricultural resilience. The script does not qualify that such a scenario would only affect specific commodities and regions, and not all populations. This creates a misleading impression of universal food crisis, which is not scientifically accurate for most of the world. The statement is not a general truth but a conditional outcome that depends on regional crop dependence and market adaptability.",
+      "suggested_fix": "Replace with: 'In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-003",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"Ecosystem composition would shift as specialized plant species decline. Non-pollinated plants would persist, but overall diversity would change drastically.\": [model knowledge only] The claim that 'non-pollinated plants would persist' is scientifically incorrect. Many plant species are not only dependent on pollinators for seed set but are also adapted to specific pollination mechanisms. Without pollination, many plants fail to produce seeds and thus do not reproduce. The statement implies that non-pollinated plants would survive, which is false. In reality, the absence of pollination leads to reproductive failure and population decline for many plant species. The script incorrectly suggests that 'non-pollinated plants would persist,' which misrepresents plant biology. This is a major error because it implies a level of plant resilience that does not exist. The claim is not only factually wrong but also undermines the scientific understanding of plant reproduction and ecosystem dynamics.",
+      "suggested_fix": "Replace with: 'Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The pipeline rules specify that supported motions are 'NOT CONFIGURED'.\": Expected: Every video_prompt.motion must be one of the supported motions. Actual: The pipeline rules state 'supported_motions' is 'NOT CONFIGURED', meaning motion compatibility cannot be confirmed. The script includes motions like 'zoom_out', 'zoom_in', 'pan_right', 'pan_left', but without configured supported motions, these cannot be validated for compatibility.",
+      "suggested_fix": "Add a configuration for supported motions in the pipeline settings, or remove all video_prompt.motion fields until supported motions are defined."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"The narration in scene 3 contradicts scientific evidence about crop yield impacts.\": Expected: The script must preserve the requested topic and scientific accuracy. Actual: The narration in scene 3 claims that 'other pollinators and natural processes would lessen the impact' of bee extinction, which is scientifically misleading. Scientific validation confirms this claim is incorrect for many crops with specialized floral structures, as bees are the primary or most efficient pollinators in such cases.",
+      "suggested_fix": "Revise the narration in scene 3 to state: 'Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"The narration in scene 6 presents food scarcity as a universal threat without regional qualification.\": Expected: The script must accurately represent the scope of impacts. Actual: The narration in scene 6 claims food scarcity would become a 'real threat to populations in heavily dependent regions' without specifying which crops or regions. This creates a misleading impression of a global food crisis, which is not supported by current agricultural models. The claim is speculative and not scientifically accurate for most of the world.",
+      "suggested_fix": "Revise the narration in scene 6 to state: 'In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-004",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"The narration in scene 11 incorrectly states that non-pollinated plants would persist.\": Expected: The script must accurately represent plant biology. Actual: The narration in scene 11 claims that 'non-pollinated plants would persist', which is scientifically incorrect. Many plant species fail to reproduce without pollination and thus do not survive. This misrepresents plant reproduction and ecosystem dynamics, creating a false impression of plant resilience.",
+      "suggested_fix": "Revise the narration in scene 11 to state: 'Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-005",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The total narration word count exceeds the target by a significant margin.\": Expected: The narration should be close to the target word count of 225. Actual: The script contains 297 words, which is 72 words over target. This violates the word count requirement and undermines the duration and pacing of the video.",
+      "suggested_fix": "Reduce the total word count to approximately 225 by shortening sentences and removing redundant or elaborative content while preserving key points."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": null,
+      "description": "No supported motion values in config (set 'motions' in pipeline-settings.yaml)",
+      "suggested_fix": null
+    }
+  ],
+  "issues": [
+    {
+      "source": "factual",
+      "id": "FACT-001",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, though other pollinators and natural processes would lessen the impact.\": [model knowledge only] While bees are indeed critical pollinators, the script oversimplifies the impact of their extinction. Studies indicate that while bee-dependent crops (e.g., almonds, apples, blueberries) would experience significant yield declines (often 30–70% reductions), the exact magnitude varies by crop and region. Other pollinators (e.g., butterflies, bats, birds) and wind/self-pollination can compensate for some losses, but not all. The script’s blanket claim of ",
+      "suggested_fix": null
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-001",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, though other pollinators and natural processes would lessen the impact.\": [model knowledge only] The script claims that 'other pollinators and natural processes would lessen the impact' of bee extinction, implying a significant buffer to crop yield declines. However, this is scientifically misleading. While other pollinators (e.g., butterflies, beetles, birds, and wind) do contribute to pollination, their capacity is limited and highly variable. For many crops—especially those with specialized floral structures (e.g., tomatoes, almonds, blueberries, and squash)—bees are the primary or most efficient pollinators. In such cases, their absence leads to substantial yield reductions. The statement that 'other pollinators and natural processes would lessen the impact' incorrectly suggests a robust, generalizable mitigation, which contradicts ecological evidence. The claim is not only oversimplified but also implies a level of resilience that does not exist for many economically vital crops. This creates a materially wrong impression of the scale of agricultural disruption.",
+      "suggested_fix": "Replace with: 'Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-002",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"This agricultural decline would trigger economic strain. Food scarcity would become a real threat to populations in heavily dependent regions.\": [model knowledge only] The script presents food scarcity as a 'real threat' in 'heavily dependent regions' without specifying which crops or regions. While bee-dependent crops like almonds (which rely on 90% bee pollination) are critical, the economic impact depends on supply chain dynamics, trade, and agricultural diversity. The claim that food scarcity would become a 'real threat' is plausible but speculative in a global context. It assumes a direct, widespread collapse of food supply, which is not supported by current models of agricultural resilience. The script does not qualify that such a scenario would only affect specific commodities and regions, and not all populations. This creates a misleading impression of universal food crisis, which is not scientifically accurate for most of the world. The statement is not a general truth but a conditional outcome that depends on regional crop dependence and market adaptability.",
+      "suggested_fix": "Replace with: 'In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.'"
+    },
+    {
+      "source": "scientific",
+      "id": "SCI-003",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"Ecosystem composition would shift as specialized plant species decline. Non-pollinated plants would persist, but overall diversity would change drastically.\": [model knowledge only] The claim that 'non-pollinated plants would persist' is scientifically incorrect. Many plant species are not only dependent on pollinators for seed set but are also adapted to specific pollination mechanisms. Without pollination, many plants fail to produce seeds and thus do not reproduce. The statement implies that non-pollinated plants would survive, which is false. In reality, the absence of pollination leads to reproductive failure and population decline for many plant species. The script incorrectly suggests that 'non-pollinated plants would persist,' which misrepresents plant biology. This is a major error because it implies a level of plant resilience that does not exist. The claim is not only factually wrong but also undermines the scientific understanding of plant reproduction and ecosystem dynamics.",
+      "suggested_fix": "Replace with: 'Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-001",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The pipeline rules specify that supported motions are 'NOT CONFIGURED'.\": Expected: Every video_prompt.motion must be one of the supported motions. Actual: The pipeline rules state 'supported_motions' is 'NOT CONFIGURED', meaning motion compatibility cannot be confirmed. The script includes motions like 'zoom_out', 'zoom_in', 'pan_right', 'pan_left', but without configured supported motions, these cannot be validated for compatibility.",
+      "suggested_fix": "Add a configuration for supported motions in the pipeline settings, or remove all video_prompt.motion fields until supported motions are defined."
+    },
+    {
+      "source": "instruction",
+      "id": "INS-002",
+      "severity": "major",
+      "scene_id": 3,
+      "description": "\"The narration in scene 3 contradicts scientific evidence about crop yield impacts.\": Expected: The script must preserve the requested topic and scientific accuracy. Actual: The narration in scene 3 claims that 'other pollinators and natural processes would lessen the impact' of bee extinction, which is scientifically misleading. Scientific validation confirms this claim is incorrect for many crops with specialized floral structures, as bees are the primary or most efficient pollinators in such cases.",
+      "suggested_fix": "Revise the narration in scene 3 to state: 'Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-003",
+      "severity": "major",
+      "scene_id": 6,
+      "description": "\"The narration in scene 6 presents food scarcity as a universal threat without regional qualification.\": Expected: The script must accurately represent the scope of impacts. Actual: The narration in scene 6 claims food scarcity would become a 'real threat to populations in heavily dependent regions' without specifying which crops or regions. This creates a misleading impression of a global food crisis, which is not supported by current agricultural models. The claim is speculative and not scientifically accurate for most of the world.",
+      "suggested_fix": "Revise the narration in scene 6 to state: 'In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-004",
+      "severity": "major",
+      "scene_id": 11,
+      "description": "\"The narration in scene 11 incorrectly states that non-pollinated plants would persist.\": Expected: The script must accurately represent plant biology. Actual: The narration in scene 11 claims that 'non-pollinated plants would persist', which is scientifically incorrect. Many plant species fail to reproduce without pollination and thus do not survive. This misrepresents plant reproduction and ecosystem dynamics, creating a false impression of plant resilience.",
+      "suggested_fix": "Revise the narration in scene 11 to state: 'Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.'"
+    },
+    {
+      "source": "instruction",
+      "id": "INS-005",
+      "severity": "major",
+      "scene_id": 0,
+      "description": "\"The total narration word count exceeds the target by a significant margin.\": Expected: The narration should be close to the target word count of 225. Actual: The script contains 297 words, which is 72 words over target. This violates the word count requirement and undermines the duration and pacing of the video.",
+      "suggested_fix": "Reduce the total word count to approximately 225 by shortening sentences and removing redundant or elaborative content while preserving key points."
+    },
+    {
+      "source": "deterministic",
+      "id": "qa-1",
+      "severity": "critical",
+      "scene_id": null,
+      "description": "No supported motion values in config (set 'motions' in pipeline-settings.yaml)",
+      "suggested_fix": null
+    }
+  ]
+}

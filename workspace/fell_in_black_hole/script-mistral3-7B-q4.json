@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What if you fell into a black hole? | What If #5",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#blackhole",
+    "#science",
+    "#facts",
+    "#mystery"
+  ],
+  "tags": "what if, black hole, space, science, mystery, facts",
+  "cover": "DEAD END",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#BlackHoleTok",
+    "#SpaceTok",
+    "#Facts",
+    "#Mystery"
+  ],
+  "thumbnail": {
+    "text": "FALL INTO THE ABYSS",
+    "image_prompt": "Vertical 9:16 photorealistic nature documentary close-up of a black hole with an orange-yellow glow on a dark background, stars in the background, space-time bending, dramatic and mysterious lighting, cinematic depth of field, no text",
+    "thumbnail_text": "FALL INTO THE ABYSS"
+  },
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 10,
+      "narration": "Imagine falling into a black hole and never coming out again. What would happen to you?",
+      "thumbnail_text": "DEAD END?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary close-up of a black hole with an orange-yellow glow on a dark background, stars in the background, space-time bending, dramatic and mysterious lighting, cinematic depth of field, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the black hole",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 20,
+      "narration": "As you approach, the gravity becomes immense. Spacetime itself is warped around the singularity, pulling everything inward with unstoppable force.",
+      "thumbnail_text": "GRAVITY'S GRIP",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 depiction of extreme gravitational lensing around a black hole, showing distorted light from background stars, highly detailed and intense.",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "dramatic orbital view",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 25,
+      "narration": "If you cross the event horizon, there is no turning back. Escape becomes physically impossible, regardless of how fast you travel.",
+      "thumbnail_text": "NO ESCAPE",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 view from inside the event horizon looking towards the singularity, showing intense distortion and darkness, cinematic and foreboding.",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow drift towards the center",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 30,
+      "narration": "The tidal forces would stretch your body into a long, thin strand. This process is known as spaghettification, a terrifying cosmic shredding.",
+      "thumbnail_text": "SPAGHETTIFICATION",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 abstract visualization of an object being stretched vertically by immense gravitational forces near a black hole, highly stylized and scientific.",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "fast pull-in",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 25,
+      "narration": "Ultimately, you would be crushed and pulled toward the singularity, the dense point at the heart of the black hole, where physics as we know it breaks down.",
+      "thumbnail_text": "THE SINGULARITY",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 visualization of the singularity, an infinitely dense point of darkness surrounded by warped space, highly abstract and powerful.",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow retreat from the center",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 16,
+      "narration": "The fate is sealed by the laws of gravity. A journey into the unknown, ending in the ultimate cosmic mystery.",
+      "thumbnail_text": "COSMIC END",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 wide shot of a distant, majestic black hole against a vast, starry nebula, conveying immense scale and finality.",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pan across the scene",
+        "transition": "cut"
+      }
+    }
+  ]
+}

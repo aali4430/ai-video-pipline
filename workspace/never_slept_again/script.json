@@ -1,0 +1,55 @@
+{
+  "title": "What If You Never Slept Again? | What If #5",
+  "hashtags": ["#whatif", "#sleep", "#brain", "#health", "#facts"],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "What if you never slept again?",
+      "thumbnail_text": "NO SLEEP",
+      "image_prompt": "Vertical 9:16 photorealistic close-up of an exhausted young man with bloodshot eyes and dark circles in a dark room, a glowing analog clock with motion-blurred spinning hands behind him, cold blue moonlight, dramatic shadows, shallow depth of field, 8K, no text.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "narration": "After one day, your focus drops.",
+      "thumbnail_text": "NO SLEEP",
+      "image_prompt": "Vertical 9:16 photorealistic shot of a tired man at a messy desk at dawn, rubbing his forehead with an unfocused gaze, subtle blurry vision effect around the edges, untouched coffee mug nearby, pale morning light through blinds, shallow depth of field, 8K, no text.",
+      "motion": "pan_right"
+    },
+    {
+      "scene_id": 3,
+      "narration": "After two, you get microsleeps, tiny blackouts you cannot control.",
+      "thumbnail_text": "MICROSLEEPS",
+      "image_prompt": "Vertical 9:16 photorealistic close-up of the exhausted man sitting in a dim room, eyelids involuntarily drooping shut and head tilting forward in a sudden microsleep, dark motion-blur streaks in the background, dramatic side lighting, cinematic documentary style, 8K, no text.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 4,
+      "narration": "By day three, hallucinations can begin.",
+      "thumbnail_text": "HALLUCINATIONS",
+      "image_prompt": "Vertical 9:16 psychological science documentary shot of a sleep-deprived man in a dark hallway staring in confusion at eerie visual distortions, blurry double-vision overlays, and a faint shadow figure at the end, warped perspective, moody low-key lighting, 8K, no text.",
+      "motion": "zoom_out"
+    },
+    {
+      "scene_id": 5,
+      "narration": "In nineteen sixty-four, student Randy Gardner stayed awake for eleven days. He struggled to think and speak clearly.",
+      "thumbnail_text": "11 DAYS",
+      "image_prompt": "Vertical 9:16 1960s documentary photography style, fatigued seventeen-year-old student at a wooden desk in a vintage shirt, a wall calendar behind him with eleven days crossed off in red marker and an analog clock, warm tungsten lighting, authentic film grain, 8K, no readable text.",
+      "motion": "pan_left"
+    },
+    {
+      "scene_id": 6,
+      "narration": "Animal studies show total sleep loss can be fatal within weeks.",
+      "thumbnail_text": "BRAIN NEEDS SLEEP",
+      "image_prompt": "Vertical 9:16 photorealistic science documentary shot inside a clean research laboratory, a small white lab rat inside a clear glass enclosure under cool blue lighting, blurred wall clock and scientific instruments in the background, somber mood, shallow depth of field, 8K, no text.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 7,
+      "narration": "A rare disease called fatal familial insomnia proves your brain cannot skip sleep. Not for long.",
+      "thumbnail_text": "BRAIN NEEDS SLEEP",
+      "image_prompt": "Vertical 9:16 medical science visualization, translucent human silhouette lying awake in a dark bedroom with a glowing anatomical brain, neural pathways flickering and fading around the central thalamus, deep midnight blue and amber lighting, ultra-detailed, 8K, no text.",
+      "motion": "zoom_out"
+    }
+  ]
+}

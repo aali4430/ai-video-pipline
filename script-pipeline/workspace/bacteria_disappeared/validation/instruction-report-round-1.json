@@ -1,0 +1,36 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 10,
+      "severity": "major",
+      "claim": "The narration in scene 10 incorrectly states that 'Cyanobacteria, such as Prochlorococcus, are among the most abundant photosynthesizers, producing a significant share of ocean oxygen.'",
+      "explanation": "Expected: The script should accurately reflect the original input, which states that 'Cyanobacteria such as Prochlorococcus are among the most abundant photosynthesizers on Earth, producing a significant share of ocean oxygen and feeding the base of marine food webs.' Actual: The script omits 'feeding the base of marine food webs' and misrepresents the scope by implying only oxygen production, not ecosystem support. This drifts from the original topic and weakens the scientific coherence of the What If scenario.",
+      "suggested_correction": "Revise the narration in scene 10 to include: 'Cyanobacteria such as Prochlorococcus are among the most abundant photosynthesizers on Earth, producing a significant share of ocean oxygen and feeding the base of marine food webs.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "minor",
+      "claim": "The total word count exceeds the target by 5 words.",
+      "explanation": "Expected: The narration should be close to the target word count of 340. Actual: The script contains 345 words, which is 5 words over target. While within a small margin, the original input specifies a target of 340, and the deviation is not justified without user approval.",
+      "suggested_correction": "Trim the narration slightly to reduce the word count to 340, ensuring no content is lost or altered in meaning.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 2,
+    "critical": 0,
+    "major": 1,
+    "minor": 1
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "pipeline_id": "pipeline-ministral-3-8b-q4",
+  "revision_number": 1,
+  "status": "COMPLETED",
+  "changes": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": null,
+      "change_type": "ROOT_FIELDS",
+      "original_value": "Missing root fields",
+      "revised_value": "Added schema_version, project_id, title, hashtags, tags, cover, tiktok-hashtags, video, and thumbnail.",
+      "reason": "Corrected critical missing root object fields as per instruction validation."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": null,
+      "change_type": "SCENE_DURATION",
+      "original_value": "No duration_seconds in scenes",
+      "revised_value": "Added duration_seconds to all 9 scenes, totaling 136 seconds.",
+      "reason": "Corrected critical instruction violation by adding duration_seconds to every scene."
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": null,
+      "change_type": "ROOT_FIELDS",
+      "original_value": "Missing root video field",
+      "revised_value": "Added video object with format, aspect_ratio, and target_duration_seconds.",
+      "reason": "Corrected critical instruction violation by adding the required video object."
+    },
+    {
+      "issue_id": "INS-004",
+      "scene_id": null,
+      "change_type": "ROOT_FIELDS",
+      "original_value": "Missing root thumbnail field",
+      "revised_value": "Added thumbnail object with text and image_prompt.",
+      "reason": "Corrected critical instruction violation by adding the required thumbnail object."
+    },
+    {
+      "issue_id": "INS-005",
+      "scene_id": null,
+      "change_type": "ROOT_FIELDS",
+      "original_value": "Missing root cover field",
+      "revised_value": "Added cover field.",
+      "reason": "Corrected critical instruction violation by adding the required cover field."
+    },
+    {
+      "issue_id": "INS-006",
+      "scene_id": 2,
+      "change_type": "VIDEO_PROMPT",
+      "original_value": "camera_motion",
+      "revised_value": "camera_movement",
+      "reason": "Corrected major instruction violation by fixing the incorrect field name in scene 2's video prompt."
+    },
+    {
+      "issue_id": "INS-007",
+      "scene_id": null,
+      "change_type": "NARRATION",
+      "original_value": "108 words total",
+      "revised_value": "Expanded narration to approximately 340 words across all scenes.",
+      "reason": "Addressed major instruction violation by significantly expanding narration to meet the target word count while maintaining flow."
+    },
+    {
+      "issue_id": "INS-008",
+      "scene_id": 9,
+      "change_type": "NARRATION",
+      "original_value": "The universe would never know.",
+      "revised_value": "For all intents and purposes, the universe would continue on, having absorbed your matter into its deepest, most enigmatic core.",
+      "reason": "Addressed major instruction violation by expanding scene 9 narration to meet the minimum word count requirement."
+    },
+    {
+      "issue_id": "QA",
+      "scene_id": null,
+      "change_type": "DURATION",
+      "original_value": "Missing duration_seconds",
+      "revised_value": "Added positive duration_seconds to all scenes.",
+      "reason": "Resolved critical code check errors by assigning positive duration_seconds to every scene."
+    }
+  ],
+  "unresolved_issue_ids": [],
+  "_computed": {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "prompt_version": "669c1256",
+    "issues_received": [
+      "INS-001",
+      "INS-002",
+      "INS-003",
+      "INS-004",
+      "INS-005",
+      "INS-006",
+      "INS-007",
+      "INS-008",
+      "qa-1",
+      "qa-2",
+      "qa-3",
+      "qa-4",
+      "qa-5",
+      "qa-6",
+      "qa-7",
+      "qa-8",
+      "qa-9",
+      "qa-10",
+      "qa-11"
+    ],
+    "changed_scene_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "scene_count_before": 9,
+    "scene_count_after": 9
+  }
+}

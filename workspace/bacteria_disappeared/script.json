@@ -1,0 +1,305 @@
+{
+  "title": "What if all bacteria disappeared? | What If #6",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#bacteria",
+    "#science",
+    "#ecology",
+    "#life"
+  ],
+  "tags": "what if, bacteria, extinction, microbiology, ecology, science",
+  "cover": "LIFE UNRAVELS WITHOUT THEM",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#Microbes",
+    "#ScienceTok",
+    "#Ecology",
+    "#Nature"
+  ],
+  "thumbnail": {
+    "text": "WHAT IF ALL BACTERIA VANISHED?",
+    "image_prompt": "Vertical 9:16 photorealistic dark and mysterious shot of microscopic bacterial cells against a deep blue, glowing backdrop, scientific visualization style, dramatic lighting, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 6,
+      "narration": "What if, in a single silent second, every bacterium on Earth vanished?",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic dark and mysterious shot of microscopic bacterial cells against a deep blue, glowing backdrop, scientific visualization style, dramatic lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the microbial field",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 8,
+      "narration": "At first, nothing would seem wrong. Diseases like cholera and tuberculosis would vanish overnight.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "calm"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic shot of a pristine, seemingly healthy meadow bathed in morning light, highly detailed, cinematic nature documentary style, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow pan across the meadow",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 9,
+      "narration": "But beneath this stillness, the machinery of life would begin to fail. Bacteria are among the oldest living things on Earth, with fossils stretching back around three and a half billion years.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 deep focus image showing ancient rock strata with fossilized microbes, earthy tones, dramatic cinematic lighting, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the fossil",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 7,
+      "narration": "They are everywhere, and they quietly run the planet. They are essential, working unseen in every corner of our world.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "serious"
+      },
+      "image_prompt": "Vertical 9:16 abstract visualization of a complex microbial network under a microscope, vibrant colors, high contrast, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow lateral sweep across the network",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 8,
+      "narration": "Start with the soil. Bacteria are major decomposers, recycling dead plants and animals into vital nutrients.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "concerned"
+      },
+      "image_prompt": "Vertical 9:16 extreme close-up of dark, rich soil teeming with visible decomposition, macro photography, dramatic side lighting, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the soil texture",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 10,
+      "narration": "Without them, leaf litter and waste would accumulate. Fungi would carry on this work, but much more slowly, causing the flow of nutrients to stall.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 shot of thick, decaying leaf litter piling up in a forest floor, muted greens and browns, sense of stagnation, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the pile of leaves",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 9,
+      "narration": "Then, the food supply. Nearly eighty percent of our air is nitrogen gas, yet most plants cannot use it directly.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "thoughtful"
+      },
+      "image_prompt": "Vertical 9:16 visualization of vast, diffuse nitrogen gas molecules in the atmosphere, deep blue and transparent, scientific rendering, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow movement through the gas layer",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 10,
+      "narration": "Nitrogen-fixing bacteria, living in soil and in root nodules, convert this inert gas into a usable form for plants.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 microscopic view of nitrogen-fixing bacteria interacting with legume roots, vibrant green and brown contrast, highly detailed, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "tight focus on the root interaction",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 9,
+      "narration": "Without them, natural nitrogen supplies would slowly drain away. Industrial fertilizer could soften the blow, but it could not replace this vast natural network.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 cracked, barren agricultural field under a harsh sun, dry and desolate, emphasizing nutrient depletion, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the dry earth",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 9,
+      "narration": "The oceans would not be spared. Cyanobacteria, such as Prochlorococcus, are among the most abundant photosynthesizers, producing a significant share of ocean oxygen.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 vast expanse of clear blue ocean surface with microscopic cyanobacteria blooms visible, bright sunlight, wide angle, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow tracking shot over the water",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 9,
+      "narration": "Algae like diatoms would remain, but the loss of these foundational microbes would send shockwaves through the entire marine food web.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 underwater scene showing a stressed marine ecosystem, reduced plankton, dim light filtering through the water, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in toward the stressed life",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 8,
+      "narration": "Now look closer, at your own body. Trillions of gut bacteria help digest fiber, produce vitamin K, and train your immune system.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 abstract, glowing visualization inside a human gut, showing dense microbial activity, warm internal light, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in into the biological space",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 13,
+      "duration_seconds": 8,
+      "narration": "Without them, digestion would falter, and your overall health would decline. The intricate balance of our internal world would be broken.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 stylized image of a human silhouette looking frail, with faint, fading internal light, emphasizing weakness, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow lateral movement across the silhouette",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 14,
+      "duration_seconds": 8,
+      "narration": "Cows, sheep, and deer rely on microbes in their stomachs to break down tough plant fibers. Without them, they could not digest grass and would slowly starve, surrounded by food.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "sad"
+      },
+      "image_prompt": "Vertical 9:16 shot of a large, distressed herbivore standing in a field of dry grass, looking weakened, cinematic realism, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the struggling animal",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 15,
+      "duration_seconds": 7,
+      "narration": "Oxygen would not vanish quickly, because the atmosphere holds an immense reserve. But this reserve is not infinite.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 majestic view of the Earth from space, focusing on the blue atmosphere, peaceful but vast, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the planet",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 16,
+      "duration_seconds": 10,
+      "narration": "Over years, food chains would unravel from the bottom up. We would lose our oldest enemies, but we would also lose our oldest allies. The living world unravels.",
+      "thumbnail_text": "WHAT IF ALL BACTERIA VANISHED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 symbolic image where a complex, beautiful web of life is visibly fraying and dissolving, deep focus, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the unraveling web",
+        "transition": "cut"
+      },
+      "motion": "zoom_in"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 136
+  }
+}

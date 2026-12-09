@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "scene_count": 12,
+    "total_words": 230,
+    "estimated_seconds": 92.0
+  }
+}

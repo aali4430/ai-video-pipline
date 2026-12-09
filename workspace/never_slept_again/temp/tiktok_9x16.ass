@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,78,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,Default,,0,0,0,,WHAT IF
+Dialogue: 0,0:00:00.72,0:00:01.26,Default,,0,0,0,,YOU NEVER
+Dialogue: 0,0:00:01.26,0:00:02.02,Default,,0,0,0,,SLEPT AGAIN?
+Dialogue: 0,0:00:02.75,0:00:03.59,Default,,0,0,0,,AFTER ONE
+Dialogue: 0,0:00:03.59,0:00:04.13,Default,,0,0,0,,DAY, YOUR
+Dialogue: 0,0:00:04.13,0:00:04.89,Default,,0,0,0,,FOCUS DROPS.
+Dialogue: 0,0:00:05.65,0:00:06.53,Default,,0,0,0,,AFTER TWO,
+Dialogue: 0,0:00:06.71,0:00:06.93,Default,,0,0,0,,YOU GET
+Dialogue: 0,0:00:06.93,0:00:07.89,Default,,0,0,0,,MICRO -SLEEPS,
+Dialogue: 0,0:00:08.17,0:00:09.11,Default,,0,0,0,,TINY BLACKOUTS
+Dialogue: 0,0:00:09.11,0:00:09.59,Default,,0,0,0,,YOU CANNOT
+Dialogue: 0,0:00:09.59,0:00:10.11,Default,,0,0,0,,CONTROL.
+Dialogue: 0,0:00:10.93,0:00:11.67,Default,,0,0,0,,BY DAY
+Dialogue: 0,0:00:11.67,0:00:13.11,Default,,0,0,0,,THREE, HALLUCINATIONS
+Dialogue: 0,0:00:13.11,0:00:13.69,Default,,0,0,0,,CAN BEGIN.
+Dialogue: 0,0:00:14.50,0:00:16.04,Default,,0,0,0,,IN 1964,
+Dialogue: 0,0:00:16.54,0:00:17.42,Default,,0,0,0,,STUDENT RANDY
+Dialogue: 0,0:00:17.42,0:00:18.24,Default,,0,0,0,,GARDNER STAYED
+Dialogue: 0,0:00:18.24,0:00:18.86,Default,,0,0,0,,AWAKE FOR
+Dialogue: 0,0:00:18.86,0:00:19.56,Default,,0,0,0,,11 DAYS.
+Dialogue: 0,0:00:20.28,0:00:20.72,Default,,0,0,0,,HE STRUGGLED
+Dialogue: 0,0:00:20.72,0:00:21.24,Default,,0,0,0,,TO THINK
+Dialogue: 0,0:00:21.24,0:00:21.72,Default,,0,0,0,,AND SPEAK
+Dialogue: 0,0:00:21.72,0:00:22.16,Default,,0,0,0,,CLEARLY.
+Dialogue: 0,0:00:22.95,0:00:24.07,Default,,0,0,0,,ANIMAL STUDY
+Dialogue: 0,0:00:24.07,0:00:24.97,Default,,0,0,0,,SHOW TOTAL
+Dialogue: 0,0:00:24.97,0:00:25.63,Default,,0,0,0,,SLEEP LOSS
+Dialogue: 0,0:00:25.63,0:00:26.01,Default,,0,0,0,,CAN BE
+Dialogue: 0,0:00:26.01,0:00:26.65,Default,,0,0,0,,FATAL WITHIN
+Dialogue: 0,0:00:26.65,0:00:27.01,Default,,0,0,0,,WEEKS.
+Dialogue: 0,0:00:27.80,0:00:28.48,Default,,0,0,0,,A RARE
+Dialogue: 0,0:00:28.48,0:00:29.28,Default,,0,0,0,,DISEASE CALLED
+Dialogue: 0,0:00:29.28,0:00:30.36,Default,,0,0,0,,FATAL FAMILIAL
+Dialogue: 0,0:00:30.36,0:00:31.46,Default,,0,0,0,,INSOMNIA PROVES
+Dialogue: 0,0:00:31.46,0:00:32.04,Default,,0,0,0,,YOUR BRAIN
+Dialogue: 0,0:00:32.04,0:00:32.74,Default,,0,0,0,,CANNOT SKIP
+Dialogue: 0,0:00:32.74,0:00:33.90,Default,,0,0,0,,SLEEP, NOT
+Dialogue: 0,0:00:33.90,0:00:34.42,Default,,0,0,0,,FOR LONG.

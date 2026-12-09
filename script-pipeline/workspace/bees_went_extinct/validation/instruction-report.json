@@ -1,0 +1,36 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "instruction",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The narration does not end with a teaser as required by special instructions.",
+      "explanation": "Expected: the script must end with a teaser as per special instructions. Actual: the final narration concludes with a reflective statement about the crisis, but does not include a forward-looking teaser or hook to prompt viewer engagement. The ending lacks the required teaser element.",
+      "suggested_correction": "Revise the final narration to end with a teaser, such as 'What if we could reverse this crisis before it's too late? Stay tuned for the next What If.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 0,
+      "severity": "major",
+      "claim": "The total word count and estimated duration deviate significantly from the target.",
+      "explanation": "Expected: the script should be close to 225 words and 90 seconds. Actual: the total word count is 230 (2.5 over target), and the estimated duration is 92 seconds (2 seconds over target). While within a small margin, the deviation exceeds the acceptable range for a 90-second video with a strict word count target of 225.",
+      "suggested_correction": "Adjust the narration to reduce word count by approximately 5 words and shorten scene durations slightly to meet the target word count and duration more precisely.",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 2,
+    "critical": 0,
+    "major": 2,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "f08b2b3c",
+    "round": 1
+  }
+}

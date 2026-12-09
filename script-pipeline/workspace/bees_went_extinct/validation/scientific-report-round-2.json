@@ -1,0 +1,45 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "scientific",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "SCI-001",
+      "scene_id": 3,
+      "severity": "major",
+      "claim": "Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, though other pollinators and natural processes would lessen the impact.",
+      "explanation": "[model knowledge only] The script claims that 'other pollinators and natural processes would lessen the impact' of bee extinction, implying a significant buffer to crop yield declines. However, this is scientifically misleading. While other pollinators (e.g., butterflies, beetles, birds, and wind) do contribute to pollination, their capacity is limited and highly variable. For many crops—especially those with specialized floral structures (e.g., tomatoes, almonds, blueberries, and squash)—bees are the primary or most efficient pollinators. In such cases, their absence leads to substantial yield reductions. The statement that 'other pollinators and natural processes would lessen the impact' incorrectly suggests a robust, generalizable mitigation, which contradicts ecological evidence. The claim is not only oversimplified but also implies a level of resilience that does not exist for many economically vital crops. This creates a materially wrong impression of the scale of agricultural disruption.",
+      "suggested_correction": "Replace with: 'Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-002",
+      "scene_id": 6,
+      "severity": "major",
+      "claim": "This agricultural decline would trigger economic strain. Food scarcity would become a real threat to populations in heavily dependent regions.",
+      "explanation": "[model knowledge only] The script presents food scarcity as a 'real threat' in 'heavily dependent regions' without specifying which crops or regions. While bee-dependent crops like almonds (which rely on 90% bee pollination) are critical, the economic impact depends on supply chain dynamics, trade, and agricultural diversity. The claim that food scarcity would become a 'real threat' is plausible but speculative in a global context. It assumes a direct, widespread collapse of food supply, which is not supported by current models of agricultural resilience. The script does not qualify that such a scenario would only affect specific commodities and regions, and not all populations. This creates a misleading impression of universal food crisis, which is not scientifically accurate for most of the world. The statement is not a general truth but a conditional outcome that depends on regional crop dependence and market adaptability.",
+      "suggested_correction": "Replace with: 'In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.'",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "SCI-003",
+      "scene_id": 11,
+      "severity": "major",
+      "claim": "Ecosystem composition would shift as specialized plant species decline. Non-pollinated plants would persist, but overall diversity would change drastically.",
+      "explanation": "[model knowledge only] The claim that 'non-pollinated plants would persist' is scientifically incorrect. Many plant species are not only dependent on pollinators for seed set but are also adapted to specific pollination mechanisms. Without pollination, many plants fail to produce seeds and thus do not reproduce. The statement implies that non-pollinated plants would survive, which is false. In reality, the absence of pollination leads to reproductive failure and population decline for many plant species. The script incorrectly suggests that 'non-pollinated plants would persist,' which misrepresents plant biology. This is a major error because it implies a level of plant resilience that does not exist. The claim is not only factually wrong but also undermines the scientific understanding of plant reproduction and ecosystem dynamics.",
+      "suggested_correction": "Replace with: 'Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.'",
+      "evidence_required": false
+    }
+  ],
+  "summary": {
+    "total_issues": 3,
+    "critical": 0,
+    "major": 3,
+    "minor": 0
+  },
+  "_meta": {
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "prompt_version": "a9ee0f35",
+    "round": 2
+  }
+}

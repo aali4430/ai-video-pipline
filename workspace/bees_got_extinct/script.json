@@ -1,0 +1,55 @@
+{
+  "title": "What If Bees Went Extinct? | What If #6",
+  "hashtags": ["#whatif", "#bees", "#nature", "#science", "#facts"],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "narration": "What if every bee on Earth vanished tomorrow?",
+      "thumbnail_text": "NO MORE BEES?",
+      "image_prompt": "Vertical 9:16 photorealistic nature documentary close-up of a single honeybee resting on a vibrant wildflower at golden hour, sunlit pollen grains on its legs, soft blurred meadow background, shallow depth of field, cinematic lighting, 8K, no text.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 2,
+      "narration": "Over seventy-five percent of the world's flowering plants rely on pollinators like bees to reproduce.",
+      "thumbnail_text": "75% OF PLANTS",
+      "image_prompt": "Vertical 9:16 photorealistic wide shot of a lush blooming orchard and wildflower field under warm morning sunlight, bees flying between colorful blossoms, rich natural colors, cinematic documentary style, shallow depth of field, 8K, no text.",
+      "motion": "pan_right"
+    },
+    {
+      "scene_id": 3,
+      "narration": "Without them, grocery shelves would quickly lose apples, almonds, berries, and coffee.",
+      "thumbnail_text": "EMPTY SHELVES",
+      "image_prompt": "Vertical 9:16 photorealistic documentary shot inside a modern grocery store produce aisle with mostly empty wooden crates, sparse fruit remaining, cool overhead fluorescent lighting, somber quiet atmosphere, shallow depth of field, 8K, no text.",
+      "motion": "zoom_out"
+    },
+    {
+      "scene_id": 4,
+      "narration": "Staple grains like wheat and rice use wind pollination, so humans would not starve immediately.",
+      "thumbnail_text": "GRAINS SURVIVE",
+      "image_prompt": "Vertical 9:16 cinematic photorealistic shot of golden wheat stalks swaying in the wind across a vast farmland at sunset, warm amber light, crisp botanical detail, shallow depth of field, documentary cinematography, 8K, no text.",
+      "motion": "pan_left"
+    },
+    {
+      "scene_id": 5,
+      "narration": "However, global diets would collapse into bland carbs, triggering severe vitamin deficiencies and skyrocketing food prices.",
+      "thumbnail_text": "FOOD CRISIS",
+      "image_prompt": "Vertical 9:16 photorealistic dramatic shot of a simple plain bowl of white rice and dry bread on a dark wooden table, stark moody side lighting, muted desaturated color palette, shallow depth of field, 8K, no text.",
+      "motion": "zoom_in"
+    },
+    {
+      "scene_id": 6,
+      "narration": "Wild ecosystems would unravel next, starving birds, small mammals, and the predators that hunt them.",
+      "thumbnail_text": "ECOSYSTEM COLLAPSE",
+      "image_prompt": "Vertical 9:16 cinematic nature documentary shot of a dry, withered meadow with faded flower stalks and silent overcast sky, cool muted tones, atmospheric mist, dramatic environmental mood, shallow depth of field, 8K, no text.",
+      "motion": "zoom_out"
+    },
+    {
+      "scene_id": 7,
+      "narration": "Tiny wings hold up our entire food web. Lose the bees, and the whole world feels the sting.",
+      "thumbnail_text": "PROTECT THE BEES",
+      "image_prompt": "Vertical 9:16 dramatic photorealistic macro shot of a honeybee silhouetted against a glowing sunset sky on a single blossom, warm golden rays, crisp wing details, inspiring science documentary finale, 8K, no text.",
+      "motion": "zoom_in"
+    }
+  ]
+}

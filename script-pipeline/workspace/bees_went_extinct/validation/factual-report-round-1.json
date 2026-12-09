@@ -1,0 +1,64 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "validation_type": "factual",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "FACT-001",
+      "scene_id": 3,
+      "severity": "major",
+      "claim": "They are one of the most critical pollinators worldwide. Without them, the production of many vital foods would collapse.",
+      "explanation": "[model knowledge only] While bees are indeed vital pollinators, the script oversimplifies the impact of their extinction. While bee-dependent crops (e.g., almonds, apples, blueberries) face significant yield reductions, non-bee pollinators (e.g., wind, bats, birds) also play critical roles. The script does not account for alternative pollination pathways, which would mitigate some agricultural collapse. Additionally, the claim that 'production... would collapse' is an overstatement—some crops would suffer severe declines but not necessarily total collapse.",
+      "suggested_correction": "Qualify the impact by noting that while bee-dependent crops would face substantial declines, other pollinators and natural processes would reduce but not eliminate agricultural losses.",
+      "evidence_required": true
+    },
+    {
+      "issue_id": "FACT-002",
+      "scene_id": 5,
+      "severity": "major",
+      "claim": "This agricultural decline would trigger severe economic strain. Food scarcity would become a very real and immediate threat to populations.",
+      "explanation": "[model knowledge only] While bee-dependent crops (e.g., almonds, apples, blueberries) are economically significant, the script does not provide specific percentages of global crop production that would be directly affected. The economic strain would depend on regional dependency on these crops, but the script does not quantify the scale of food price increases or the potential for systemic failures. For example, some regions may adapt by shifting to alternative crops or improving pollination through beekeeping.",
+      "suggested_correction": "Specify or qualify the economic impact by referencing approximate percentages of crop production at risk or noting that localized crises would emerge rather than a global collapse.",
+      "evidence_required": true
+    },
+    {
+      "issue_id": "FACT-003",
+      "scene_id": 7,
+      "severity": "major",
+      "claim": "Food prices for affected commodities would rise significantly, leading to localized food crises across many regions.",
+      "explanation": "[model knowledge only] While bee-dependent crops (e.g., almonds, apples, blueberries) are price-sensitive, the script does not provide specific estimates of price increases. For instance, almond prices could rise sharply due to reduced pollination, but other factors (e.g., supply chain disruptions, labor costs) would also influence food prices. The script does not account for potential mitigation strategies (e.g., government subsidies, alternative pollination methods).",
+      "suggested_correction": "Qualify the price increase with approximate ranges (e.g., 'could rise by 30–50%') or note that localized crises would depend on regional dependency on affected crops.",
+      "evidence_required": true
+    },
+    {
+      "issue_id": "FACT-004",
+      "scene_id": 10,
+      "severity": "minor",
+      "claim": "The broader food web, however, would not unravel completely.",
+      "explanation": "[model knowledge only] While this statement is factually accurate, it could be clarified to emphasize that some disruption would occur. For example, non-bee pollinators and wind pollination would still contribute to crop production, but the overall ecosystem would experience shifts in species composition and food availability.",
+      "suggested_correction": "Clarify that while the food web would not collapse entirely, it would experience significant changes in structure and function.",
+      "evidence_required": false
+    },
+    {
+      "issue_id": "FACT-005",
+      "scene_id": 12,
+      "severity": "minor",
+      "claim": "Regional instability and economic strain would certainly emerge.",
+      "explanation": "[model knowledge only] This is a plausible outcome, but the script does not provide specific examples or timelines for instability. For instance, some regions might adapt more quickly than others, and the scale of instability would depend on factors like government response and resource availability.",
+      "suggested_correction": "Specify or qualify the timing and scope of instability (e.g., 'within 5–10 years, depending on regional dependency').",
+      "evidence_required": true
+    }
+  ],
+  "summary": {
+    "total_issues": 5,
+    "critical": 0,
+    "major": 3,
+    "minor": 2
+  },
+  "_meta": {
+    "model": "ministral-3:3b",
+    "prompt_version": "fba96de8",
+    "round": 1,
+    "evidence_mode": "supplied"
+  }
+}

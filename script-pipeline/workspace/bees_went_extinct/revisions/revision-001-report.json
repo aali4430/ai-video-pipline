@@ -1,0 +1,150 @@
+{
+  "pipeline_id": "pipeline-1-small",
+  "revision_number": 1,
+  "status": "COMPLETED",
+  "changes": [
+    {
+      "issue_id": "INS-001",
+      "scene_id": 1,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 6,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-002",
+      "scene_id": 2,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-003",
+      "scene_id": 3,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-004",
+      "scene_id": 4,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-005",
+      "scene_id": 5,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 8,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-006",
+      "scene_id": 6,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-007",
+      "scene_id": 7,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-008",
+      "scene_id": 8,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-009",
+      "scene_id": 9,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-010",
+      "scene_id": 10,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-011",
+      "scene_id": 11,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    },
+    {
+      "issue_id": "INS-012",
+      "scene_id": 12,
+      "change_type": "DURATION",
+      "original_value": null,
+      "revised_value": 7,
+      "reason": "Added missing duration_seconds as required by instruction validation and QA checks."
+    }
+  ],
+  "unresolved_issue_ids": [],
+  "_computed": {
+    "model": "gemma4:e4b-it-q4_K_M",
+    "prompt_version": "669c1256",
+    "issues_received": [
+      "INS-001",
+      "INS-002",
+      "INS-003",
+      "INS-004",
+      "INS-005",
+      "INS-006",
+      "INS-007",
+      "INS-008",
+      "INS-009",
+      "INS-010",
+      "INS-011",
+      "INS-012",
+      "qa-1",
+      "qa-2",
+      "qa-3",
+      "qa-4",
+      "qa-5",
+      "qa-6",
+      "qa-7",
+      "qa-8",
+      "qa-9",
+      "qa-10",
+      "qa-11",
+      "qa-12"
+    ],
+    "changed_scene_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "scene_count_before": 12,
+    "scene_count_after": 12
+  }
+}

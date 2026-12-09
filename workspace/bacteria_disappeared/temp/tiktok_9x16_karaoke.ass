@@ -1,0 +1,132 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,82,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.94,Default,,0,0,0,,{\kf52}WHAT {\kf20}IF {\kf22}IN
+Dialogue: 0,0:00:00.94,0:00:01.78,Default,,0,0,0,,{\kf10}A {\kf30}SINGLE {\kf44}SILENT
+Dialogue: 0,0:00:01.78,0:00:03.68,Default,,0,0,0,,{\kf40}SECOND {\kf72}EVERY {\kf78}BACTERIUM
+Dialogue: 0,0:00:03.68,0:00:04.44,Default,,0,0,0,,{\kf12}ON {\kf24}EARTH {\kf40}VANISHED?
+Dialogue: 0,0:00:05.22,0:00:06.56,Default,,0,0,0,,{\kf50}AT {\kf36}FIRST, {\kf26}NOTHING
+Dialogue: 0,0:00:06.56,0:00:07.50,Default,,0,0,0,,{\kf28}WOULD {\kf28}SEEM {\kf38}WRONG.
+Dialogue: 0,0:00:08.21,0:00:09.54,Default,,0,0,0,,{\kf48}DISEASES {\kf22}LIKE {\kf64}CHOLERA
+Dialogue: 0,0:00:09.54,0:00:10.93,Default,,0,0,0,,{\kf16}AND {\kf86}TUBERCULOSIS {\kf36}WOULD
+Dialogue: 0,0:00:10.93,0:00:11.88,Default,,0,0,0,,{\kf40}VANISH {\kf56}OVERNIGHT.
+Dialogue: 0,0:00:12.65,0:00:13.67,Default,,0,0,0,,{\kf46}BUT {\kf28}BENEATH {\kf28}THIS
+Dialogue: 0,0:00:13.67,0:00:15.15,Default,,0,0,0,,{\kf56}STILLNESS, {\kf8}THE {\kf42}MACHINERY
+Dialogue: 0,0:00:15.15,0:00:15.95,Default,,0,0,0,,{\kf28}OF {\kf30}LIFE {\kf22}WOULD
+Dialogue: 0,0:00:15.95,0:00:16.83,Default,,0,0,0,,{\kf32}BEGIN {\kf18}TO {\kf38}FAIL.
+Dialogue: 0,0:00:17.61,0:00:18.63,Default,,0,0,0,,{\kf66}BACTERIA {\kf20}ARE {\kf16}AMONG
+Dialogue: 0,0:00:18.63,0:00:19.57,Default,,0,0,0,,{\kf18}THE {\kf40}OLDEST {\kf36}LIVING
+Dialogue: 0,0:00:19.57,0:00:20.63,Default,,0,0,0,,{\kf42}THINGS {\kf28}ON {\kf36}EARTH,
+Dialogue: 0,0:00:21.07,0:00:22.23,Default,,0,0,0,,{\kf16}WITH {\kf44}FOSSILS {\kf56}STRETCHING
+Dialogue: 0,0:00:22.23,0:00:23.25,Default,,0,0,0,,{\kf32}BACK {\kf36}AROUND {\kf34}THREE
+Dialogue: 0,0:00:23.25,0:00:23.75,Default,,0,0,0,,{\kf16}AND {\kf8}A {\kf26}HALF
+Dialogue: 0,0:00:23.75,0:00:24.63,Default,,0,0,0,,{\kf32}BILLION {\kf56}YEARS.
+Dialogue: 0,0:00:25.38,0:00:26.45,Default,,0,0,0,,{\kf54}THEY {\kf12}ARE {\kf42}EVERYWHERE
+Dialogue: 0,0:00:26.45,0:00:27.36,Default,,0,0,0,,{\kf32}AND {\kf12}THEY {\kf46}QUIETLY
+Dialogue: 0,0:00:27.36,0:00:28.27,Default,,0,0,0,,{\kf36}RUN {\kf16}THE {\kf40}PLANET.
+Dialogue: 0,0:00:28.77,0:00:29.68,Default,,0,0,0,,{\kf26}THEY {\kf14}ARE {\kf50}ESSENTIAL
+Dialogue: 0,0:00:29.68,0:00:31.36,Default,,0,0,0,,{\kf74}WORKING {\kf62}UNSEEN {\kf32}IN
+Dialogue: 0,0:00:31.36,0:00:32.34,Default,,0,0,0,,{\kf38}EVERY {\kf38}CORNER {\kf22}OF
+Dialogue: 0,0:00:32.34,0:00:32.81,Default,,0,0,0,,{\kf12}OUR {\kf36}WORLD
+Dialogue: 0,0:00:33.48,0:00:34.38,Default,,0,0,0,,{\kf54}START {\kf26}WITH {\kf10}THE
+Dialogue: 0,0:00:34.38,0:00:36.26,Default,,0,0,0,,{\kf34}SOIL. {\kf64}BACTERIA {\kf16}ARE
+Dialogue: 0,0:00:36.26,0:00:38.48,Default,,0,0,0,,{\kf34}MAJOR {\kf100}DECOMPOSERS, {\kf50}RECYCLING
+Dialogue: 0,0:00:38.48,0:00:39.55,Default,,0,0,0,,{\kf40}DEAD {\kf48}PLANTS {\kf20}AND
+Dialogue: 0,0:00:39.55,0:00:40.66,Default,,0,0,0,,{\kf44}ANIMALS {\kf30}INTO {\kf36}VITAL
+Dialogue: 0,0:00:40.66,0:00:41.18,Default,,0,0,0,,{\kf52}NUTRIENTS.
+Dialogue: 0,0:00:41.95,0:00:43.39,Default,,0,0,0,,{\kf60}WITHOUT {\kf32}THEM, {\kf16}LEAF
+Dialogue: 0,0:00:43.39,0:00:44.29,Default,,0,0,0,,{\kf34}LITTER {\kf20}AND {\kf36}WASTE
+Dialogue: 0,0:00:44.29,0:00:46.23,Default,,0,0,0,,{\kf20}WOULD {\kf50}ACCUMULATE. {\kf46}FUNGI
+Dialogue: 0,0:00:46.23,0:00:46.97,Default,,0,0,0,,{\kf16}WOULD {\kf36}CARRY {\kf22}ON
+Dialogue: 0,0:00:46.97,0:00:47.65,Default,,0,0,0,,{\kf16}THIS {\kf28}WORK, {\kf10}BUT
+Dialogue: 0,0:00:47.65,0:00:48.71,Default,,0,0,0,,{\kf34}MUCH {\kf20}MORE {\kf52}SLOWLY,
+Dialogue: 0,0:00:49.13,0:00:50.05,Default,,0,0,0,,{\kf40}CAUSING {\kf18}THE {\kf34}FLOW
+Dialogue: 0,0:00:50.05,0:00:50.97,Default,,0,0,0,,{\kf16}OF {\kf50}NUTRIENTS {\kf26}TO
+Dialogue: 0,0:00:50.97,0:00:51.33,Default,,0,0,0,,{\kf36}STALL.
+Dialogue: 0,0:00:52.10,0:00:53.24,Default,,0,0,0,,{\kf64}THEN {\kf22}THE {\kf28}FOOD
+Dialogue: 0,0:00:53.24,0:00:55.00,Default,,0,0,0,,{\kf44}SUPPLY. {\kf20}NEARLY {\kf40}80
+Dialogue: 0,0:00:55.00,0:00:55.66,Default,,0,0,0,,{\kf36}% {\kf16}OF {\kf14}OUR
+Dialogue: 0,0:00:55.66,0:00:56.68,Default,,0,0,0,,{\kf32}AIR {\kf24}IS {\kf46}NITROGEN
+Dialogue: 0,0:00:56.68,0:00:58.18,Default,,0,0,0,,{\kf50}GAS, {\kf22}YET {\kf30}MOST
+Dialogue: 0,0:00:58.18,0:00:59.36,Default,,0,0,0,,{\kf46}PLANTS {\kf32}CANNOT {\kf40}USE
+Dialogue: 0,0:00:59.36,0:00:59.88,Default,,0,0,0,,{\kf10}IT {\kf42}DIRECTLY.
+Dialogue: 0,0:01:00.67,0:01:02.47,Default,,0,0,0,,{\kf92}NITROGEN {\kf44}-FIXING {\kf44}BACTERIA,
+Dialogue: 0,0:01:03.21,0:01:04.13,Default,,0,0,0,,{\kf34}LIVING {\kf20}IN {\kf38}SOIL
+Dialogue: 0,0:01:04.13,0:01:04.73,Default,,0,0,0,,{\kf26}AND {\kf14}IN {\kf20}ROOT
+Dialogue: 0,0:01:04.73,0:01:06.45,Default,,0,0,0,,{\kf64}NODULES, {\kf40}CONVERT {\kf28}THIS
+Dialogue: 0,0:01:06.45,0:01:07.53,Default,,0,0,0,,{\kf34}INERT {\kf38}GAS {\kf36}INTO
+Dialogue: 0,0:01:07.53,0:01:08.58,Default,,0,0,0,,{\kf22}A {\kf30}USABLE {\kf52}FORM
+Dialogue: 0,0:01:08.58,0:01:09.19,Default,,0,0,0,,{\kf20}FOR {\kf42}PLANTS.
+Dialogue: 0,0:01:09.95,0:01:11.71,Default,,0,0,0,,{\kf62}WITHOUT {\kf34}THEM, {\kf32}NATURAL
+Dialogue: 0,0:01:11.71,0:01:13.13,Default,,0,0,0,,{\kf52}NITROGEN {\kf50}SUPPLIES {\kf40}WOULD
+Dialogue: 0,0:01:13.13,0:01:14.39,Default,,0,0,0,,{\kf46}SLOWLY {\kf38}DRAIN {\kf42}AWAY.
+Dialogue: 0,0:01:15.03,0:01:16.69,Default,,0,0,0,,{\kf50}INDUSTRIAL {\kf80}FERTILIZER {\kf36}COULD
+Dialogue: 0,0:01:16.69,0:01:17.65,Default,,0,0,0,,{\kf42}SOFTEN {\kf22}THE {\kf32}BLOW,
+Dialogue: 0,0:01:18.17,0:01:18.53,Default,,0,0,0,,{\kf16}BUT {\kf12}IT {\kf8}COULD
+Dialogue: 0,0:01:18.53,0:01:19.55,Default,,0,0,0,,{\kf24}NOT {\kf46}REPLACE {\kf32}THIS
+Dialogue: 0,0:01:19.55,0:01:21.07,Default,,0,0,0,,{\kf42}VAST {\kf62}NATURAL {\kf48}NETWORK.
+Dialogue: 0,0:01:21.78,0:01:22.92,Default,,0,0,0,,{\kf48}THE {\kf38}OCEANS {\kf28}WOULD
+Dialogue: 0,0:01:22.92,0:01:23.80,Default,,0,0,0,,{\kf22}NOT {\kf20}BE {\kf46}SPARED.
+Dialogue: 0,0:01:24.84,0:01:26.06,Default,,0,0,0,,{\kf76}CYANOBACTERIA, {\kf14}SUCH {\kf16}AS
+Dialogue: 0,0:01:26.06,0:01:27.94,Default,,0,0,0,,{\kf114}PROCHLOROCOCCUS, {\kf12}ARE {\kf20}AMONG
+Dialogue: 0,0:01:27.94,0:01:28.94,Default,,0,0,0,,{\kf22}THE {\kf20}MOST {\kf58}ABUNDANT
+Dialogue: 0,0:01:28.94,0:01:31.36,Default,,0,0,0,,{\kf130}PHOTOSYNTHESIZERS, {\kf48}PRODUCING {\kf26}A
+Dialogue: 0,0:01:31.36,0:01:32.59,Default,,0,0,0,,{\kf46}SIGNIFICANT {\kf56}SHARE {\kf22}OF
+Dialogue: 0,0:01:32.59,0:01:33.56,Default,,0,0,0,,{\kf38}OCEAN {\kf58}OXYGEN.
+Dialogue: 0,0:01:34.35,0:01:35.99,Default,,0,0,0,,{\kf74}ALGAE {\kf22}-LIKE {\kf68}DIATOMS
+Dialogue: 0,0:01:35.99,0:01:37.37,Default,,0,0,0,,{\kf22}WOULD {\kf40}REMAIN, {\kf20}BUT
+Dialogue: 0,0:01:37.37,0:01:38.05,Default,,0,0,0,,{\kf14}THE {\kf30}LOSS {\kf24}OF
+Dialogue: 0,0:01:38.05,0:01:39.51,Default,,0,0,0,,{\kf16}THESE {\kf68}FOUNDATIONAL {\kf62}MICROBES
+Dialogue: 0,0:01:39.51,0:01:40.63,Default,,0,0,0,,{\kf50}WOULD {\kf28}SEND {\kf34}SHOCK
+Dialogue: 0,0:01:40.63,0:01:41.65,Default,,0,0,0,,{\kf38}WAVES {\kf48}THROUGH {\kf16}THE
+Dialogue: 0,0:01:41.65,0:01:42.99,Default,,0,0,0,,{\kf50}ENTIRE {\kf44}MARINE {\kf40}FOOD
+Dialogue: 0,0:01:42.99,0:01:43.37,Default,,0,0,0,,{\kf38}WEB.
+Dialogue: 0,0:01:44.10,0:01:45.38,Default,,0,0,0,,{\kf58}NOW {\kf22}LOOK {\kf48}CLOSER
+Dialogue: 0,0:01:45.38,0:01:46.04,Default,,0,0,0,,{\kf26}AT {\kf14}YOUR {\kf26}OWN
+Dialogue: 0,0:01:46.04,0:01:47.72,Default,,0,0,0,,{\kf38}BODY. {\kf32}TRILLIONS {\kf22}OF
+Dialogue: 0,0:01:47.72,0:01:48.86,Default,,0,0,0,,{\kf22}GUT {\kf58}BACTERIA {\kf34}HELP
+Dialogue: 0,0:01:48.86,0:01:50.56,Default,,0,0,0,,{\kf40}DIGEST {\kf58}FIBER, {\kf32}PRODUCE
+Dialogue: 0,0:01:50.56,0:01:52.02,Default,,0,0,0,,{\kf50}VITAMIN {\kf42}K, {\kf14}AND
+Dialogue: 0,0:01:52.02,0:01:52.94,Default,,0,0,0,,{\kf32}TRAIN {\kf26}YOUR {\kf34}IMMUNE
+Dialogue: 0,0:01:52.94,0:01:53.42,Default,,0,0,0,,{\kf48}SYSTEM.
+Dialogue: 0,0:01:54.13,0:01:55.79,Default,,0,0,0,,{\kf60}WITHOUT {\kf34}THEM, {\kf42}DIGESTION
+Dialogue: 0,0:01:55.79,0:01:57.21,Default,,0,0,0,,{\kf32}WOULD {\kf54}FALTER, {\kf6}AND
+Dialogue: 0,0:01:57.21,0:01:58.27,Default,,0,0,0,,{\kf16}YOUR {\kf52}OVERALL {\kf38}HEALTH
+Dialogue: 0,0:01:58.27,0:01:59.83,Default,,0,0,0,,{\kf22}WOULD {\kf36}DECLINE. {\kf10}THE
+Dialogue: 0,0:01:59.83,0:02:00.95,Default,,0,0,0,,{\kf36}INTRICATE {\kf50}BALANCE {\kf26}OF
+Dialogue: 0,0:02:00.95,0:02:02.03,Default,,0,0,0,,{\kf18}OUR {\kf38}INTERNAL {\kf52}WORLD
+Dialogue: 0,0:02:02.03,0:02:02.73,Default,,0,0,0,,{\kf18}WOULD {\kf14}BE {\kf38}BROKEN.
+Dialogue: 0,0:02:03.48,0:02:05.08,Default,,0,0,0,,{\kf80}COWS, {\kf16}SHEEP, {\kf12}AND
+Dialogue: 0,0:02:05.08,0:02:06.02,Default,,0,0,0,,{\kf24}DEER {\kf44}RELY {\kf26}ON
+Dialogue: 0,0:02:06.02,0:02:06.84,Default,,0,0,0,,{\kf42}MICROBES {\kf28}IN {\kf12}THEIR
+Dialogue: 0,0:02:06.84,0:02:07.74,Default,,0,0,0,,{\kf58}STOMACHS {\kf8}TO {\kf24}BREAK
+Dialogue: 0,0:02:07.74,0:02:08.64,Default,,0,0,0,,{\kf28}DOWN {\kf32}TOUGH {\kf30}PLANT
+Dialogue: 0,0:02:08.64,0:02:10.40,Default,,0,0,0,,{\kf42}FIBERS. {\kf36}WITHOUT {\kf36}THEM,
+Dialogue: 0,0:02:10.88,0:02:11.34,Default,,0,0,0,,{\kf10}THEY {\kf16}COULD {\kf20}NOT
+Dialogue: 0,0:02:11.34,0:02:12.58,Default,,0,0,0,,{\kf40}DIGEST {\kf54}GRASS {\kf30}AND
+Dialogue: 0,0:02:12.58,0:02:13.66,Default,,0,0,0,,{\kf14}WOULD {\kf42}SLOWLY {\kf52}STARVE,
+Dialogue: 0,0:02:14.16,0:02:15.28,Default,,0,0,0,,{\kf36}SURROUNDED {\kf38}BY {\kf38}FOOD.
+Dialogue: 0,0:02:16.03,0:02:17.33,Default,,0,0,0,,{\kf92}OXYGEN {\kf20}WOULD {\kf18}NOT
+Dialogue: 0,0:02:17.33,0:02:18.89,Default,,0,0,0,,{\kf44}VANISH {\kf44}QUICKLY, {\kf28}BECAUSE
+Dialogue: 0,0:02:18.89,0:02:20.05,Default,,0,0,0,,{\kf20}THE {\kf48}ATMOSPHERE {\kf48}HOLDS
+Dialogue: 0,0:02:20.05,0:02:21.31,Default,,0,0,0,,{\kf22}AN {\kf40}IMMENSE {\kf64}RESERVE.
+Dialogue: 0,0:02:21.84,0:02:22.77,Default,,0,0,0,,{\kf18}BUT {\kf22}THIS {\kf52}RESERVE
+Dialogue: 0,0:02:22.77,0:02:23.69,Default,,0,0,0,,{\kf26}IS {\kf22}NOT {\kf44}INFINITE.
+Dialogue: 0,0:02:24.47,0:02:26.06,Default,,0,0,0,,{\kf62}OVER {\kf42}YEARS, {\kf24}FOOD
+Dialogue: 0,0:02:26.06,0:02:27.19,Default,,0,0,0,,{\kf42}CHAINS {\kf30}WOULD {\kf42}UNRAVEL
+Dialogue: 0,0:02:27.19,0:02:27.97,Default,,0,0,0,,{\kf40}FROM {\kf12}THE {\kf26}BOTTOM
+Dialogue: 0,0:02:27.97,0:02:29.09,Default,,0,0,0,,{\kf28}UP. {\kf10}WE {\kf16}WOULD
+Dialogue: 0,0:02:29.09,0:02:29.95,Default,,0,0,0,,{\kf26}LOSE {\kf22}OUR {\kf38}OLDEST
+Dialogue: 0,0:02:29.95,0:02:31.22,Default,,0,0,0,,{\kf44}ENEMIES, {\kf12}BUT {\kf44}WE
+Dialogue: 0,0:02:31.22,0:02:32.06,Default,,0,0,0,,{\kf14}WOULD {\kf34}ALSO {\kf36}LOSE
+Dialogue: 0,0:02:32.06,0:02:33.25,Default,,0,0,0,,{\kf26}OUR {\kf42}OLDEST {\kf52}ALLIES.
+Dialogue: 0,0:02:34.07,0:02:34.95,Default,,0,0,0,,{\kf8}THE {\kf28}LIVING {\kf52}WORLD
+Dialogue: 0,0:02:34.95,0:02:35.95,Default,,0,0,0,,{\kf100}UNRAVELS.

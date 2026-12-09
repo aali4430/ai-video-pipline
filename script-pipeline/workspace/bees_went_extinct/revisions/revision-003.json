@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-006",
+  "title": "What If Bees Went Extinct? | What If #6",
+  "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#bees",
+    "#extinction",
+    "#foodcrisis",
+    "#nature"
+  ],
+  "tags": "what if, bees, extinction, pollination, agriculture, food prices, nature science",
+  "cover": "PLANET WITHOUT BEES?",
+  "tiktok-hashtags": [
+    "#WhatIf",
+    "#BeesTok",
+    "#ScienceTok",
+    "#FoodChain",
+    "#Nature"
+  ],
+  "video": {
+    "format": "short",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 90
+  },
+  "thumbnail": {
+    "text": "WHAT IF BEES DISAPPEARED?",
+    "image_prompt": "Vertical 9:16 photorealistic close-up of a single bee struggling near a wilted flower, dark dramatic lighting, shallow depth of field, space at the top for text, no text"
+  },
+  "scenes": [
+    {
+      "scene_id": 1,
+      "duration_seconds": 5,
+      "narration": "Imagine a world suddenly silent. Picture every bee on Earth vanishing overnight.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic wide shot of a vibrant, untouched meadow suddenly devoid of insects, dramatic cinematic lighting, high contrast, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow zoom-out from the empty field",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 2,
+      "duration_seconds": 5,
+      "narration": "The loss would be catastrophic. Bees are crucial contributors to global ecosystems.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic macro shot of a bee's wing against a dark background, emphasizing fragility, sharp focus, moody lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the bee's wing",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 3,
+      "duration_seconds": 8,
+      "narration": "Bees are vital pollinators worldwide. Without them, many bee-dependent crops would face substantial yield declines, especially in species with specialized floral structures. While other pollinators exist, their contribution is limited and inconsistent, and they cannot fully compensate for the loss of bee pollination in most cases.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic shot of many bees actively pollinating a field of brightly colored crops, golden hour lighting, cinematic depth of field, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "smooth horizontal pan across the field",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 4,
+      "duration_seconds": 6,
+      "narration": "Consider the fruits, vegetables, and nuts we depend upon each day for nutrition and sustenance.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic overhead shot of various colorful ripe fruits and vegetables, such as berries and apples, arranged on a wooden table, soft lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow tilt down onto the produce",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 5,
+      "duration_seconds": 8,
+      "narration": "For many bee-dependent crops, pollination would be reduced, leading to lower yields in some cases. Plants rely on various visitors to set seed, but the impact is highly variable.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic shot of a vast, barren agricultural field with withered, pale plants, overcast sky, dramatic contrast, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the dead plants",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 6,
+      "duration_seconds": 7,
+      "narration": "In regions where agriculture relies heavily on bee-dependent crops, such as almond or blueberry production, food supply could become strained, leading to localized price increases and supply disruptions. However, global food systems have some resilience through alternative crops and trade networks.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic image of a desolate, empty grocery store aisle, shelves bare, harsh fluorescent lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the empty shelves",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 7,
+      "duration_seconds": 7,
+      "narration": "Consequently, food prices for affected commodities could rise sharply in some areas, leading to localized food crises depending on regional reliance.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic close-up of a handwritten, high-priced grocery receipt, blurred background, dramatic lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow lateral movement across the receipt",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 8,
+      "duration_seconds": 7,
+      "narration": "The impact stretches far beyond the plate. Entire ecosystems rely on these tiny workers for their balance and function.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic shot showing a complex natural ecosystem, including diverse plants and small animals, looking stressed and depleted, cinematic lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the stressed landscape",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 9,
+      "duration_seconds": 6,
+      "narration": "Many birds and small mammals rely on these pollinator-dependent foods. They too would suffer from the sudden lack of available resources.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic shot of a small, distressed bird looking at a sparse, brown branch, muted colors, deep focus, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "slow pan across the barren branch",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 10,
+      "duration_seconds": 7,
+      "narration": "The loss of bees causes major disruption in some plant communities. This could lead to significant shifts in biodiversity and ecosystem function.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic visual representation of a complex, stressed food web, abstract yet nature-based, dark and chaotic lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow pull-back from the chaos",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 11,
+      "duration_seconds": 7,
+      "narration": "Without bee pollination, many plant species would fail to reproduce, leading to declines in specialized plant populations. While some hardy, wind-pollinated species may persist, the overall plant diversity and ecosystem structure would be significantly altered.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic shot of a monotonous, overgrown, and less vibrant forest, dominated by hardy, non-pollinated plants, foggy morning light, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "pan_right",
+        "camera_movement": "slow lateral pan through the thicket",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 12,
+      "duration_seconds": 6,
+      "narration": "Food shortages could lead to regional instability and social challenges, including potential displacement in vulnerable areas. The scale depends on local conditions.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "tense"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic image of a large group of people walking across a dry, dusty landscape, looking worried, cinematic scope, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_out",
+        "camera_movement": "slow zoom-out to show the scale of the crowd",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 13,
+      "duration_seconds": 6,
+      "narration": "The struggle for survival would define the new human existence in a world drastically altered by ecological collapse.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "dramatic"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic close-up of a single, tired human face looking out over a barren horizon, dramatic low-key lighting, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in on the face",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 14,
+      "duration_seconds": 6,
+      "narration": "A world of silence, scarcity, and constant struggle awaits those who survive this profound ecological shift.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "somber"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic shot of a completely empty and muted landscape, gray and brown tones, feeling of profound emptiness, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "pan_left",
+        "camera_movement": "smooth sweep across the empty ground",
+        "transition": "cut"
+      }
+    },
+    {
+      "scene_id": 15,
+      "duration_seconds": 7,
+      "narration": "But if bees could return, what other natural wonders might be lost forever in the meantime? Stay tuned for the next What If.",
+      "thumbnail_text": "WHAT IF BEES DISAPPEARED?",
+      "audio": {
+        "voice_style": "documentary",
+        "emotion": "curious"
+      },
+      "image_prompt": "Vertical 9:16 photorealistic image of a mysterious, vibrant, and untouched natural scene, suggesting hope or unknown possibility, soft focus, space at the top for text, no text",
+      "video_prompt": {
+        "motion": "zoom_in",
+        "camera_movement": "slow push-in towards the mysterious scene",
+        "transition": "cut"
+      }
+    }
+  ]
+}

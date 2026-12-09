@@ -1,0 +1,22 @@
+{
+  "pipeline_id": "pipeline-1",
+  "validation_type": "scientific",
+  "status": "NEEDS_REVISION",
+  "issues": [
+    {
+      "issue_id": "SCI-001",
+      "scene_id": 2,
+      "severity": "critical",
+      "claim": "...",
+      "explanation": "...",
+      "suggested_correction": "...",
+      "evidence_required": true
+    }
+  ],
+  "summary": {
+    "total_issues": 1,
+    "critical": 1,
+    "major": 0,
+    "minor": 0
+  }
+}

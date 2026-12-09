@@ -1,0 +1,75 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.78,Default,,0,0,0,,What if in a single silent
+Dialogue: 0,0:00:01.78,0:00:04.44,Default,,0,0,0,,second every bacterium on earth vanished?
+Dialogue: 0,0:00:05.22,0:00:07.50,Default,,0,0,0,,At first, nothing would seem wrong.
+Dialogue: 0,0:00:08.21,0:00:10.93,Default,,0,0,0,,Diseases like cholera and tuberculosis would
+Dialogue: 0,0:00:10.93,0:00:11.88,Default,,0,0,0,,vanish overnight.
+Dialogue: 0,0:00:12.65,0:00:15.15,Default,,0,0,0,,But beneath this stillness, the machinery
+Dialogue: 0,0:00:15.15,0:00:16.83,Default,,0,0,0,,of life would begin to fail.
+Dialogue: 0,0:00:17.61,0:00:19.57,Default,,0,0,0,,Bacteria are among the oldest living
+Dialogue: 0,0:00:19.57,0:00:22.23,Default,,0,0,0,,things on Earth, with fossils stretching
+Dialogue: 0,0:00:22.23,0:00:23.75,Default,,0,0,0,,back around three and a half
+Dialogue: 0,0:00:23.75,0:00:24.63,Default,,0,0,0,,billion years.
+Dialogue: 0,0:00:25.38,0:00:27.36,Default,,0,0,0,,They are everywhere and they quietly
+Dialogue: 0,0:00:27.36,0:00:29.68,Default,,0,0,0,,run the planet. They are essential
+Dialogue: 0,0:00:29.68,0:00:32.34,Default,,0,0,0,,working unseen in every corner of
+Dialogue: 0,0:00:32.34,0:00:32.81,Default,,0,0,0,,our world
+Dialogue: 0,0:00:33.48,0:00:36.26,Default,,0,0,0,,Start with the soil. Bacteria are
+Dialogue: 0,0:00:36.26,0:00:39.55,Default,,0,0,0,,major decomposers, recycling dead plants and
+Dialogue: 0,0:00:39.55,0:00:41.18,Default,,0,0,0,,animals into vital nutrients.
+Dialogue: 0,0:00:41.95,0:00:44.29,Default,,0,0,0,,Without them, leaf litter and waste
+Dialogue: 0,0:00:44.29,0:00:46.97,Default,,0,0,0,,would accumulate. Fungi would carry on
+Dialogue: 0,0:00:46.97,0:00:48.71,Default,,0,0,0,,this work, but much more slowly,
+Dialogue: 0,0:00:49.13,0:00:50.97,Default,,0,0,0,,causing the flow of nutrients to
+Dialogue: 0,0:00:50.97,0:00:51.33,Default,,0,0,0,,stall.
+Dialogue: 0,0:00:52.10,0:00:55.00,Default,,0,0,0,,Then the food supply. Nearly 80
+Dialogue: 0,0:00:55.00,0:00:56.68,Default,,0,0,0,,% of our air is nitrogen
+Dialogue: 0,0:00:56.68,0:00:59.36,Default,,0,0,0,,gas, yet most plants cannot use
+Dialogue: 0,0:00:59.36,0:00:59.88,Default,,0,0,0,,it directly.
+Dialogue: 0,0:01:00.67,0:01:04.13,Default,,0,0,0,,Nitrogen -fixing bacteria, living in soil
+Dialogue: 0,0:01:04.13,0:01:06.45,Default,,0,0,0,,and in root nodules, convert this
+Dialogue: 0,0:01:06.45,0:01:08.58,Default,,0,0,0,,inert gas into a usable form
+Dialogue: 0,0:01:08.58,0:01:09.19,Default,,0,0,0,,for plants.
+Dialogue: 0,0:01:09.95,0:01:13.13,Default,,0,0,0,,Without them, natural nitrogen supplies would
+Dialogue: 0,0:01:13.13,0:01:16.69,Default,,0,0,0,,slowly drain away. Industrial fertilizer could
+Dialogue: 0,0:01:16.69,0:01:18.53,Default,,0,0,0,,soften the blow, but it could
+Dialogue: 0,0:01:18.53,0:01:21.07,Default,,0,0,0,,not replace this vast natural network.
+Dialogue: 0,0:01:21.78,0:01:23.80,Default,,0,0,0,,The oceans would not be spared.
+Dialogue: 0,0:01:24.84,0:01:27.94,Default,,0,0,0,,Cyanobacteria, such as prochlorococcus, are among
+Dialogue: 0,0:01:27.94,0:01:31.36,Default,,0,0,0,,the most abundant photosynthesizers, producing a
+Dialogue: 0,0:01:31.36,0:01:33.56,Default,,0,0,0,,significant share of ocean oxygen.
+Dialogue: 0,0:01:34.35,0:01:37.37,Default,,0,0,0,,Algae -like diatoms would remain, but
+Dialogue: 0,0:01:37.37,0:01:39.51,Default,,0,0,0,,the loss of these foundational microbes
+Dialogue: 0,0:01:39.51,0:01:41.65,Default,,0,0,0,,would send shock waves through the
+Dialogue: 0,0:01:41.65,0:01:43.37,Default,,0,0,0,,entire marine food web.
+Dialogue: 0,0:01:44.10,0:01:46.04,Default,,0,0,0,,Now look closer at your own
+Dialogue: 0,0:01:46.04,0:01:48.86,Default,,0,0,0,,body. Trillions of gut bacteria help
+Dialogue: 0,0:01:48.86,0:01:52.02,Default,,0,0,0,,digest fiber, produce vitamin K, and
+Dialogue: 0,0:01:52.02,0:01:53.42,Default,,0,0,0,,train your immune system.
+Dialogue: 0,0:01:54.13,0:01:57.21,Default,,0,0,0,,Without them, digestion would falter, and
+Dialogue: 0,0:01:57.21,0:01:59.83,Default,,0,0,0,,your overall health would decline. The
+Dialogue: 0,0:01:59.83,0:02:02.03,Default,,0,0,0,,intricate balance of our internal world
+Dialogue: 0,0:02:02.03,0:02:02.73,Default,,0,0,0,,would be broken.
+Dialogue: 0,0:02:03.48,0:02:06.02,Default,,0,0,0,,Cows, sheep, and deer rely on
+Dialogue: 0,0:02:06.02,0:02:07.74,Default,,0,0,0,,microbes in their stomachs to break
+Dialogue: 0,0:02:07.74,0:02:10.40,Default,,0,0,0,,down tough plant fibers. Without them,
+Dialogue: 0,0:02:10.88,0:02:12.58,Default,,0,0,0,,they could not digest grass and
+Dialogue: 0,0:02:12.58,0:02:15.28,Default,,0,0,0,,would slowly starve, surrounded by food.
+Dialogue: 0,0:02:16.03,0:02:18.89,Default,,0,0,0,,Oxygen would not vanish quickly, because
+Dialogue: 0,0:02:18.89,0:02:21.31,Default,,0,0,0,,the atmosphere holds an immense reserve.
+Dialogue: 0,0:02:21.84,0:02:23.69,Default,,0,0,0,,But this reserve is not infinite.
+Dialogue: 0,0:02:24.47,0:02:27.19,Default,,0,0,0,,Over years, food chains would unravel
+Dialogue: 0,0:02:27.19,0:02:29.09,Default,,0,0,0,,from the bottom up. We would
+Dialogue: 0,0:02:29.09,0:02:31.22,Default,,0,0,0,,lose our oldest enemies, but we
+Dialogue: 0,0:02:31.22,0:02:33.25,Default,,0,0,0,,would also lose our oldest allies.
+Dialogue: 0,0:02:34.07,0:02:35.95,Default,,0,0,0,,The living world unravels.

@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,54,&H0000FFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,40,40,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.56,Default,,0,0,0,,{\kf50}What {\kf12}if {\kf28}every {\kf22}be {\kf16}on {\kf28}earth
+Dialogue: 0,0:00:01.56,0:00:02.48,Default,,0,0,0,,{\kf46}vanished {\kf46}tomorrow?
+Dialogue: 0,0:00:03.30,0:00:05.80,Default,,0,0,0,,{\kf62}Over {\kf56}75 {\kf54}% {\kf16}of {\kf10}the {\kf52}world's
+Dialogue: 0,0:00:05.80,0:00:08.96,Default,,0,0,0,,{\kf74}flowering {\kf46}plants {\kf52}rely {\kf44}on {\kf72}pollinators {\kf28}like
+Dialogue: 0,0:00:08.96,0:00:09.98,Default,,0,0,0,,{\kf40}bees {\kf28}to {\kf34}reproduce.
+Dialogue: 0,0:00:11.00,0:00:13.56,Default,,0,0,0,,{\kf58}Without {\kf34}them, {\kf28}grocery {\kf46}shelves {\kf22}would {\kf30}quickly
+Dialogue: 0,0:00:13.56,0:00:16.42,Default,,0,0,0,,{\kf34}lose {\kf42}apples, {\kf42}almonds, {\kf30}berries, {\kf5}and {\kf36}coffee.
+Dialogue: 0,0:00:17.18,0:00:19.46,Default,,0,0,0,,{\kf76}Staple {\kf30}grains, {\kf10}like {\kf30}wheat {\kf22}and {\kf32}rice,
+Dialogue: 0,0:00:19.91,0:00:22.55,Default,,0,0,0,,{\kf22}use {\kf34}wind {\kf68}pollination, {\kf24}so {\kf38}humans {\kf26}would
+Dialogue: 0,0:00:22.55,0:00:23.66,Default,,0,0,0,,{\kf18}not {\kf44}starve {\kf48}immediately.
+Dialogue: 0,0:00:24.58,0:00:27.30,Default,,0,0,0,,{\kf82}However, {\kf18}global {\kf50}diets {\kf24}would {\kf44}collapse {\kf24}into
+Dialogue: 0,0:00:27.30,0:00:31.00,Default,,0,0,0,,{\kf34}bland {\kf58}carbs, {\kf36}triggering {\kf52}severe {\kf60}vitamin {\kf84}deficiencies
+Dialogue: 0,0:00:31.00,0:00:32.92,Default,,0,0,0,,{\kf38}and {\kf78}skyrocketing {\kf30}food {\kf46}prices.
+Dialogue: 0,0:00:33.75,0:00:37.39,Default,,0,0,0,,{\kf68}Wild {\kf62}ecosystems {\kf52}would {\kf48}unravel {\kf58}next, {\kf42}starving
+Dialogue: 0,0:00:37.39,0:00:40.07,Default,,0,0,0,,{\kf54}birds, {\kf32}small {\kf44}mammals, {\kf12}and {\kf10}the {\kf34}predators
+Dialogue: 0,0:00:40.07,0:00:40.87,Default,,0,0,0,,{\kf36}that {\kf20}hunt {\kf24}them.
+Dialogue: 0,0:00:41.55,0:00:43.53,Default,,0,0,0,,{\kf60}Tiny {\kf42}wings {\kf30}hold {\kf18}up {\kf14}our {\kf34}entire
+Dialogue: 0,0:00:43.53,0:00:46.19,Default,,0,0,0,,{\kf42}food {\kf30}web, {\kf40}lose {\kf22}the {\kf36}bees, {\kf6}and
+Dialogue: 0,0:00:46.19,0:00:47.83,Default,,0,0,0,,{\kf10}the {\kf22}whole {\kf38}world {\kf40}feels {\kf26}the {\kf28}sting.
